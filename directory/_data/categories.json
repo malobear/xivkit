@@ -27,7 +27,7 @@
     "slug": "market",
     "name": "Market and economy",
     "blurb": "Market board price checks, retainer helpers, and tools for selling and crafting for profit.",
-    "count": 29
+    "count": 30
   },
   {
     "slug": "crafting-gathering",
@@ -39,7 +39,7 @@
     "slug": "combat",
     "name": "Combat and duties",
     "blurb": "Job gauges, cooldown trackers, mechanic helpers, fly text, and tools for dungeons, roulettes, hunts and other duty content.",
-    "count": 120
+    "count": 121
   },
   {
     "slug": "ui",
@@ -69,7 +69,7 @@
     "slug": "quality-of-life",
     "name": "Quality of life",
     "blurb": "Small helpers that remove friction: tweaks, reminders, collection trackers, notifications and shortcuts.",
-    "count": 115
+    "count": 116
   },
   {
     "slug": "other",

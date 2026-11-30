@@ -418,7 +418,7 @@
   ]
  },
  "arealmrepopulated": {
-  "version": "0.1.14.0",
+  "version": "0.1.15.0",
   "scan": 6,
   "commands": [
    {
@@ -484,7 +484,7 @@
   ]
  },
  "autoduty": {
-  "version": "0.0.0.399",
+  "version": "0.0.0.401",
   "scan": 6,
   "commands": [
    {
@@ -503,7 +503,7 @@
   "commands": []
  },
  "automaton": {
-  "version": "69.237",
+  "version": "69.238",
   "scan": 6,
   "commands": [
    {
@@ -528,7 +528,7 @@
   "commands": []
  },
  "autoretainer": {
-  "version": "4.6.2.24",
+  "version": "4.6.2.27",
   "scan": 6,
   "commands": [
    {
@@ -570,7 +570,7 @@
   ]
  },
  "avantgarde": {
-  "version": "1.2.4.0",
+  "version": "1.3.0.0",
   "scan": 6,
   "commands": []
  },
@@ -679,7 +679,7 @@
   "commands": []
  },
  "betterdeaths": {
-  "version": "1.0.0.72",
+  "version": "1.0.0.82",
   "scan": 6,
   "commands": [
    {
@@ -699,12 +699,24 @@
     "help": "Toggle the Better Deaths DPS meter widget."
    },
    {
+    "cmd": "/gcdt",
+    "help": "Show or hide the Better Deaths GCD Timeline."
+   },
+   {
+    "cmd": "/gcdh",
+    "help": "Show or hide the Better Deaths GCD History."
+   },
+   {
     "cmd": "/bdr",
     "help": "Reset the DPS meter in the overworld, saving the current encounter. Unavailable inside duties."
    },
    {
     "cmd": "/rc",
     "help": "Start a ready check."
+   },
+   {
+    "cmd": "/foodcheck",
+    "help": "Post party members with missing or expiring Well Fed to party chat."
    }
   ]
  },
@@ -1130,7 +1142,7 @@
   ]
  },
  "chilledleves": {
-  "version": "1.0.2.4",
+  "version": "1.0.2.5",
   "scan": 6,
   "commands": [
    {
@@ -1903,7 +1915,7 @@
   "commands": []
  },
  "echoglossian": {
-  "version": "4.2601.1031.2017",
+  "version": "4.2601.1128.2348",
   "scan": 6,
   "commands": [
    {
@@ -2193,7 +2205,7 @@
   ]
  },
  "fatelimit": {
-  "version": "0.1.0.0",
+  "version": "0.3.0.0",
   "scan": 6,
   "commands": [
    {
@@ -2433,7 +2445,7 @@
   ]
  },
  "gatherchill": {
-  "version": "1.0.0.8",
+  "version": "1.0.0.9",
   "scan": 6,
   "commands": [
    {
@@ -2542,7 +2554,7 @@
   "commands": []
  },
  "glamourroulette": {
-  "version": "1.0.0.0",
+  "version": "1.2.0.0",
   "scan": 6,
   "commands": [
    {
@@ -2625,7 +2637,7 @@
   ]
  },
  "gratis": {
-  "version": "0.1.2.2",
+  "version": "0.1.3.0",
   "scan": 6,
   "commands": [
    {
@@ -2790,7 +2802,7 @@
   "commands": []
  },
  "henchman": {
-  "version": "4.0.0.1",
+  "version": "4.0.0.9",
   "scan": 6,
   "commands": [
    {
@@ -2831,7 +2843,7 @@
   "commands": []
  },
  "hitspark": {
-  "version": "0.5.0.0",
+  "version": "0.6.1.0",
   "scan": 6,
   "commands": [
    {
@@ -2943,7 +2955,7 @@
   ]
  },
  "huntalerts": {
-  "version": "1.4.1.12",
+  "version": "1.4.1.13",
   "scan": 6,
   "commands": [
    {
@@ -3047,7 +3059,7 @@
   ]
  },
  "hyperborea": {
-  "version": "1.0.1.2",
+  "version": "1.0.1.3",
   "scan": 6,
   "commands": [
    {
@@ -3322,12 +3334,12 @@
   ]
  },
  "jobrouletteplugin": {
-  "version": "1.7.2.1",
+  "version": "1.8.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/jobroulette",
-    "help": "Randomly pick an enabled job and equip its gear set.\n/jobroulette support|tank|healer|dps|melee|ranged|caster (or magic) - Randomly pick an enabled job from that role.\n/jobroulette leveling|expert|highlevel|levelcap|trials|msq|allianceraid|normalraid|guildhests|mentor - Request a role-in-need roulette job for that duty roulette.\n/jobroulette glam|glamour - Toggle random Glamour Plate selection on/off.\n/jobroulette current|currentjob - Toggle whether Job Roulette may select your current job.\n/jobroulette settings - Toggle the Job Roulette settings window."
+    "help": "Randomly pick an enabled job and equip its gear set.\n/jobroulette xp - Randomly pick an enabled class or job below your level cap.\n/jobroulette support|tank|healer|dps|melee|ranged|caster (or magic) - Randomly pick an enabled job from that role.\n/jobroulette leveling|expert|highlevel|levelcap|trials|msq|allianceraid|normalraid|guildhests|mentor - Request a role-in-need roulette job for that duty roulette.\n/jobroulette glam|glamour - Toggle random Glamour Plate selection on/off.\n/jobroulette current|currentjob - Toggle whether Job Roulette may select your current job.\n/jobroulette settings|config - Toggle the Job Roulette settings window."
    },
    {
     "cmd": "/jr",
@@ -3407,7 +3419,7 @@
   ]
  },
  "knightshopper": {
-  "version": "1.0.2.0",
+  "version": "1.1.0.3",
   "scan": 6,
   "commands": [
    {
@@ -3644,6 +3656,20 @@
    }
   ]
  },
+ "mappingtherealm": {
+  "version": "1.0.0.17",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/mappingtherealm",
+    "help": "Open MappingTheRealm."
+   },
+   {
+    "cmd": "/mtr",
+    "help": "/mtr — Open the main window.\n/mtr flag — Travel to the current map flag.\n/mtr address <number> — Travel to a saved address.\n/mtr <district> <ward> — Travel to a housing ward.\n/mtr <district> <ward> <plot> — Travel to a housing plot.\n/mtr <world> — Request a World Visit."
+   }
+  ]
+ },
  "mappy": {
   "version": "3.2.0.0",
   "scan": 6,
@@ -3797,6 +3823,16 @@
   "version": "3.6.1.0",
   "scan": 6,
   "commands": []
+ },
+ "mogvault": {
+  "version": "1.0.0.3",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/mogvault",
+    "help": "Toggle the MogVault window.\n/mogvault find <item name> → Print where an item is stored."
+   }
+  ]
  },
  "monsterloothunter": {
   "version": "1.6.24.7",
@@ -4228,7 +4264,7 @@
   ]
  },
  "pandorasbox": {
-  "version": "1.6.4.7",
+  "version": "1.6.4.9",
   "scan": 6,
   "commands": [
    {
@@ -4571,7 +4607,7 @@
   ]
  },
  "pvpstats": {
-  "version": "2.7.1.0",
+  "version": "2.7.1.1",
   "scan": 6,
   "commands": [
    {
@@ -4849,7 +4885,7 @@
   ]
  },
  "relictracker": {
-  "version": "1.0.2.7",
+  "version": "2.0.0.0",
   "scan": 6,
   "commands": []
  },
@@ -5091,7 +5127,7 @@
   "commands": []
  },
  "shopitemrevealer": {
-  "version": "1.2.15.0",
+  "version": "1.2.15.1",
   "scan": 6,
   "commands": [
    {
@@ -5320,7 +5356,7 @@
   ]
  },
  "somethingneeddoing": {
-  "version": "15.15",
+  "version": "15.17",
   "scan": 6,
   "commands": []
  },
@@ -5627,6 +5663,16 @@
    }
   ]
  },
+ "targetdebuffs": {
+  "version": "2.0.0.6",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/tdebuffs",
+    "help": "/tdebuffs: open settings. /tdebuffs lock | unlock | toggle: control the overlay lock."
+   }
+  ]
+ },
  "targetfurniture": {
   "version": "1.0.2.5",
   "scan": 6,
@@ -5713,7 +5759,7 @@
   ]
  },
  "texttotalk": {
-  "version": "1.40.9.0",
+  "version": "1.40.10.0",
   "scan": 6,
   "commands": [
    {
@@ -5788,7 +5834,7 @@
   ]
  },
  "throwcrapout": {
-  "version": "0.6.0.3",
+  "version": "0.6.0.4",
   "scan": 6,
   "commands": [
    {
@@ -5808,7 +5854,7 @@
   ]
  },
  "tidychat": {
-  "version": "3.1.1.3",
+  "version": "3.2.0.0",
   "scan": 6,
   "commands": [
    {
@@ -6325,7 +6371,7 @@
   ]
  },
  "vsatisfy": {
-  "version": "0.0.0.50",
+  "version": "0.0.0.51",
   "scan": 6,
   "commands": [
    {
@@ -6345,12 +6391,12 @@
   ]
  },
  "wahbuttons": {
-  "version": "20.0.0.2",
+  "version": "20.0.0.4",
   "scan": 6,
   "commands": [
    {
     "cmd": "/wahbuttons",
-    "help": "Open the button editor. \"/wahbuttons <window name>\" shows or hides that window."
+    "help": "Open the button editor. \"/wahbuttons <window name>\" shows or hides that window. \"/wahbuttons stop\" stops running buttons."
    }
   ]
  },
@@ -6365,7 +6411,7 @@
   ]
  },
  "wahtools": {
-  "version": "20.0.0.65",
+  "version": "20.0.0.83",
   "scan": 6,
   "commands": [
    {
@@ -6379,7 +6425,7 @@
   ]
  },
  "wahventory": {
-  "version": "20.0.0.8",
+  "version": "20.0.0.11",
   "scan": 6,
   "commands": [
    {
@@ -6474,7 +6520,7 @@
   ]
  },
  "whichmount": {
-  "version": "1.5.5.0",
+  "version": "1.5.6.0",
   "scan": 6,
   "commands": [
    {
@@ -6602,7 +6648,7 @@
   ]
  },
  "wrathcombo": {
-  "version": "1.0.4.27",
+  "version": "1.0.4.28",
   "scan": 6,
   "commands": [
    {
@@ -6747,7 +6793,7 @@
   ]
  },
  "xivreflex": {
-  "version": "1.0.0.0",
+  "version": "1.0.1.0",
   "scan": 6,
   "commands": [
    {
@@ -6791,7 +6837,7 @@
   ]
  },
  "yesalready": {
-  "version": "1.15.7.8",
+  "version": "1.15.8.0",
   "scan": 6,
   "commands": [
    {
