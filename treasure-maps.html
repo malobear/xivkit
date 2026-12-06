@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DQ3SSXDSFK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DQ3SSXDSFK');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FFXIV Treasure Maps: What to Buy for Maps Night | XIVKit</title>
+<meta name="description" content="Pick the lowest level in your group and how many maps you want, and see which FFXIV party treasure maps to buy and the cheapest worlds to buy them on, with live Universalis prices.">
+<link rel="canonical" href="https://xivkit.com/treasure-maps.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="theme-color" content="#0c0b0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f5f8" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="XIVKit">
+<meta property="og:title" content="FFXIV Treasure Maps: What to Buy for Maps Night | XIVKit">
+<meta property="og:description" content="Which party treasure maps to buy for your group's level, and the cheapest worlds to buy them on, with live market prices.">
+<meta property="og:url" content="https://xivkit.com/treasure-maps.html">
+<meta property="og:image" content="https://xivkit.com/og-treasure-maps.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maps night shopping list">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FFXIV Treasure Maps: What to Buy for Maps Night | XIVKit">
+<meta name="twitter:description" content="Which party treasure maps to buy for your group's level, and the cheapest worlds to buy them on, with live market prices.">
+<meta name="twitter:image" content="https://xivkit.com/og-treasure-maps.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-size:16px;line-height:1.5}
+a{color:var(--accent);text-underline-offset:2px}
+a:hover{color:var(--text)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+.site-nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;padding:18px 0 0;font-size:14px}
+.site-nav a{color:var(--muted);text-decoration:none}
+.site-nav a:not(.wordmark):hover{color:var(--accent)}
+.site-nav .wordmark{margin:0 12px 0 0;font-size:22px;color:var(--text)}
+#lang-bar{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+#lang-bar button{font:500 12px/16px var(--font-mono);background:var(--raised);color:var(--muted);border:1px solid transparent;border-radius:999px;padding:4px 10px;cursor:pointer}
+#lang-bar button:hover{color:var(--accent);border-color:var(--accent)}
+#lang-bar button.active{background:var(--accent-solid);color:var(--on-accent);font-weight:600}
+
+header.hero{padding:22px 0 4px}
+.hero h1{font-size:clamp(30px,5vw,44px);line-height:1.08;margin:0 0 10px;max-width:22ch}
+.hero .lede{max-width:66ch;color:var(--muted);margin:0 0 8px}
+.eyebrow{font:600 12px/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+
+/* Controls */
+.controls{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;padding:14px 0;margin-top:8px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.ctl{font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font:600 13px var(--font-mono);background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:4px 12px;cursor:pointer;transition:border-color .15s ease}
+.pill:hover{border-color:var(--border-strong)}
+.pill[aria-pressed="true"]{background:var(--accent-solid);border-color:var(--accent-solid);color:var(--on-accent)}
+select{font:14px var(--font-sans);background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:5px 8px}
+.btn{font:600 13px var(--font-sans);background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:5px 14px;cursor:pointer;transition:border-color .15s ease}
+.btn:hover{border-color:var(--border-strong)}
+.btn:disabled{opacity:.6;cursor:default}
+#refresh{margin-left:auto}
+.status{font-size:13px;color:var(--muted);margin:10px 0 0;min-height:1.5em}
+.status.err{color:var(--accent)}
+
+/* Map list */
+.group-h{font:600 12px/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:28px 0 10px}
+.group-h.pick{color:var(--accent)}
+.maps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.map{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(220px,300px);gap:4px 16px;align-items:start;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.maps.pick .map{border-radius:16px;border-color:var(--border-strong)}
+.frame{width:52px;height:52px;border-radius:9px;background:var(--raised);border:1px solid var(--border-strong);box-shadow:inset 0 0 0 2px var(--bg);display:grid;place-items:center}
+.frame img{width:40px;height:40px;border-radius:5px}
+.map h3{font-size:18px;font-weight:600;margin:0;line-height:1.25}
+.map h3 a{color:var(--text);text-decoration:none}
+.map h3 a:hover{color:var(--accent);text-decoration:underline}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0;padding:0;list-style:none}
+.facts li{font:500 12px/1.5 var(--font-mono);color:var(--muted);background:var(--raised);border-radius:999px;padding:1px 9px}
+.portal{font-size:14px;color:var(--muted);margin:8px 0 0}
+.portal b{color:var(--text);font-weight:600}
+.buy{border-left:1px solid var(--border);padding-left:16px}
+.buy .bl{display:block;font:600 11px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.buy .pr{display:block;font-size:22px;font-weight:700;letter-spacing:-.01em;font-variant-numeric:tabular-nums;line-height:1.25;margin:2px 0}
+.buy .pr small{font-size:13px;font-weight:400;color:var(--muted)}
+.buy .wh{display:block;font-size:14px;color:var(--text)}
+.buy .alt{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+.buy .seen{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.none{color:var(--muted);font-size:14px}
+
+.copy-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0 0}
+.copy-row .total{font-size:14px;color:var(--muted)}
+.copy-row .total b{color:var(--text);font-variant-numeric:tabular-nums}
+
+.notes{margin:34px 0 0;max-width:76ch}
+.notes h2{font-size:22px;font-weight:600;margin:0 0 8px}
+.notes ul{padding-left:18px;margin:6px 0;color:var(--muted);font-size:15px}
+.notes li{margin:6px 0}
+.notes li b{color:var(--text);font-weight:600}
+
+footer{padding:36px 0 56px;color:var(--muted);font-size:14px}
+footer h2{color:var(--text);font-size:20px;font-weight:600;margin:0 0 6px}
+footer ul{padding-left:18px;max-width:78ch}
+footer li{margin:5px 0}
+.site-footer{border-top:1px solid var(--border);margin-top:28px;padding-top:18px}
+.site-footer p{margin:6px 0}
+.site-footer .legal{font-size:13px;opacity:.75}
+
+@media (max-width:760px){
+  .map{grid-template-columns:52px minmax(0,1fr)}
+  .buy{grid-column:1/-1;border-left:0;border-top:1px solid var(--border);padding:10px 0 0;margin-top:6px}
+  #refresh{margin-left:0}
+  #lang-bar{margin-left:0;width:100%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<link rel="stylesheet" href="brand.css">
+<link rel="stylesheet" href="guide-updated.css">
+</head>
+<body>
+<div class="wrap">
+
+<nav class="site-nav">
+  <a class="wordmark" href="./" aria-label="XIVKit home">XIV<b>KIT</b></a>
+  <a href="./" data-i18n="shared.nav.tools">Tools</a>
+  <a href="plugins/" data-i18n="shared.nav.directory">Plugin directory</a>
+  <a href="./#guides" data-i18n="shared.nav.guides">Guides</a>
+  <div id="lang-bar"><button type="button" class="tag-pill lang-pill active" data-lang="en">EN</button><button type="button" class="tag-pill lang-pill" data-lang="ja">日本語</button><button type="button" class="tag-pill lang-pill" data-lang="de">DE</button><button type="button" class="tag-pill lang-pill" data-lang="fr">FR</button></div>
+</nav>
+
+<header class="hero">
+  <p class="eyebrow">Guide · Treasure maps</p>
+  <h1>Maps night shopping list</h1>
+  <p class="lede">Pick the lowest level in tonight's group and how many maps you want. The page shows which party maps fit that level and where to buy them most cheaply on the market board, with live prices from Universalis.</p>
+  <!-- guide-updated:start -->
+  <p class="guide-updated" data-updated="2026-11-28" data-patch="7.57"><span class="gu-text">Updated for patch 7.57 · Nov 28, 2026</span></p>
+  <!-- guide-updated:end -->
+</header>
+
+<noscript><p class="status">The live prices need JavaScript. The map list and notes below still apply.</p></noscript>
+
+<div class="controls" role="region" aria-label="Group and market settings">
+  <div class="ctl" role="group" aria-labelledby="lvlLabel"><span id="lvlLabel">Lowest level in the group</span>
+    <span class="pills" id="levels"></span>
+  </div>
+  <label class="ctl">Maps to buy
+    <select id="qty"></select>
+  </label>
+  <label class="ctl">Market
+    <select id="region"></select>
+  </label>
+  <button type="button" class="btn" id="refresh">Refresh prices</button>
+</div>
+<p class="status" id="status" role="status" aria-live="polite"></p>
+
+<div id="list">
+  <p class="group-h pick">Matches your group</p>
+  <ul class="maps pick">
+    <li class="map"><span class="frame"><img src="https://beta.xivapi.com/api/1/asset?path=ui/icon/025000/025930.tex&format=png" alt="" width="40" height="40" loading="lazy" onerror="this.style.visibility='hidden'"></span><div><h3>Timeworn Gargantuaskin Map</h3><ul class="facts"><li>Lv 100</li><li>Dawntrail</li></ul><p class="portal">Portal: <b>Vault Oneiron</b></p></div></li>
+    <li class="map"><span class="frame"><img src="https://beta.xivapi.com/api/1/asset?path=ui/icon/025000/025930.tex&format=png" alt="" width="40" height="40" loading="lazy" onerror="this.style.visibility='hidden'"></span><div><h3>Timeworn Br'aaxskin Map</h3><ul class="facts"><li>Lv 100</li><li>Dawntrail</li></ul><p class="portal">Portal: <b>Cenote Ja Ja Gural</b></p></div></li>
+  </ul>
+</div>
+
+<div class="copy-row" id="copyRow" hidden>
+  <button type="button" class="btn" id="copyList">Copy shopping list</button>
+  <span class="total" id="copyTotal"></span>
+</div>
+
+<section class="notes" aria-labelledby="notesH">
+  <h2 id="notesH">Good to know</h2>
+  <ul>
+    <li><b>Pick by the lowest level, not the highest.</b> Each map's tooltip recommends a full party of eight at its level, so the level of your lowest member decides which maps everyone can handle. Older maps are still fine with max-level players, and sometimes cheaper, so check their prices too.</li>
+    <li><b>How you carry three of the same map.</b> You can only have one deciphered map (the key item) at a time, but you can also keep one more in your bag and one in your Chocobo Saddlebag, so one person can bring three of the same kind. Two people bringing maps is easier still: open one, and the next person deciphers theirs while you walk.</li>
+    <li><b>Everyone gets the loot.</b> Every party member gets rewards from the chest, and the EXP, gil and tomestones are split evenly. If the treasure's guards are not beaten in time, or the party leaves the area, the chest disappears.</li>
+    <li><b>Portals.</b> Sometimes a finished map spawns a portal to a treasure dungeon. Anyone in the party can follow, the dungeon takes one to eight players, and you have 10 minutes to step in. Dragonskin maps open one about half the time. Gargantuaskin maps are the only ones that lead to Vault Oneiron.</li>
+    <li><b>Prices.</b> "Cheapest" is the lowest total for the number of maps you picked, spread over as many worlds as it takes. "One world" is the cheapest total if you only want to travel once. The 5% market tax is on top, and a listing can be gone by the time you arrive, since Universalis only knows what its users have seen.</li>
+    <li><b>Or gather your own.</b> Miners, botanists and fishers can find a map while gathering at nodes of level 40 and above, one every 18 hours, after the level 36 quest "Treasures and Tribulations". The map matches the node's level, so level 100 nodes give Br'aaxskin maps, and the level 100 nodes in Living Memory give Gargantuaskin maps.</li>
+  </ul>
+</section>
+
+<footer>
+  <h2>Sources</h2>
+  <ul>
+    <li>Map levels, portals and the carrying, reward and gathering rules come from the Console Games Wiki's <a href="https://ffxiv.consolegameswiki.com/wiki/Treasure_Hunt" target="_blank" rel="noopener noreferrer">Treasure Hunt</a> page and each map's item tooltip.</li>
+    <li>Item names, tooltips and icons come from <a href="https://xivapi.com/" target="_blank" rel="noopener noreferrer">XIVAPI</a>.</li>
+    <li>Market prices are pulled live from the <a href="https://universalis.app/" target="_blank" rel="noopener noreferrer">Universalis</a> API each time you load the page or press Refresh. The time under each price says when that map's listings were last updated.</li>
+  </ul>
+
+  <div class="site-footer">
+    <p data-i18n-rich="shared.footerGithubLine">Source on <a href="https://github.com/malobear/xivkit" target="_blank" rel="noopener noreferrer" data-token="github" data-i18n="shared.githubLinkLabel">GitHub</a>. See something missing? Open a PR or ping me.</p>
+    <p class="legal" data-i18n="shared.legal">FINAL FANTASY XIV is a registered trademark of Square Enix Holdings Co., Ltd. This is an unofficial, fan-made list, not affiliated with or endorsed by Square Enix.</p>
+  </div>
+</footer>
+</div>
+
+<script src="market-region.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/i18next@26.4.0/dist/umd/i18next.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/i18next-http-backend@4.0.1/i18nextHttpBackend.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/i18next-browser-languagedetector@8.2.1/dist/umd/i18nextBrowserLanguageDetector.min.js"></script>
+<script src="i18n.js?v=1103636c"></script>
+<script>
+(function () {
+const $ = s => document.querySelector(s);
+const STORE_KEY = "xivkit-treasure-maps";
+const ICON = path => `https://beta.xivapi.com/api/1/asset?path=ui/icon/${path}.tex&format=png`;
+const UNI = id => `https://universalis.app/market/${id}`;
+
+// Item id -> icon path, from XIVAPI's Item sheet (every timeworn map uses the same bottle icon).
+const ICON_PATHS = {
+  6692: "025000/025930", 12243: "025000/025930", 17836: "025000/025930", 26745: "025000/025930",
+  36612: "025000/025930", 39591: "025000/025930", 43557: "025000/025930", 46185: "025000/025930",
+};
+
+// The tradeable party (eight-player) maps, newest first. Levels and grades are from each
+// map's tooltip, portals from the Console Games Wiki Treasure Hunt page.
+const MAPS = [
+  { id: 46185, name: "Timeworn Gargantuaskin Map", lv: 100, xpac: "Dawntrail", grade: 18, portal: "Vault Oneiron" },
+  { id: 43557, name: "Timeworn Br'aaxskin Map", lv: 100, xpac: "Dawntrail", grade: 17, portal: "Cenote Ja Ja Gural" },
+  { id: 39591, name: "Timeworn Ophiotauroskin Map", lv: 90, xpac: "Endwalker", grade: 15, portal: "The Shifting Gymnasion Agonon" },
+  { id: 36612, name: "Timeworn Kumbhiraskin Map", lv: 90, xpac: "Endwalker", grade: 14, portal: "The Excitatron 6000" },
+  { id: 26745, name: "Timeworn Zonureskin Map", lv: 80, xpac: "Shadowbringers", grade: 12, portal: "The Dungeons of Lyhe Ghiah or The Shifting Oubliettes of Lyhe Ghiah" },
+  { id: 17836, name: "Timeworn Gazelleskin Map", lv: 70, xpac: "Stormblood", grade: 10, portal: "The Lost Canals of Uznair or The Shifting Altars of Uznair" },
+  { id: 12243, name: "Timeworn Dragonskin Map", lv: 60, xpac: "Heavensward", grade: 8, portal: "The Aquapolis" },
+  { id: 6692, name: "Timeworn Peisteskin Map", lv: 50, xpac: "A Realm Reborn", grade: 5, portal: null },
+];
+const LEVELS = [100, 90, 80, 70, 60, 50];
+
+const saved = (() => { try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { return {}; } })();
+const state = {
+  level: LEVELS.includes(saved.level) ? saved.level : 100,
+  qty: saved.qty >= 1 && saved.qty <= 9 ? saved.qty : 3,
+  region: MarketRegion.load(),
+};
+const market = new Map();   // item id -> { rows: [{p, q, w}], updated }
+let loadToken = 0, loadedAt = null, failed = false;
+
+function save() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ level: state.level, qty: state.qty })); } catch (e) {}
+}
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = n => new Intl.NumberFormat("en").format(Math.round(n));
+const marketName = () => MarketRegion.LABELS[state.region] || state.region;
+function ago(ts) {
+  if (!ts) return "";
+  const rtf = new Intl.RelativeTimeFormat("en", { numeric: "always", style: "short" });
+  const m = Math.max(1, Math.round((Date.now() - ts) / 60000));
+  if (m < 60) return rtf.format(-m, "minute");
+  const h = Math.round(m / 60);
+  return h < 48 ? rtf.format(-h, "hour") : rtf.format(-Math.round(h / 24), "day");
+}
+
+// Cheapest set of whole listings that adds up to at least `need` maps (a 0/1 knapsack,
+// since a listing of several maps has to be bought as a stack).
+function cheapest(rows, need) {
+  let best = Array(need + 1).fill(null);
+  best[0] = { cost: 0, picks: [] };
+  for (const r of rows) {
+    const next = best.slice();
+    for (let have = 0; have <= need; have++) {
+      if (!best[have]) continue;
+      const to = Math.min(need, have + r.q);
+      const cost = best[have].cost + r.p * r.q;
+      if (!next[to] || cost < next[to].cost) next[to] = { cost, picks: best[have].picks.concat(r) };
+    }
+    best = next;
+  }
+  return best[need];
+}
+
+function plan(id) {
+  const m = market.get(id);
+  if (!m) return null;
+  const any = cheapest(m.rows, state.qty);
+  const byWorld = new Map();
+  for (const r of m.rows) { if (!byWorld.has(r.w)) byWorld.set(r.w, []); byWorld.get(r.w).push(r); }
+  let one = null;
+  for (const [w, rows] of byWorld) {
+    const c = cheapest(rows, state.qty);
+    if (c && (!one || c.cost < one.cost)) one = { cost: c.cost, world: w };
+  }
+  return { any, one, updated: m.updated };
+}
+
+// "Siren ×2, Faerie" from a list of picked listings.
+function worlds(picks) {
+  const count = new Map();
+  for (const p of picks) count.set(p.w, (count.get(p.w) || 0) + p.q);
+  return [...count].sort((a, b) => b[1] - a[1]).map(([w, n]) => (n > 1 ? `${w} ×${n}` : w)).join(", ");
+}
+
+// ---- Rendering
+function renderControls() {
+  $("#levels").innerHTML = LEVELS.map(l => `<button type="button" class="pill" data-lv="${l}" aria-pressed="${l === state.level}">${l}</button>`).join("");
+  $("#qty").innerHTML = Array.from({ length: 9 }, (_, i) => i + 1).map(n => `<option value="${n}"${n === state.qty ? " selected" : ""}>${n}</option>`).join("");
+}
+
+function renderStatus() {
+  const el = $("#status");
+  el.className = failed ? "status err" : "status";
+  if (failed) el.textContent = "Universalis did not answer. Press Refresh prices to try again.";
+  else if (!loadedAt) el.textContent = `Loading prices for ${marketName()}…`;
+  else el.textContent = `Prices for ${marketName()}, loaded at ${loadedAt.toLocaleTimeString("en", { hour: "numeric", minute: "2-digit" })}.`;
+}
+
+function buyHtml(m) {
+  if (!loadedAt && !failed) return `<div class="buy"><span class="none">Loading price…</span></div>`;
+  const p = plan(m.id);
+  if (!p) return `<div class="buy"><span class="none">No price data</span></div>`;
+  const seen = p.updated ? `<span class="seen">Listings seen ${esc(ago(p.updated))}</span>` : "";
+  if (!p.any) {
+    return `<div class="buy"><span class="bl">${state.qty} map${state.qty > 1 ? "s" : ""}</span><span class="none">Fewer than ${state.qty} listed in ${esc(marketName())}</span>${seen}</div>`;
+  }
+  const spread = new Set(p.any.picks.map(x => x.w)).size;
+  const alt = spread > 1 && p.one
+    ? `<span class="alt">One world: ${num(p.one.cost)} gil on ${esc(p.one.world)}</span>`
+    : spread > 1 ? `<span class="alt">No single world has ${state.qty}</span>` : "";
+  return `<div class="buy"><span class="bl">Cheapest ${state.qty}</span>
+    <span class="pr">${num(p.any.cost)} <small>gil</small></span>
+    <span class="wh">${esc(worlds(p.any.picks))}</span>${alt}${seen}</div>`;
+}
+
+function mapHtml(m) {
+  const img = `<img src="${ICON(ICON_PATHS[m.id])}" alt="" width="40" height="40" loading="lazy" onerror="this.style.visibility='hidden'">`;
+  const portal = m.portal ? `<p class="portal">Portal: <b>${esc(m.portal)}</b></p>` : `<p class="portal">No treasure dungeon portal</p>`;
+  return `<li class="map"><span class="frame">${img}</span>
+    <div><h3><a href="${UNI(m.id)}" target="_blank" rel="noopener noreferrer">${esc(m.name)}</a></h3>
+      <ul class="facts"><li>Lv ${m.lv}</li><li>${esc(m.xpac)}</li><li>Grade ${m.grade}</li></ul>${portal}</div>
+    ${buyHtml(m)}</li>`;
+}
+
+function render() {
+  renderStatus();
+  const doable = MAPS.filter(m => m.lv <= state.level);
+  const top = doable.length ? doable[0].lv : null;
+  const pick = doable.filter(m => m.lv === top);
+  const older = doable.filter(m => m.lv !== top);
+  $("#list").innerHTML =
+    `<p class="group-h pick">Matches a level ${state.level} group</p><ul class="maps pick">${pick.map(mapHtml).join("")}</ul>` +
+    (older.length ? `<p class="group-h">Older maps the group can also run</p><ul class="maps">${older.map(mapHtml).join("")}</ul>` : "");
+
+  const priced = pick.map(m => plan(m.id)).filter(p => p && p.any);
+  $("#copyRow").hidden = !loadedAt || !priced.length;
+  if (priced.length) {
+    const lo = Math.min(...priced.map(p => p.any.cost));
+    $("#copyTotal").innerHTML = pick.length > 1
+      ? `${state.qty} maps from <b>${num(lo)} gil</b>, depending on which you pick`
+      : `${state.qty} maps for <b>${num(lo)} gil</b>`;
+  }
+}
+
+// ---- Prices
+async function fetchMarket(region) {
+  const ids = MAPS.map(m => m.id).join(",");
+  const url = `https://universalis.app/api/v2/${encodeURIComponent(region)}/${ids}?listings=60&entries=0&fields=items.itemID,items.lastUploadTime,items.listings.pricePerUnit,items.listings.quantity,items.listings.worldName`;
+  for (let a = 1; a <= 3; a++) {
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 15000);
+      const res = await fetch(url, { signal: ctrl.signal });
+      clearTimeout(timer);
+      if (res.ok) return (await res.json()).items || {};
+    } catch (e) { /* retry */ }
+    if (a < 3) await new Promise(r => setTimeout(r, 600 * a));
+  }
+  throw new Error("Universalis did not answer");
+}
+
+async function loadPrices() {
+  const token = ++loadToken;
+  failed = false;
+  loadedAt = null;
+  render();
+  $("#refresh").disabled = true;
+  try {
+    const items = await fetchMarket(state.region);
+    if (token !== loadToken) return;
+    market.clear();
+    for (const m of MAPS) {
+      const it = items[m.id];
+      // A single-world market has no worldName on its listings.
+      const rows = (it && it.listings || []).map(l => ({ p: l.pricePerUnit, q: l.quantity || 1, w: l.worldName || marketName() }));
+      market.set(m.id, { rows, updated: it && it.lastUploadTime || 0 });
+    }
+    loadedAt = new Date();
+  } catch (e) {
+    if (token !== loadToken) return;
+    failed = true;
+  } finally {
+    if (token === loadToken) $("#refresh").disabled = false;
+  }
+  render();
+}
+
+// ---- Events
+$("#levels").addEventListener("click", e => {
+  const b = e.target.closest(".pill");
+  if (!b) return;
+  state.level = Number(b.dataset.lv);
+  save();
+  renderControls();
+  render();
+});
+$("#qty").addEventListener("change", e => { state.qty = Number(e.target.value); save(); render(); });
+$("#region").addEventListener("change", e => {
+  state.region = e.target.value;
+  MarketRegion.save(state.region);
+  market.clear();
+  loadPrices();
+});
+$("#refresh").addEventListener("click", loadPrices);
+
+$("#copyList").addEventListener("click", async e => {
+  const btn = e.currentTarget;
+  const top = MAPS.find(m => m.lv <= state.level).lv;
+  const lines = [`Maps night (level ${state.level} group), ${state.qty} maps, ${marketName()}:`];
+  for (const m of MAPS.filter(x => x.lv === top)) {
+    const p = plan(m.id);
+    if (!p || !p.any) { lines.push(`${m.name}: not enough listed`); continue; }
+    let line = `${m.name}: ${num(p.any.cost)} gil (${worlds(p.any.picks)})`;
+    if (p.one && new Set(p.any.picks.map(x => x.w)).size > 1) line += `, or ${num(p.one.cost)} gil all on ${p.one.world}`;
+    lines.push(line);
+  }
+  try {
+    await navigator.clipboard.writeText(lines.join("\n"));
+    btn.textContent = "Copied";
+  } catch (err) {
+    btn.textContent = "Could not copy";
+  }
+  setTimeout(() => { btn.textContent = "Copy shopping list"; }, 1600);
+});
+
+// ---- Start
+MarketRegion.populate($("#region"));
+$("#region").value = state.region;
+if ($("#region").value !== state.region) { state.region = "North-America"; $("#region").value = state.region; }
+renderControls();
+loadPrices();
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "dateModified": "2026-11-28",
+  "name": "FFXIV Treasure Maps: What to Buy for Maps Night",
+  "description": "Pick the lowest level in your group and how many maps you want, and see which FFXIV party treasure maps to buy and the cheapest worlds to buy them on, with live Universalis prices.",
+  "url": "https://xivkit.com/treasure-maps.html",
+  "image": "https://xivkit.com/og-treasure-maps.png",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "XIVKit",
+    "url": "https://xivkit.com/"
+  }
+}
+</script>
+</body>
+</html>
