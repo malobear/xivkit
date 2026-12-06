@@ -40,5 +40,9 @@
   "crafted-gear": {
     "patch": null,
     "updated": "2026-11-20"
+  },
+  "treasure-maps": {
+    "patch": "7.57",
+    "updated": "2026-11-28"
   }
 }
