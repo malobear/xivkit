@@ -31,6 +31,7 @@ const CARDS = [
   { name: "msq-tracker", title: "MSQ tracker with a shareable link", description: "Track your Main Scenario Quest progress, with your current quest in a link you can paste and a PNG progress card to share.", tags: ["tool", "msq", "tracker"] },
   { name: "currency-planner", title: "Currency planner: what to buy before Evercold", description: "Pick a currency and see what it buys: the best items for gil at live prices, what is worth collecting, and whether to spend it before 8.0.", tags: ["tool", "market", "currency"] },
   { name: "housing-for-beginners", theme: "nocturne", kicker: "Guide \u00b7 Housing", title: "Welcome home, little house owner.", description: "Pick your estate size to see your limits, tick off the first steps, and learn the permits, the 45-day timer and the cheap ways to furnish.", tags: ["first steps", "limits", "upkeep", "utilities"] },
+  { name: "second-hunt-for-astronomy", title: "Second Hunt for Astronomy: what's worth the tomes", description: "Every reward in the trove, where else it drops, market board prices, and a straight verdict on the tomestones.", tags: ["guide", "market", "tomestones"] },
   { name: "hunt-for-astronomy", title: "Hunt for Astronomy: what's worth the tomes", description: "Every reward in the trove, where else it drops, market board prices, and a straight verdict on the tomestones.", tags: ["guide", "market", "tomestones"] },
 ];
 

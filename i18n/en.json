@@ -35,7 +35,12 @@
           "keyboundBrawler": "Another event shop with a mount: what each reward costs in MGC and how many runs it takes.",
           "currencyPlanner": "Everything else your currencies buy, ranked by what it sells for on the market board."
         },
+        "secondHuntForAstronomy": {
+          "tradeInMounts": "Weighing a mount here? Compare it with every other mount you can trade in for.",
+          "currencyPlanner": "Sitting on other currencies too? See which items turn them into the most gil."
+        },
         "huntForAstronomy": {
+          "secondHuntForAstronomy": "The second round is on now: every reward, where else it drops, and what it sells for today.",
           "tradeInMounts": "Weighing the mount here? Compare it with every other mount you can trade in for.",
           "keyboundBrawler": "The other current event shop: what every reward costs in MGC and how long the grind is."
         },
@@ -201,6 +206,7 @@
     "heavenswhere": "Interactive maps for hunts, gathering nodes, aether currents, and treasure (currently showing a maintenance page, recheck before relying on it)",
     "jumppuzzlemacro": "Timed macro technique for producing consistent, specific jump distances, with copyable macros and a calibration spot, useful for precision jumping puzzles",
     "huntforastronomy": "Every reward in the Hunt for Astronomy trove, its alternate sources, market board prices, and a straight verdict on what's worth the tomestones",
+    "secondhuntforastronomy": "Every reward in the Second Hunt for Astronomy trove, its alternate sources, live market board prices, and a straight verdict on what's worth the tomestones",
     "tradeinmounts": "Every FFXIV mount unlocked by trading in items or currency, with live market board prices and a straight verdict: grind it out, or buy your way there",
     "inventorydecluttering": "A keep, bank, or discard decision tree for a full bag or retainer, with storage tips, ways to sell or desynthesize, and the short list of items that never come back once discarded",
     "retainerventurestool": "Rank every retainer venture by what it earns on the market board for your retainer's class, level, and stats, with live prices and how fast the haul actually sells",
@@ -343,7 +349,7 @@
   "hfa": {
     "hero": {
       "h1": "Hunt for Astronomy: what's worth the tomes",
-      "lede": "Every item in the First Hunt for Astronomy trove, where else it drops, what it goes for on the market board, and a straight call on whether the event is the right way to get it. Tick what you want and it keeps a running tomestone total.",
+      "lede": "Every item in the First Hunt for Astronomy Moogle Treasure Trove (the mogtome event), where else it drops, what it goes for on the market board, and a straight call on whether the event is the right way to get it. Tick what you want and it keeps a running tomestone total.",
       "factEvent": "Event:",
       "factMog": "Mogpendium claims:",
       "factShop": "Shop exchanges:"
@@ -678,6 +684,249 @@
       "loading": "Loading live prices… {{done}} of {{total}}"
     }
   },
+  "hfa2": {
+    "hero": {
+      "h1": "Second Hunt for Astronomy: what's worth the tomes",
+      "lede": "Every item in the Second Hunt for Astronomy Moogle Treasure Trove (the mogtome event), where else it drops, what it goes for on the market board, and a straight call on whether the event is the right way to get it. Tick what you want and it keeps a running tomestone total."
+    },
+    "short": {
+      "sub": "A better shop than the first one if you want gil. The uolon horn is still the headline, but the dodo horn, both Company glamour pieces and the Eden orchestrion roll were each selling for well over 10,000 gil a tome in the event's first week. The rest is mostly easy to get elsewhere."
+    },
+    "fomo": {
+      "item1Bold": "You can still get all 10 horn tokens if you start this week.",
+      "item1": "{bold} The event spans six weekly resets (Dec 1 through Jan 5). Each weekly minimog challenge gives 1 token and the ultimog gives 5 once, so that's 11 if you started on day one and 10 if you missed the first week. Tokens left over from the First Hunt count too, and any shortfall can be bought at 30 tomes a token.",
+      "item2Bold": "Genuinely trove-only:",
+      "item2": "{bold} the uolon horn and its tokens. Everything else has a permanent source: a duty, a FATE, a craft, a Triple Triad NPC, or another currency.",
+      "item3Bold": "Sell early.",
+      "item3": "{bold} Every tradeable item here gets flooded as people cash in tomes. The prices quoted in the notes are from the first week; the live numbers below show how far they've slid since.",
+      "item4Bold": "MGP card, both special maps and the job mastery prisms are trove regulars.",
+      "item4": "{bold} They're also stocked in the older irregular tomestone exchanges, so there's no rush."
+    },
+    "footer": {
+      "src5": "Tomestone payouts per objective aren't listed on the event page; check the Mogpendium in game for the exact numbers. Gil-per-tome figures quoted in the notes are North American prices from the event's first week."
+    },
+    "items": {
+      "2650": {
+        "kind": "Glamour (head)",
+        "take": "Same story as the tabard: big listings, slow sales (about one a day in NA). The best gil per tome in the shop if it sells, but don't count on a quick flip.",
+        "other": [
+          "Crafted, Leatherworker level 55 (Master Leatherworker III)"
+        ]
+      },
+      "2993": {
+        "kind": "Glamour (body)",
+        "take": "Craftable from a master recipe book, but listings sit near a million gil. Great gil per tome on paper, though only a few sell each day, so expect to wait for a buyer.",
+        "other": [
+          "Crafted, Weaver level 55 (Master Weaver III)"
+        ]
+      },
+      "12986": {
+        "kind": "Glamour (earrings)",
+        "take": "Untradeable, and otherwise a random drop from a single FATE. 30 tomes is the easy way if you want the look.",
+        "other": [
+          "FATE drop, Metal Gears Revengeance 2"
+        ]
+      },
+      "13168": {
+        "kind": "Glamour (body)",
+        "take": "Old dungeon drop you can steamroll unsynced. Fine as a leftover-tome buy if you want the look.",
+        "other": [
+          "Duty drop, Saint Mocianne's Arboretum or Pharos Sirius (Hard)"
+        ]
+      },
+      "13180": {
+        "kind": "Glamour (body)",
+        "take": "Old dungeon drop you can steamroll unsynced. Fine as a leftover-tome buy if you want the look.",
+        "other": [
+          "Duty drop, Saint Mocianne's Arboretum or Pharos Sirius (Hard)"
+        ]
+      },
+      "13192": {
+        "kind": "Glamour (body)",
+        "take": "Old dungeon drop you can steamroll unsynced. Fine as a leftover-tome buy if you want the look.",
+        "other": [
+          "Duty drop, Saint Mocianne's Arboretum or Pharos Sirius (Hard)"
+        ]
+      },
+      "13198": {
+        "kind": "Glamour (body)",
+        "take": "Old dungeon drop you can steamroll unsynced. Fine as a leftover-tome buy if you want the look.",
+        "other": [
+          "Duty drop, Saint Mocianne's Arboretum or Pharos Sirius (Hard)"
+        ]
+      },
+      "16784": {
+        "kind": "50,000 MGP",
+        "take": "Only worth it if you're short MGP for a specific Gold Saucer item. It's in every trove and the older tomestone exchanges too.",
+        "other": [
+          "Also sold for older irregular tomestones (Aphorism, Pageantry)",
+          "Wondrous Tails second-chance points: 2 cards for completing 2 lines, 20 for completing all 3",
+          "Also drops from unwrapping a Wrapped Present"
+        ]
+      },
+      "17524": {
+        "kind": "Minion",
+        "take": "Otherwise 800 Skybuilders' Scrip in The Firmament. At 7 tomes this is the easy route if you don't craft or gather for Ishgard.",
+        "other": [
+          "800 Skybuilders' Scrip from Enie (The Firmament)"
+        ]
+      },
+      "20243": {
+        "kind": "Triple Triad card",
+        "take": "Not trove-exclusive: you can win it from Ercanbald in Rhalgr's Reach instead. Still needs the main scenario quest A Haven for the Bold either way.",
+        "other": [
+          "Triple Triad match, Ercanbald (Rhalgr's Reach, X:9.8 Y:9.7)"
+        ]
+      },
+      "20550": {
+        "kind": "Mount",
+        "take": "Normally 99 Revel Totems from The Pool of Tribute (Extreme). 30 tomes is a bargain by comparison.",
+        "other": [
+          "Duty drop, The Pool of Tribute (Extreme)",
+          "99 Revel Totems at the totem exchange",
+          "50 Irregular Tomestones of Pageantry in the older trove exchange"
+        ]
+      },
+      "20559": {
+        "kind": "Chocobo barding",
+        "take": "Untradeable, and otherwise a FATE drop in The Peaks. Cheap enough here if you collect bardings.",
+        "other": [
+          "FATE drop, Rattle and Humbaba (The Peaks)"
+        ]
+      },
+      "21183": {
+        "kind": "Triple Triad card",
+        "take": "Not trove-exclusive: you can win it from Garima in The Fringes instead. Still needs the quest Delicate as a Flower either way.",
+        "other": [
+          "Triple Triad match, Garima (The Fringes, X:28.2 Y:19.9)"
+        ]
+      },
+      "22387": {
+        "kind": "Triple Triad card",
+        "take": "A four-star card you can also win from Kikimo in Kugane. Worth the 7 tomes if NPC drop luck has been bad; needs the main scenario quest By the Grace of Lord Lolorito.",
+        "other": [
+          "Triple Triad match, Kikimo (Kugane, X:8.6 Y:14.0)"
+        ]
+      },
+      "22462": {
+        "kind": "Emote",
+        "take": "Teaches the Winded emote. The permanent route is 6 Mythic Clan Mark Logs from Eschina in Rhalgr's Reach, so the trove is easier unless you already have those.",
+        "other": [
+          "6 Mythic Clan Mark Logs from Eschina (Rhalgr's Reach)"
+        ]
+      },
+      "23023": {
+        "kind": "Mount",
+        "take": "A tradeable mount that was selling for around 19,000 gil per tome in the first week. If you want the dodo for yourself it's a fine use of tomes; otherwise it's one of the best things here to sell.",
+        "other": [
+          "Random from the Materiel Container 4.0 (Grand Company, 20,000 seals)",
+          "Bronze and silver treasure coffers in The Occult Crescent: North Horn",
+          "Platinum-haloed sacks from Heaven-on-High floors 71 to 100"
+        ]
+      },
+      "23037": {
+        "kind": "Chocobo barding",
+        "take": "Craftable and found in Bozja lockboxes, but it was listing around 50,000 gil, about 10,000 per tome. A tidy sell for 5 tomes.",
+        "other": [
+          "Crafted, Weaver level 70 (Master Weaver VI)",
+          "Southern Front and Zadnor lockboxes"
+        ]
+      },
+      "24304": {
+        "kind": "Orchestrion roll",
+        "take": "Around 40,000 gil on the board in the first week for just 3 tomes, roughly 13,000 per tome. One of the best cheap sells here.",
+        "other": [
+          "2 Sigmascape Bolts (from the Sigmascape normal raids)",
+          "30 Irregular Tomestones of Pageantry in the older trove exchange"
+        ]
+      },
+      "25005": {
+        "kind": "Fashion accessory effect",
+        "take": "Tome sink for the last few you can't spend. Tradeable but can't be listed on the board.",
+        "other": [
+          "Sold in every current and past irregular tomestone exchange"
+        ]
+      },
+      "32856": {
+        "kind": "Minion",
+        "take": "Drops in Matoya's Relict, an easy dungeon to run unsynced, and was selling for around 8,000 gil per tome. Fine to sell; if you want one for yourself, farm the dungeon instead.",
+        "other": [
+          "Duty drop, Matoya's Relict"
+        ]
+      },
+      "33118": {
+        "kind": "Orchestrion roll",
+        "take": "Drops in Eden's Promise: Eternity, but it was selling for about 13,500 gil per tome in the first week. Good to sell; if you just want the song, buy it once the price drops.",
+        "other": [
+          "Duty drop, Eden's Promise: Eternity"
+        ]
+      },
+      "33144": {
+        "kind": "Glamour (coffer)",
+        "take": "A tradeable coffer with the casual jacket, halfslops and boots. Around 10,000 gil per tome in the first week, a good cheap sell.",
+        "other": [
+          "Kupo of Fortune (Ishgardian Restoration)"
+        ]
+      },
+      "33685": {
+        "kind": "Mount",
+        "take": "Normally 99 Diamond Totems, which means a lot of Cloud Deck (Extreme) runs. 50 tomes is far less work if you want it.",
+        "other": [
+          "Duty drop, The Cloud Deck (Extreme)",
+          "99 Diamond Totems at the totem exchange"
+        ]
+      },
+      "38591": {
+        "kind": "Furnishing (wall-mounted)",
+        "take": "A level 90 Weaver craft, around 11,000 gil on the board. Buy it.",
+        "other": [
+          "Crafted, Weaver level 90"
+        ]
+      },
+      "38592": {
+        "kind": "Furnishing (wall-mounted)",
+        "take": "A level 90 Weaver craft that sells for a couple of thousand gil. Buy it.",
+        "other": [
+          "Crafted, Weaver level 90"
+        ]
+      },
+      "38617": {
+        "kind": "Furnishing (tabletop)",
+        "take": "A level 90 Culinarian craft that lists for a few thousand gil. Buy it off the board and keep your tomes.",
+        "other": [
+          "Crafted, Culinarian level 90"
+        ]
+      },
+      "39918": {
+        "kind": "Level 90 treasure map",
+        "take": "Guaranteed portal, so decent value if you run maps with your FC or friends. A trove regular, no urgency.",
+        "other": [
+          "Also sold for Irregular Tomestones of Aphorism in the previous exchange"
+        ]
+      },
+      "44349": {
+        "kind": "Level 100 treasure map",
+        "take": "Level 100 guaranteed portal. Same logic: good for a map night, not worth grinding for.",
+        "other": [
+          "Trove exchange only, returns across hunts"
+        ]
+      },
+      "50440": {
+        "kind": "Mount",
+        "take": "The headline reward again. If you didn't get it in the First Hunt, this is the one thing worth planning your weeks around: do the weekly minimog every week and the ultimog once. Tokens saved from the First Hunt still count.",
+        "other": [
+          "Only sold in the irregular tomestone exchange, for 100 Astronomy II tomes plus 10 uolon horn tokens"
+        ]
+      },
+      "51752": {
+        "kind": "Exchange token",
+        "take": "Only buy these to close a gap. Count what the weekly challenges will still give you first; 30 tomes is a lot for one token.",
+        "other": [
+          "1 from each weekly minimog challenge, 5 from the ultimog challenge (once), plus any left over from the First Hunt"
+        ]
+      }
+    }
+  },
   "cp": {
     "h1": "Currency planner: what to buy before Evercold",
     "lede": "Pick a currency you have piling up and see what it buys: the items that sell best on the market board right now, what's worth keeping for your collection, and whether to spend it before 8.0 or hold on to it.",
@@ -847,8 +1096,8 @@
       "description": "Dalamud plugins I actually use for FFXIV: client-side tools, some from the default plugin directory, some added as custom/experimental repos."
     },
     "huntForAstronomy": {
-      "title": "FFXIV Hunt for Astronomy Rewards: Worth the Tomes? | XIVKit",
-      "description": "Every reward in FFXIV's Hunt for Astronomy trove, where else it drops, what it sells for on the market board, and a straight verdict on whether it's worth the tomestones. Filterable, with a running tomestone budget tracker."
+      "title": "FFXIV Moogle Treasure Trove: Hunt for Astronomy Rewards | XIVKit",
+      "description": "Every reward in FFXIV's Moogle Treasure Trove: Hunt for Astronomy, where else it drops, what it sells for on the market board, and a straight verdict on whether it's worth your mogtomes. Filterable, with a running tomestone budget tracker."
     },
     "msqTracker": {
       "title": "FFXIV MSQ Tracker with a Shareable Link | XIVKit",
@@ -857,6 +1106,10 @@
     "currencyPlanner": {
       "title": "FFXIV Currency Planner: What to Buy Before Evercold | XIVKit",
       "description": "Pick an FFXIV currency (tomestones, scrips, bicolor gemstones, seals, MGP and more) and see what to buy with it before Evercold: the best items for gil with live market prices, what's worth collecting, and whether to spend it before 8.0."
+    },
+    "secondHuntForAstronomy": {
+      "title": "FFXIV Moogle Treasure Trove: Second Hunt for Astronomy Rewards | XIVKit",
+      "description": "Every reward in FFXIV's Moogle Treasure Trove: Second Hunt for Astronomy, where else it drops, what it sells for on the market board, and a straight verdict on whether it's worth your mogtomes. Filterable, with a running tomestone budget tracker."
     }
   },
   "hh": {

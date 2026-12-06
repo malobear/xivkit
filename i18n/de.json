@@ -42,7 +42,8 @@
         },
         "huntForAstronomy": {
           "tradeInMounts": "Überlegst du, das Reittier hier zu holen? Vergleiche es mit allen anderen Reittieren, die du eintauschen kannst.",
-          "keyboundBrawler": "Der andere aktuelle Event-Shop: was jede Belohnung in MGC kostet und wie lang der Grind ist."
+          "keyboundBrawler": "Der andere aktuelle Event-Shop: was jede Belohnung in MGC kostet und wie lang der Grind ist.",
+          "secondHuntForAstronomy": "Teil 2 läuft gerade: jede Belohnung, wo sie sonst droppt und was sie jetzt einbringt."
         },
         "keyboundBrawler": {
           "huntForAstronomy": "Der andere aktuelle Event-Shop: alle Belohnungen, wo sie sonst droppen und für wie viel sie sich verkaufen.",
@@ -55,6 +56,10 @@
         "fanfestBingo": {
           "huntForAstronomy": "Ein weiteres Event, das du im Blick haben solltest: alle Belohnungen von Hunt for Astronomy und ob sie ihre Steine wert sind.",
           "keyboundBrawler": "Ein weiteres Event, das du im Blick haben solltest: was jede Belohnung von Keybound Brawler in MGC kostet und wie viele Runden du brauchst."
+        },
+        "secondHuntForAstronomy": {
+          "tradeInMounts": "Liebäugelst du mit einem Reittier hier? Vergleiche es mit jedem anderen Reittier, das du eintauschen kannst.",
+          "currencyPlanner": "Sitzt du auch auf anderen Währungen? Sieh, welche Items daraus das meiste Gil machen."
         }
       }
     }
@@ -201,6 +206,7 @@
     "heavenswhere": "Interaktive Karten für Jagden, Sammelpunkte, Ätherströme und Schätze (zeigt derzeit eine Wartungsseite, vor Verwendung nochmal prüfen)",
     "jumppuzzlemacro": "Getimte Makro-Technik für gleichbleibende, gezielte Sprungweiten, mit kopierbaren Makros und einer Kalibrierstelle, nützlich für Präzisions-Sprungrätsel",
     "huntforastronomy": "Alle Belohnungen aus dem Tausch für Astronomische Abenteuer, ihre alternativen Bezugsquellen, Marktpreise und eine klare Einschätzung, wofür sich die Ungewöhnlichen Allagischen Steine wirklich lohnen",
+    "secondhuntforastronomy": "Alle Belohnungen aus dem Tausch für Astronomische Abenteuer, Teil 2, ihre alternativen Bezugsquellen, Live-Marktpreise und eine klare Einschätzung, wofür sich die Ungewöhnlichen Allagischen Steine wirklich lohnen",
     "tradeinmounts": "Jedes FFXIV-Reittier, das durch das Eintauschen von Gegenständen oder Währung freigeschaltet wird, mit Live-Marktbrettpreisen und einer klaren Einschätzung: erfarmen oder direkt kaufen",
     "inventorydecluttering": "Ein Entscheidungsbaum für volle Taschen und Gehilfen: behalten, einlagern oder wegwerfen. Mit Lagertipps, Wegen zum Verkaufen oder Extrahieren und der kurzen Liste von Gegenständen, die nach dem Wegwerfen nie zurückkommen",
     "retainerventurestool": "Alle Gehilfen-Aufträge nach ihrem Marktbrett-Ertrag für Klasse, Stufe und Werte deines Gehilfen sortiert, mit Live-Preisen und der Information, wie schnell sich die Ausbeute wirklich verkauft",
@@ -678,6 +684,249 @@
       "loading": "Live-Preise werden geladen… {{done}} von {{total}}"
     }
   },
+  "hfa2": {
+    "hero": {
+      "h1": "Second Hunt for Astronomy: Wofür sich die Steine lohnen",
+      "lede": "Alle Gegenstände im Tausch von Astronomische Abenteuer, Teil 2, ihre alternativen Bezugsquellen, die Preise auf dem Marktbrett und eine klare Einschätzung, ob sich der Tausch dafür lohnt. Hake an, was du willst, und die Gesamtsumme an Steinen wird laufend berechnet."
+    },
+    "short": {
+      "sub": "Für Gil ein besserer Shop als der erste. Das Uolon-Horn bleibt die Hauptbelohnung, aber das Dodo-Horn, beide Gesellschafts-Glamourteile und die Eden-Orchestrion-Walze brachten in der ersten Eventwoche jeweils deutlich über 10.000 Gil pro Stein. Der Rest ist meist anderswo leicht zu bekommen."
+    },
+    "fomo": {
+      "item1Bold": "Wer diese Woche anfängt, bekommt noch alle 10 Horn-Marken.",
+      "item1": "{bold} Das Event umfasst sechs wöchentliche Resets (1. Dezember bis 5. Januar). Jede wöchentliche Minimog-Herausforderung gibt 1 Marke und die Ultimog-Herausforderung einmalig 5. Das sind 11, wenn du am ersten Tag angefangen hast, und 10, wenn du die erste Woche verpasst hast. Übrige Marken aus Teil 1 zählen ebenfalls, und was fehlt, kannst du für 30 Steine pro Marke kaufen.",
+      "item2Bold": "Wirklich nur im Tausch erhältlich:",
+      "item2": "{bold} das Uolon-Horn und seine Marken. Alles andere hat eine dauerhafte Quelle: eine Instanz, ein FATE, Herstellung, einen Triple-Triad-NPC oder eine andere Währung.",
+      "item3Bold": "Früh verkaufen.",
+      "item3": "{bold} Jedes handelbare Item hier flutet den Markt, sobald alle ihre Steine eintauschen. Die Preise in den Notizen stammen aus der ersten Woche; die Live-Preise unten zeigen, wie weit sie seitdem gefallen sind.",
+      "item4Bold": "Die MGP-Karte, beide Spezialkarten und die Job-Mastery-Prismen sind feste Tausch-Regulars.",
+      "item4": "{bold} Sie sind auch in den älteren Tauschen für ungewöhnliche Steine erhältlich, es besteht also keine Eile."
+    },
+    "footer": {
+      "src5": "Die Steinzahl pro Ziel steht nicht auf der Eventseite; die genauen Zahlen findest du im Spiel im Mogpendium. Die Gil-pro-Stein-Angaben in den Notizen sind nordamerikanische Preise aus der ersten Eventwoche."
+    },
+    "items": {
+      "2650": {
+        "kind": "Glamour (Kopf)",
+        "take": "Wie beim Wappenrock: hohe Listungen, langsame Verkäufe (etwa einer am Tag in NA). Das beste Gil pro Stein im Shop, wenn es sich verkauft, aber rechne nicht mit einem schnellen Flip.",
+        "other": [
+          "Herstellung, Gerber Stufe 55 (Meisterbuch Gerber III)"
+        ]
+      },
+      "2993": {
+        "kind": "Glamour (Oberteil)",
+        "take": "Mit einem Meisterbuch herstellbar, aber die Listungen liegen nahe einer Million Gil. Auf dem Papier tolles Gil pro Stein, doch es verkaufen sich nur wenige am Tag, also stell dich aufs Warten ein.",
+        "other": [
+          "Herstellung, Weber Stufe 55 (Meisterbuch Weber III)"
+        ]
+      },
+      "12986": {
+        "kind": "Glamour (Ohrringe)",
+        "take": "Nicht handelbar und sonst nur ein zufälliger Drop aus einem einzigen FATE. 30 Steine sind der einfache Weg, wenn du den Look willst.",
+        "other": [
+          "FATE-Drop, Metal Gears Revengeance 2"
+        ]
+      },
+      "13168": {
+        "kind": "Glamour (Oberteil)",
+        "take": "Alter Dungeon-Drop, den du ungesyncht überrollen kannst. In Ordnung als Kauf mit übrigen Steinen, wenn dir der Look gefällt.",
+        "other": [
+          "Instanz-Drop, Saint Mocianne's Arboretum oder Pharos Sirius (Hard)"
+        ]
+      },
+      "13180": {
+        "kind": "Glamour (Oberteil)",
+        "take": "Alter Dungeon-Drop, den du ungesyncht überrollen kannst. In Ordnung als Kauf mit übrigen Steinen, wenn dir der Look gefällt.",
+        "other": [
+          "Instanz-Drop, Saint Mocianne's Arboretum oder Pharos Sirius (Hard)"
+        ]
+      },
+      "13192": {
+        "kind": "Glamour (Oberteil)",
+        "take": "Alter Dungeon-Drop, den du ungesyncht überrollen kannst. In Ordnung als Kauf mit übrigen Steinen, wenn dir der Look gefällt.",
+        "other": [
+          "Instanz-Drop, Saint Mocianne's Arboretum oder Pharos Sirius (Hard)"
+        ]
+      },
+      "13198": {
+        "kind": "Glamour (Oberteil)",
+        "take": "Alter Dungeon-Drop, den du ungesyncht überrollen kannst. In Ordnung als Kauf mit übrigen Steinen, wenn dir der Look gefällt.",
+        "other": [
+          "Instanz-Drop, Saint Mocianne's Arboretum oder Pharos Sirius (Hard)"
+        ]
+      },
+      "16784": {
+        "kind": "50.000 MGP",
+        "take": "Nur sinnvoll, wenn dir MGP für ein bestimmtes Gold-Saucer-Item fehlen. Gibt es in jedem Tausch und auch in älteren Steintauschen.",
+        "other": [
+          "Auch gegen ältere ungewöhnliche Steine erhältlich (Aphorism, Pageantry)",
+          "Sonderpunkte aus Verheißungsvolle Wege: 2 Karten für 2 abgeschlossene Reihen, 20 für alle 3",
+          "Fällt auch beim Auspacken eines eingepackten Geschenks"
+        ]
+      },
+      "17524": {
+        "kind": "Minion",
+        "take": "Sonst 800 Himmelswerker-Bordmarken im Firmament. Für 7 Steine der einfache Weg, wenn du für Ishgard nicht herstellst oder sammelst.",
+        "other": [
+          "800 Himmelswerker-Bordmarken bei Enie (Firmament)"
+        ]
+      },
+      "20243": {
+        "kind": "Triple-Triad-Karte",
+        "take": "Nicht nur im Tausch: Du kannst sie auch von Ercanbald in Rhalgr's Reach gewinnen. In beiden Fällen brauchst du die Hauptszenario-Quest A Haven for the Bold.",
+        "other": [
+          "Triple-Triad-Match, Ercanbald (Rhalgr's Reach, X:9.8 Y:9.7)"
+        ]
+      },
+      "20550": {
+        "kind": "Reittier",
+        "take": "Normalerweise 99 Fest-Totems aus The Pool of Tribute (Extreme). Dagegen sind 30 Steine ein Schnäppchen.",
+        "other": [
+          "Instanz-Drop, The Pool of Tribute (Extreme)",
+          "99 Fest-Totems beim Totem-Tausch",
+          "50 Irregular Tomestones of Pageantry im älteren Tausch"
+        ]
+      },
+      "20559": {
+        "kind": "Chocobo-Zaumzeug",
+        "take": "Nicht handelbar und sonst ein FATE-Drop in The Peaks. Hier günstig genug, wenn du Zaumzeug sammelst.",
+        "other": [
+          "FATE-Drop, Rattle and Humbaba (The Peaks)"
+        ]
+      },
+      "21183": {
+        "kind": "Triple-Triad-Karte",
+        "take": "Nicht nur im Tausch: Du kannst sie auch von Garima in The Fringes gewinnen. In beiden Fällen brauchst du die Quest Delicate as a Flower.",
+        "other": [
+          "Triple-Triad-Match, Garima (The Fringes, X:28.2 Y:19.9)"
+        ]
+      },
+      "22387": {
+        "kind": "Triple-Triad-Karte",
+        "take": "Eine Vier-Sterne-Karte, die du auch von Kikimo in Kugane gewinnen kannst. Die 7 Steine wert, wenn das Drop-Glück beim NPC schlecht war; erfordert die Hauptszenario-Quest By the Grace of Lord Lolorito.",
+        "other": [
+          "Triple-Triad-Match, Kikimo (Kugane, X:8.6 Y:14.0)"
+        ]
+      },
+      "22462": {
+        "kind": "Emote",
+        "take": "Schaltet das Emote „Winded“ frei. Der dauerhafte Weg sind 6 Mythic Clan Mark Logs bei Eschina in Rhalgr's Reach, der Tausch ist also einfacher, sofern du die nicht schon hast.",
+        "other": [
+          "6 Mythic Clan Mark Logs bei Eschina (Rhalgr's Reach)"
+        ]
+      },
+      "23023": {
+        "kind": "Reittier",
+        "take": "Ein handelbares Reittier, das in der ersten Woche rund 19.000 Gil pro Stein brachte. Wenn du den Dodo selbst willst, sind die Steine gut angelegt; sonst eines der besten Verkaufsobjekte hier.",
+        "other": [
+          "Zufällig aus dem Materialcontainer 4.0 (Kompanie, 20.000 Siegel)",
+          "Bronze- und Silber-Schatztruhen in The Occult Crescent: North Horn",
+          "Platin-Beutel aus Heaven-on-High, Ebenen 71 bis 100"
+        ]
+      },
+      "23037": {
+        "kind": "Chocobo-Zaumzeug",
+        "take": "Herstellbar und in Bozja-Schatzkisten zu finden, wurde aber für rund 50.000 Gil gelistet, etwa 10.000 pro Stein. Ein ordentlicher Verkauf für 5 Steine.",
+        "other": [
+          "Herstellung, Weber Stufe 70 (Meisterbuch Weber VI)",
+          "Schatzkisten aus Southern Front und Zadnor"
+        ]
+      },
+      "24304": {
+        "kind": "Orchestrion-Walze",
+        "take": "In der ersten Woche rund 40.000 Gil auf dem Marktbrett für nur 3 Steine, also etwa 13.000 pro Stein. Einer der besten günstigen Verkäufe hier.",
+        "other": [
+          "2 Sigmascape Bolts (aus den normalen Sigmascape-Raids)",
+          "30 Irregular Tomestones of Pageantry im älteren Tausch"
+        ]
+      },
+      "25005": {
+        "kind": "Modeaccessoire-Effekt",
+        "take": "Steinsenke für die letzten Reste, die du nicht anders ausgeben kannst. Handelbar, aber nicht auf dem Marktbrett listbar.",
+        "other": [
+          "In jedem aktuellen und vergangenen Tausch für ungewöhnliche Steine erhältlich"
+        ]
+      },
+      "32856": {
+        "kind": "Minion",
+        "take": "Droppt in Matoya's Relict, einem leichten Dungeon, den man ungesyncht laufen kann, und brachte rund 8.000 Gil pro Stein. Zum Verkaufen in Ordnung; für dich selbst lieber den Dungeon farmen.",
+        "other": [
+          "Instanz-Drop, Matoya's Relict"
+        ]
+      },
+      "33118": {
+        "kind": "Orchestrion-Walze",
+        "take": "Droppt in Eden's Promise: Eternity, brachte aber in der ersten Woche etwa 13.500 Gil pro Stein. Gut zum Verkaufen; wenn du nur das Lied willst, kauf es, sobald der Preis fällt.",
+        "other": [
+          "Instanz-Drop, Eden's Promise: Eternity"
+        ]
+      },
+      "33144": {
+        "kind": "Glamour (Kiste)",
+        "take": "Eine handelbare Kiste mit Freizeitjacke, Pluderhose und Stiefeln. In der ersten Woche rund 10.000 Gil pro Stein, ein guter günstiger Verkauf.",
+        "other": [
+          "Kupo of Fortune (Wiederaufbau von Ishgard)"
+        ]
+      },
+      "33685": {
+        "kind": "Reittier",
+        "take": "Normalerweise 99 Diamant-Totems, also viele Runs in The Cloud Deck (Extreme). 50 Steine sind deutlich weniger Arbeit, wenn du es willst.",
+        "other": [
+          "Instanz-Drop, The Cloud Deck (Extreme)",
+          "99 Diamant-Totems beim Totem-Tausch"
+        ]
+      },
+      "38591": {
+        "kind": "Einrichtung (Wand)",
+        "take": "Ein Weber-Rezept auf Stufe 90, rund 11.000 Gil auf dem Marktbrett. Kaufen.",
+        "other": [
+          "Herstellung, Weber Stufe 90"
+        ]
+      },
+      "38592": {
+        "kind": "Einrichtung (Wand)",
+        "take": "Ein Weber-Rezept auf Stufe 90, das für ein paar tausend Gil verkauft wird. Kaufen.",
+        "other": [
+          "Herstellung, Weber Stufe 90"
+        ]
+      },
+      "38617": {
+        "kind": "Einrichtung (Tisch)",
+        "take": "Ein Gourmet-Rezept auf Stufe 90, das für ein paar tausend Gil gelistet wird. Vom Marktbrett kaufen und die Steine behalten.",
+        "other": [
+          "Herstellung, Gourmet Stufe 90"
+        ]
+      },
+      "39918": {
+        "kind": "Level-90-Schatzkarte",
+        "take": "Garantiertes Portal, also durchaus lohnend, wenn du mit FC oder Freunden Karten läufst. Ein Tausch-Regular, keine Eile.",
+        "other": [
+          "Im vorherigen Tausch auch gegen ungewöhnliche Steine der Aphorism erhältlich"
+        ]
+      },
+      "44349": {
+        "kind": "Level-100-Schatzkarte",
+        "take": "Garantiertes Level-100-Portal. Gleiche Logik: gut für einen Kartenabend, aber kein Grinden wert.",
+        "other": [
+          "Nur im Tausch, kehrt bei jeder Jagd zurück"
+        ]
+      },
+      "50440": {
+        "kind": "Reittier",
+        "take": "Wieder die Hauptbelohnung. Wenn du es in Teil 1 nicht bekommen hast, ist das das Einzige, wofür sich die Wochenplanung lohnt: jede Woche das Minimog, das Ultimog einmal. Aus Teil 1 aufgehobene Marken zählen weiterhin.",
+        "other": [
+          "Nur im Tausch für ungewöhnliche Steine erhältlich, für 100 Astronomy-II-Steine plus 10 Uolon-Horn-Marken"
+        ]
+      },
+      "51752": {
+        "kind": "Tauschmarke",
+        "take": "Nur kaufen, um eine Lücke zu schließen. Zähl zuerst, was die wöchentlichen Herausforderungen noch bringen; 30 Steine für eine Marke sind viel.",
+        "other": [
+          "1 pro wöchentlicher Minimog-Herausforderung, 5 aus der Ultimog-Herausforderung (einmalig), plus Reste aus Teil 1"
+        ]
+      }
+    }
+  },
   "cp": {
     "h1": "Währungsplaner: Was du vor Evercold kaufen solltest",
     "lede": "Wähle eine Währung, die sich bei dir stapelt, und sieh, was sie kauft: was sich gerade am besten auf dem Marktbrett verkauft, was sich für deine Sammlung lohnt und ob du sie vor 8.0 ausgeben oder behalten solltest.",
@@ -857,6 +1106,10 @@
     "currencyPlanner": {
       "title": "FFXIV Währungsplaner: Was du vor Evercold kaufen solltest | XIVKit",
       "description": "Wähle eine FFXIV-Währung (Steine, Scheine, Zweifarbige Edelsteine, Abzeichen, MGP und mehr) und sieh, was du vor Evercold damit kaufen solltest: die besten Gegenstände für Gil zu aktuellen Marktbrett-Preisen, was sich zum Sammeln lohnt und ob du sie vor 8.0 ausgeben solltest."
+    },
+    "secondHuntForAstronomy": {
+      "title": "FFXIV Astronomische Abenteuer Teil 2: Welche Belohnungen lohnen die Steine? | XIVKit",
+      "description": "Alle Belohnungen der Mog Mog-Kollektion Astronomische Abenteuer, Teil 2 in FFXIV: wo sie sonst droppen, was sie auf dem Marktbrett kosten und eine klare Einschätzung, ob sie die Steine wert sind. Filterbar, mit laufender Summe der Steine."
     }
   },
   "hh": {

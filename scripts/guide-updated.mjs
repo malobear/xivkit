@@ -21,6 +21,7 @@ const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "
 
 // Insert after the first line matching this, on first run (the lede under each page's H1).
 const AFTER = {
+  "second-hunt-for-astronomy": /^\s*<p class="lede" data-i18n="hfa2\.hero\.lede">.*<\/p>$/m,
   "hunt-for-astronomy": /^\s*<p class="lede" data-i18n="hfa\.hero\.lede">.*<\/p>$/m,
   "trade-in-mounts": /^\s*<p class="lede">.*<\/p>$/m,
   "retainer-ventures": /^\s*<p class="lede">.*<\/p>$/m,

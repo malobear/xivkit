@@ -42,7 +42,8 @@
         },
         "huntForAstronomy": {
           "tradeInMounts": "Vous hésitez pour la monture d'ici ? Comparez-la à toutes les autres montures obtenues par échange.",
-          "keyboundBrawler": "L'autre boutique d'événement du moment : le coût de chaque récompense en MGC et la durée du grind."
+          "keyboundBrawler": "L'autre boutique d'événement du moment : le coût de chaque récompense en MGC et la durée du grind.",
+          "secondHuntForAstronomy": "La partie 2 est en cours : chaque récompense, ses autres sources et ce qu'elle rapporte maintenant."
         },
         "keyboundBrawler": {
           "huntForAstronomy": "L'autre boutique d'événement du moment : toutes les récompenses, leurs autres sources et leur prix de vente.",
@@ -55,6 +56,10 @@
         "fanfestBingo": {
           "huntForAstronomy": "Un autre événement à préparer : toutes les récompenses de Hunt for Astronomy, et si elles valent leurs mémoquartz.",
           "keyboundBrawler": "Un autre événement à préparer : le coût de chaque récompense de Keybound Brawler en MGC et le nombre de parties nécessaires."
+        },
+        "secondHuntForAstronomy": {
+          "tradeInMounts": "Vous hésitez sur une monture ici ? Comparez-la à toutes les autres montures obtenues par échange.",
+          "currencyPlanner": "Vous accumulez d'autres monnaies ? Voyez quels objets en tirent le plus de gil."
         }
       }
     }
@@ -201,6 +206,7 @@
     "heavenswhere": "Cartes interactives pour les chasses, points de récolte, courants d'éther et trésors (affiche actuellement une page de maintenance, à revérifier avant utilisation)",
     "jumppuzzlemacro": "Technique de macro chronométrée pour obtenir des distances de saut précises et constantes, avec des macros à copier et un point de calibration, utile pour les puzzles de saut de précision",
     "huntforastronomy": "Toutes les récompenses de l'échange de la Collection Mog Mog Astronomie Kupo, leurs autres sources, les prix du marché, et un avis tranché sur ce qui vaut vraiment vos mémoquartz allagois inhabituels",
+    "secondhuntforastronomy": "Toutes les récompenses de l'échange de la Collection Mog Mog Astronomie Kupo, partie 2, leurs autres sources, les prix du marché en direct, et un avis tranché sur ce qui vaut vraiment vos mémoquartz allagois inhabituels",
     "tradeinmounts": "Toutes les montures FFXIV obtenues en échangeant des objets ou de la monnaie, avec les prix en direct de l'Hôtel des ventes et un avis tranché : farmer ou acheter directement",
     "inventorydecluttering": "Un arbre de décision pour sac ou serviteur plein : garder, stocker ou jeter. Avec des conseils de rangement, des façons de vendre ou de désintégrer, et la courte liste des objets qui ne reviennent jamais une fois jetés",
     "retainerventurestool": "Classe chaque mission de servant selon ce qu'elle rapporte à l'Hôtel des ventes pour la classe, le niveau et les stats de ton servant, avec les prix en direct et la vitesse de vente réelle du butin",
@@ -678,6 +684,249 @@
       "loading": "Chargement des prix en direct… {{done}} sur {{total}}"
     }
   },
+  "hfa2": {
+    "hero": {
+      "h1": "Second Hunt for Astronomy : où mettre vos mémoquartz",
+      "lede": "Tous les objets de l'échange de la Collection Mog Mog Astronomie Kupo, partie 2, leurs autres sources, leur prix sur le marché, et un avis tranché sur l'intérêt de les échanger contre des mémoquartz. Cochez ce qui vous intéresse pour suivre le total en temps réel."
+    },
+    "short": {
+      "sub": "Une meilleure boutique que la première si vous visez le gil. Le cor uolon reste la récompense phare, mais le cor dodo, les deux pièces de glamour de compagnie et le rouleau d'orchestrion d'Eden se vendaient chacun bien au-delà de 10 000 gil par mémoquartz pendant la première semaine. Le reste s'obtient surtout facilement ailleurs."
+    },
+    "fomo": {
+      "item1Bold": "Les 10 jetons de cor sont encore accessibles si vous commencez cette semaine.",
+      "item1": "{bold} L'événement couvre six réinitialisations hebdomadaires (du 1er décembre au 5 janvier). Chaque défi minimog hebdomadaire donne 1 jeton et le défi ultimog en donne 5 une seule fois : 11 si vous avez commencé dès le premier jour, 10 si vous avez raté la première semaine. Les jetons restants de la partie 1 comptent aussi, et ce qui manque s'achète à 30 mémoquartz le jeton.",
+      "item2Bold": "Réellement exclusif à l'échange :",
+      "item2": "{bold} le cor uolon et ses jetons. Tout le reste a une source permanente : une instance, un FATE, l'artisanat, un PNJ de Triple Triad ou une autre monnaie.",
+      "item3Bold": "Vendez tôt.",
+      "item3": "{bold} Chaque objet échangeable ici inonde le marché à mesure que les joueurs dépensent leurs mémoquartz. Les prix cités dans les notes datent de la première semaine ; les prix en direct ci-dessous montrent jusqu'où ils ont glissé depuis.",
+      "item4Bold": "La carte MGP, les deux cartes spéciales et les prismes de maîtrise de métier sont des habitués de l'échange.",
+      "item4": "{bold} Ils sont aussi disponibles dans les anciens échanges de mémoquartz inhabituels, donc rien ne presse."
+    },
+    "footer": {
+      "src5": "Le nombre de mémoquartz par objectif n'est pas indiqué sur la page de l'événement ; consultez le Mogpendium en jeu pour les chiffres exacts. Les ratios gil par mémoquartz cités dans les notes sont des prix nord-américains de la première semaine de l'événement."
+    },
+    "items": {
+      "2650": {
+        "kind": "Glamour (tête)",
+        "take": "Même histoire que le tabard : grosses annonces, ventes lentes (environ une par jour en NA). Le meilleur ratio gil par mémoquartz de la boutique s'il se vend, mais ne comptez pas sur une revente rapide.",
+        "other": [
+          "Artisanat, Tanneur niveau 55 (Livre de maître tanneur III)"
+        ]
+      },
+      "2993": {
+        "kind": "Glamour (torse)",
+        "take": "Craftable avec un livre de maître, mais les annonces avoisinent le million de gil. Excellent ratio sur le papier, mais il ne s'en vend que quelques-uns par jour : attendez-vous à patienter.",
+        "other": [
+          "Artisanat, Couturier niveau 55 (Livre de maître couturier III)"
+        ]
+      },
+      "12986": {
+        "kind": "Glamour (boucles d'oreilles)",
+        "take": "Non échangeable, et sinon un butin aléatoire d'un seul FATE. 30 mémoquartz, c'est la voie facile si vous voulez le look.",
+        "other": [
+          "Butin de FATE, Metal Gears Revengeance 2"
+        ]
+      },
+      "13168": {
+        "kind": "Glamour (torse)",
+        "take": "Vieux butin de donjon que vous pouvez écraser en désynchronisé. Un bon achat avec des mémoquartz restants si le look vous plaît.",
+        "other": [
+          "Butin d'instance, Saint Mocianne's Arboretum ou Pharos Sirius (Hard)"
+        ]
+      },
+      "13180": {
+        "kind": "Glamour (torse)",
+        "take": "Vieux butin de donjon que vous pouvez écraser en désynchronisé. Un bon achat avec des mémoquartz restants si le look vous plaît.",
+        "other": [
+          "Butin d'instance, Saint Mocianne's Arboretum ou Pharos Sirius (Hard)"
+        ]
+      },
+      "13192": {
+        "kind": "Glamour (torse)",
+        "take": "Vieux butin de donjon que vous pouvez écraser en désynchronisé. Un bon achat avec des mémoquartz restants si le look vous plaît.",
+        "other": [
+          "Butin d'instance, Saint Mocianne's Arboretum ou Pharos Sirius (Hard)"
+        ]
+      },
+      "13198": {
+        "kind": "Glamour (torse)",
+        "take": "Vieux butin de donjon que vous pouvez écraser en désynchronisé. Un bon achat avec des mémoquartz restants si le look vous plaît.",
+        "other": [
+          "Butin d'instance, Saint Mocianne's Arboretum ou Pharos Sirius (Hard)"
+        ]
+      },
+      "16784": {
+        "kind": "50 000 PMG",
+        "take": "Utile seulement s'il vous manque des PMG pour un objet précis du Gold Saucer. Disponible à chaque échange et dans les anciens échanges de mémoquartz aussi.",
+        "other": [
+          "Également vendu contre d'anciens mémoquartz inhabituels (Aphorism, Pageantry)",
+          "Points de seconde chance du Registre des merveilles : 2 cartes pour 2 lignes complétées, 20 pour les 3",
+          "Tombe aussi en déballant un Cadeau emballé"
+        ]
+      },
+      "17524": {
+        "kind": "Mascotte",
+        "take": "Sinon 800 bons des bâtisseurs du ciel dans le Firmament. À 7 mémoquartz, c'est la voie facile si vous ne craftez ni ne récoltez pour Ishgard.",
+        "other": [
+          "800 bons des bâtisseurs du ciel auprès d'Enie (Firmament)"
+        ]
+      },
+      "20243": {
+        "kind": "Carte Triple Triad",
+        "take": "Pas exclusive à l'échange : vous pouvez aussi la gagner contre Ercanbald à Rhalgr's Reach. Dans les deux cas, la quête principale A Haven for the Bold est nécessaire.",
+        "other": [
+          "Match de Triple Triad, Ercanbald (Rhalgr's Reach, X:9.8 Y:9.7)"
+        ]
+      },
+      "20550": {
+        "kind": "Monture",
+        "take": "Normalement 99 totems festifs de The Pool of Tribute (Extreme). En comparaison, 30 mémoquartz sont une affaire.",
+        "other": [
+          "Butin d'instance, The Pool of Tribute (Extreme)",
+          "99 totems festifs à l'échange de totems",
+          "50 Irregular Tomestones of Pageantry dans l'ancien échange"
+        ]
+      },
+      "20559": {
+        "kind": "Harnais de chocobo",
+        "take": "Non échangeable, et sinon un butin de FATE dans The Peaks. Assez bon marché ici si vous collectionnez les harnais.",
+        "other": [
+          "Butin de FATE, Rattle and Humbaba (The Peaks)"
+        ]
+      },
+      "21183": {
+        "kind": "Carte Triple Triad",
+        "take": "Pas exclusive à l'échange : vous pouvez aussi la gagner contre Garima dans The Fringes. Dans les deux cas, la quête Delicate as a Flower est nécessaire.",
+        "other": [
+          "Match de Triple Triad, Garima (The Fringes, X:28.2 Y:19.9)"
+        ]
+      },
+      "22387": {
+        "kind": "Carte Triple Triad",
+        "take": "Une carte quatre étoiles que vous pouvez aussi gagner contre Kikimo à Kugane. Vaut les 7 mémoquartz si la chance vous a boudé contre le PNJ ; nécessite la quête principale By the Grace of Lord Lolorito.",
+        "other": [
+          "Match de Triple Triad, Kikimo (Kugane, X:8.6 Y:14.0)"
+        ]
+      },
+      "22462": {
+        "kind": "Émote",
+        "take": "Apprend l'émote « Winded ». La voie permanente coûte 6 Mythic Clan Mark Logs auprès d'Eschina à Rhalgr's Reach, donc l'échange est plus simple sauf si vous les avez déjà.",
+        "other": [
+          "6 Mythic Clan Mark Logs auprès d'Eschina (Rhalgr's Reach)"
+        ]
+      },
+      "23023": {
+        "kind": "Monture",
+        "take": "Une monture échangeable qui se vendait autour de 19 000 gil par mémoquartz la première semaine. Si vous voulez le dodo pour vous, c'est un bon usage ; sinon, c'est l'un des meilleurs objets à revendre ici.",
+        "other": [
+          "Aléatoire dans le conteneur de matériel 4.0 (compagnie, 20 000 sceaux)",
+          "Coffres au trésor de bronze et d'argent dans The Occult Crescent: North Horn",
+          "Sacs à auréole de platine du Pilier des Cieux, étages 71 à 100"
+        ]
+      },
+      "23037": {
+        "kind": "Harnais de chocobo",
+        "take": "Craftable et présent dans les coffres de Bozja, mais il se vendait autour de 50 000 gil, environ 10 000 par mémoquartz. Une jolie revente pour 5 mémoquartz.",
+        "other": [
+          "Artisanat, Couturier niveau 70 (Livre de maître couturier VI)",
+          "Coffres de Southern Front et de Zadnor"
+        ]
+      },
+      "24304": {
+        "kind": "Rouleau d'orchestrion",
+        "take": "Environ 40 000 gil sur le marché la première semaine pour seulement 3 mémoquartz, soit environ 13 000 par mémoquartz. L'une des meilleures petites reventes ici.",
+        "other": [
+          "2 Sigmascape Bolts (des raids normaux de Sigmascape)",
+          "30 Irregular Tomestones of Pageantry dans l'ancien échange"
+        ]
+      },
+      "25005": {
+        "kind": "Effet d'accessoire de mode",
+        "take": "Puits à mémoquartz pour les derniers que vous ne pouvez pas dépenser ailleurs. Échangeable mais non listable sur le marché.",
+        "other": [
+          "Vendu dans tous les échanges de mémoquartz inhabituels, actuels et passés"
+        ]
+      },
+      "32856": {
+        "kind": "Mascotte",
+        "take": "Tombe dans Matoya's Relict, un donjon facile en désynchronisé, et se vendait autour de 8 000 gil par mémoquartz. Correct à revendre ; pour vous, farmez plutôt le donjon.",
+        "other": [
+          "Butin d'instance, Matoya's Relict"
+        ]
+      },
+      "33118": {
+        "kind": "Rouleau d'orchestrion",
+        "take": "Tombe dans Eden's Promise: Eternity, mais se vendait environ 13 500 gil par mémoquartz la première semaine. Bon à revendre ; si vous voulez juste la musique, achetez-la quand le prix baisse.",
+        "other": [
+          "Butin d'instance, Eden's Promise: Eternity"
+        ]
+      },
+      "33144": {
+        "kind": "Glamour (coffret)",
+        "take": "Un coffret échangeable avec la veste, le sarouel et les bottes décontractés. Environ 10 000 gil par mémoquartz la première semaine, une bonne petite revente.",
+        "other": [
+          "Kupo of Fortune (Reconstruction d'Ishgard)"
+        ]
+      },
+      "33685": {
+        "kind": "Monture",
+        "take": "Normalement 99 totems de diamant, soit beaucoup de passages dans The Cloud Deck (Extreme). 50 mémoquartz demandent bien moins d'effort si vous la voulez.",
+        "other": [
+          "Butin d'instance, The Cloud Deck (Extreme)",
+          "99 totems de diamant à l'échange de totems"
+        ]
+      },
+      "38591": {
+        "kind": "Mobilier (mural)",
+        "take": "Une recette de Couturier niveau 90, environ 11 000 gil sur le marché. Achetez-la.",
+        "other": [
+          "Artisanat, Couturier niveau 90"
+        ]
+      },
+      "38592": {
+        "kind": "Mobilier (mural)",
+        "take": "Une recette de Couturier niveau 90 vendue quelques milliers de gil. Achetez-la.",
+        "other": [
+          "Artisanat, Couturier niveau 90"
+        ]
+      },
+      "38617": {
+        "kind": "Mobilier (table)",
+        "take": "Une recette de Cuisinier niveau 90 vendue quelques milliers de gil. Achetez-la sur le marché et gardez vos mémoquartz.",
+        "other": [
+          "Artisanat, Cuisinier niveau 90"
+        ]
+      },
+      "39918": {
+        "kind": "Carte au trésor niveau 90",
+        "take": "Portail garanti, donc un bon choix si vous faites les cartes avec votre CL ou des amis. Un habitué de l'échange, rien ne presse.",
+        "other": [
+          "Également vendue contre des mémoquartz inhabituels Aphorism dans l'échange précédent"
+        ]
+      },
+      "44349": {
+        "kind": "Carte au trésor niveau 100",
+        "take": "Portail garanti niveau 100. Même logique : bien pour une soirée cartes, pas la peine de farmer pour ça.",
+        "other": [
+          "Uniquement à l'échange, revient à chaque chasse"
+        ]
+      },
+      "50440": {
+        "kind": "Monture",
+        "take": "Encore la récompense phare. Si vous ne l'avez pas eue lors de la partie 1, c'est la seule chose qui mérite d'organiser vos semaines : le minimog chaque semaine, l'ultimog une fois. Les jetons gardés de la partie 1 comptent toujours.",
+        "other": [
+          "Vendue uniquement dans l'échange de mémoquartz inhabituels, contre 100 mémoquartz Astronomy II et 10 jetons de cor uolon"
+        ]
+      },
+      "51752": {
+        "kind": "Jeton d'échange",
+        "take": "À n'acheter que pour combler un manque. Comptez d'abord ce que les défis hebdomadaires vont encore vous donner ; 30 mémoquartz pour un jeton, c'est cher.",
+        "other": [
+          "1 par défi minimog hebdomadaire, 5 avec le défi ultimog (une fois), plus les restes de la partie 1"
+        ]
+      }
+    }
+  },
   "cp": {
     "h1": "Planificateur de monnaies : quoi acheter avant Evercold",
     "lede": "Choisissez une monnaie qui s'accumule et voyez ce qu'elle achète : les objets qui se vendent le mieux au marché en ce moment, ce qui vaut la peine d'être gardé pour votre collection, et s'il faut la dépenser avant la 8.0 ou la conserver.",
@@ -857,6 +1106,10 @@
     "currencyPlanner": {
       "title": "Planificateur de monnaies FFXIV : quoi acheter avant Evercold | XIVKit",
       "description": "Choisissez une monnaie de FFXIV (mémoquartz, assignats, gemmes bicolores, insignes, MGP et plus) et voyez quoi acheter avant Evercold : les meilleurs objets à revendre au prix du marché en direct, ce qui vaut la peine d'être collectionné, et s'il faut la dépenser avant la 8.0."
+    },
+    "secondHuntForAstronomy": {
+      "title": "FFXIV Astronomie Kupo partie 2 : quelles récompenses valent vos mémoquartz ? | XIVKit",
+      "description": "Toutes les récompenses de la Collection Mog Mog Astronomie Kupo, partie 2 de FFXIV : leurs autres sources, leur prix sur le marché et un avis tranché sur l'intérêt de les échanger contre des mémoquartz. Filtrable, avec le total de mémoquartz en temps réel."
     }
   },
   "hh": {

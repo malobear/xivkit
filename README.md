@@ -8,7 +8,7 @@ A curated, hand-picked list of FFXIV tools I actually use. Kept small on purpose
 
 - [Tools](https://xivkit.com/): market board data, crafting trackers, theorycrafting calculators, progress checklists, glamour and mod sources, and other reference sites. Each one is badged "I use this" or "Not tried yet", and a filter shows either group.
 - [Plugins](https://xivkit.com/plugins.html): Dalamud plugins I actually use, with a note on which ones need a custom repo.
-- Guides: [Jump Puzzle Macros](https://xivkit.com/jump-puzzle-macros.html), [Hunt for Astronomy](https://xivkit.com/hunt-for-astronomy.html), [Keybound Brawler](https://xivkit.com/keybound-brawler.html), [Fan Fest Bingo Maker](https://xivkit.com/fanfest-bingo.html), [Trade-In Mounts](https://xivkit.com/trade-in-mounts.html), [Inventory & Retainer Decluttering](https://xivkit.com/inventory-decluttering.html), [Retainer Ventures](https://xivkit.com/retainer-ventures.html), and [Maps Night Shopping List](https://xivkit.com/treasure-maps.html), with live market prices where it helps.
+- Guides: [Jump Puzzle Macros](https://xivkit.com/jump-puzzle-macros.html), [Second Hunt for Astronomy](https://xivkit.com/second-hunt-for-astronomy.html), [Hunt for Astronomy](https://xivkit.com/hunt-for-astronomy.html), [Keybound Brawler](https://xivkit.com/keybound-brawler.html), [Fan Fest Bingo Maker](https://xivkit.com/fanfest-bingo.html), [Trade-In Mounts](https://xivkit.com/trade-in-mounts.html), [Inventory & Retainer Decluttering](https://xivkit.com/inventory-decluttering.html), [Retainer Ventures](https://xivkit.com/retainer-ventures.html), and [Maps Night Shopping List](https://xivkit.com/treasure-maps.html), with live market prices where it helps.
 - Tools: [MSQ Tracker](https://xivkit.com/msq-tracker.html), a Main Scenario Quest tracker whose link carries your current quest, with a PNG progress card to share, and [Crafted Gear Shopping List](https://xivkit.com/crafted-gear.html), the cheapest HQ market board price for each piece of the current crafted gear for any combat, crafting, or gathering job.
 
 ## Suggest a tool
@@ -37,7 +37,7 @@ Two list pages share the same structure, styling, and search/tag script:
   `experimental`.
 
 Guides are standalone pages hosted on the site and listed under "Curated Guides" on
-the home page: `jump-puzzle-macros.html`, `hunt-for-astronomy.html`, `keybound-brawler.html`, `fanfest-bingo.html`, `trade-in-mounts.html`,
+the home page: `jump-puzzle-macros.html`, `second-hunt-for-astronomy.html`, `hunt-for-astronomy.html`, `keybound-brawler.html`, `fanfest-bingo.html`, `trade-in-mounts.html`,
 `inventory-decluttering.html`, `retainer-ventures.html`, and `treasure-maps.html`. `treasure-maps.html` keeps its map list (item ids, levels, grades, portals) in `MAPS` at the top of its script and fetches prices live from Universalis; when a new party map comes out, add it there and to `ICON_PATHS`, and add its level to `LEVELS` if it is a new one. `msq-tracker.html` and `crafted-gear.html` are hosted tools listed in the same place. `crafted-gear.html` reads `crafted-gear.json`, written by `pnpm crafted-gear` (`scripts/crafted-gear.mjs`); it covers the combat set (Courtly Lover) and the crafter and gatherer set (Crested armor, Gold Thumb's tools). When a new crafted set comes out, update its entry in `SETS` at the top of that script (English name prefixes, item level, and the set name in each language), re-run it, then run `pnpm i18n`.
 
 All pages share the branding: titles read `Page name | XIVKit` (the home page is
@@ -113,7 +113,7 @@ pnpm i18n:check   # fail if any of that is out of date (also runs in CI on push)
   Only do this once the page's body copy is translated, not just its nav and footer. The
   build skips any language where a key the page uses is missing, and prints which ones.
 - Opted-in pages: `index.html`, `plugins.html`,
-  `hunt-for-astronomy.html`, `msq-tracker.html`, `currency-planner.html`, `crafted-gear.html`, `housing-for-beginners.html`. Every other page stays English-only
+  `hunt-for-astronomy.html`, `second-hunt-for-astronomy.html`, `msq-tracker.html`, `currency-planner.html`, `crafted-gear.html`, `housing-for-beginners.html`. Every other page stays English-only
   and translates in the browser as before.
 - Old `?lang=xx` links, and a language the visitor picked earlier, forward to the
   matching copy when one exists.
@@ -218,7 +218,7 @@ Noir (dark, the default) and Silk (light, via `prefers-color-scheme`). `brand.cs
 inline styles. The three directory pages (home, plugins, jump puzzle
 macros) also load `brand-directory.css` (section labels, cards, pills, nav), and the
 inventory decluttering guide loads `brand-guide.css`. To change a colour or font, edit
-`brand.css`. The hunt for astronomy and trade-in mounts guides keep their own variable
+`brand.css`. The two hunt for astronomy guides and the trade-in mounts guide keep their own variable
 names and load `brand-guide-vars.css`, which maps them onto the brand palette. Fonts come from Google Fonts: Cinzel (wordmark only), Instrument Sans
 and JetBrains Mono. `favicon.svg` is the XIV letters with a red rule, converted to
 outlines, so it needs no font.

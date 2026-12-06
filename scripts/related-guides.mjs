@@ -26,6 +26,7 @@ const GUIDES = {
   retainerVentures: { file: "retainer-ventures.html", name: "Retainer Ventures: What to Send Them For" },
   inventoryDecluttering: { file: "inventory-decluttering.html", name: "Inventory &amp; Retainer Decluttering" },
   tradeInMounts: { file: "trade-in-mounts.html", name: "Trade-In Mounts: Grind vs. Buy the Mats" },
+  secondHuntForAstronomy: { file: "second-hunt-for-astronomy.html", name: "Second Hunt for Astronomy: What's Worth the Tomes" },
   huntForAstronomy: { file: "hunt-for-astronomy.html", name: "Hunt for Astronomy: What's Worth the Tomes" },
   keyboundBrawler: { file: "keybound-brawler.html", name: "Keybound Brawler: The Grind Math" },
   jumpPuzzleMacros: { file: "jump-puzzle-macros.html", name: "Jump Puzzle Macros" },
@@ -52,7 +53,12 @@ const RELATED = {
     ["keyboundBrawler", "Another event shop with a mount: what each reward costs in MGC and how many runs it takes."],
     ["currencyPlanner", "Everything else your currencies buy, ranked by what it sells for on the market board."],
   ],
+  secondHuntForAstronomy: [
+    ["tradeInMounts", "Weighing a mount here? Compare it with every other mount you can trade in for."],
+    ["currencyPlanner", "Sitting on other currencies too? See which items turn them into the most gil."],
+  ],
   huntForAstronomy: [
+    ["secondHuntForAstronomy", "The second round is on now: every reward, where else it drops, and what it sells for today."],
     ["tradeInMounts", "Weighing the mount here? Compare it with every other mount you can trade in for."],
     ["keyboundBrawler", "The other current event shop: what every reward costs in MGC and how long the grind is."],
   ],

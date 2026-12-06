@@ -32,6 +32,7 @@ const PAGES = [
   { file: "index.html", seo: "index", langs: LANGS },
   { file: "plugins.html", seo: "plugins", langs: LANGS },
   { file: "hunt-for-astronomy.html", seo: "huntForAstronomy", langs: LANGS, namespaces: ["hfa"] },
+  { file: "second-hunt-for-astronomy.html", seo: "secondHuntForAstronomy", langs: LANGS, namespaces: ["hfa", "hfa2"] },
   { file: "msq-tracker.html", seo: "msqTracker", langs: LANGS, namespaces: ["pages.msqTracker"] },
   { file: "currency-planner.html", seo: "currencyPlanner", langs: LANGS, namespaces: ["cp"] },
   { file: "crafted-gear.html", seo: "craftedGear", langs: LANGS, namespaces: ["cg"] },
