@@ -35,6 +35,7 @@
     { "id": "punish-taurenkey", "name": "Puni.sh (taurenkey)", "site": "https://puni.sh/directory", "url": "https://puni.sh/api/repository/taurenkey" },
     { "id": "punish-glyceri", "name": "Puni.sh (glyceri)", "site": "https://puni.sh/directory", "url": "https://puni.sh/api/repository/glyceri" },
     { "id": "punish-boxu", "name": "Puni.sh (boxu)", "site": "https://puni.sh/directory", "url": "https://puni.sh/api/repository/boxu" },
-    { "id": "punish-chika", "name": "Puni.sh (chika)", "site": "https://puni.sh/directory", "url": "https://puni.sh/api/repository/chika" }
+    { "id": "punish-chika", "name": "Puni.sh (chika)", "site": "https://puni.sh/directory", "url": "https://puni.sh/api/repository/chika" },
+    { "id": "h3ats1nk", "name": "H3ATS1NK", "site": "https://github.com/H3ATS1NK/DalamudPlugins", "url": "https://raw.githubusercontent.com/H3ATS1NK/DalamudPlugins/main/repo.json" }
   ]
 }
