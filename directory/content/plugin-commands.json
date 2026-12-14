@@ -1085,7 +1085,7 @@
   "commands": []
  },
  "bossmod": {
-  "version": "7.5.8.25",
+  "version": "7.5.8.26",
   "scan": 6,
   "commands": []
  },
@@ -1691,7 +1691,7 @@
   ]
  },
  "culprit": {
-  "version": "1.1.0.0",
+  "version": "1.2.0.0",
   "scan": 6,
   "commands": [
    {
@@ -1986,7 +1986,7 @@
   ]
  },
  "discordchatwebhook": {
-  "version": "1.3.0.0",
+  "version": "1.4.0.0",
   "scan": 6,
   "commands": [
    {
@@ -2145,7 +2145,7 @@
   ]
  },
  "dupefinder": {
-  "version": "1.0.1.0",
+  "version": "1.1.0.0",
   "scan": 6,
   "commands": [
    {
@@ -2302,7 +2302,7 @@
   ]
  },
  "echokraut": {
-  "version": "0.19.3.2",
+  "version": "0.20.0.0",
   "scan": 6,
   "commands": [
    {
@@ -2338,6 +2338,10 @@
     "help": "Opens the Voice Clip Manager"
    },
    {
+    "cmd": "/echokraut",
+    "help": "Opens the Voice Clip Manager (same as /ek)"
+   },
+   {
     "cmd": "/ekconfig",
     "help": "Opens the configuration window"
    },
@@ -2348,6 +2352,10 @@
    {
     "cmd": "/ekdata",
     "help": "Opens the Game Data Tools window"
+   },
+   {
+    "cmd": "/ektest",
+    "help": "Runs the self-test and writes a report (\"/ektest all\" includes the interactive steps)"
    }
   ]
  },
@@ -2984,7 +2992,7 @@
   ]
  },
  "gatherbuddyreborn": {
-  "version": "7.5.8.21",
+  "version": "7.5.8.22",
   "scan": 6,
   "commands": [
    {
@@ -3559,12 +3567,12 @@
   ]
  },
  "huntbuddyreborn": {
-  "version": "7.5.8.3",
+  "version": "7.5.8.4",
   "scan": 6,
   "commands": [
    {
     "cmd": "/hbr",
-    "help": "Toggles UI\nArguments:\nreload - Reloads data\nlocal - Toggles the local hunt marks window\nnext - Flags the next hunt target to find\nnext tp - Flags the next hunt target and teleports if in another zone\nroute - Opens the optimal hunt route page\nlist - list all hunt targets by expansion\nmarks - Opens the Mark of the X achievements page\nmilestones - Opens the hunt kill milestones page\nmarks log - Refreshes and logs all Mark achievement progress and data entries\nsettings - Opens the General settings page"
+    "help": "Toggles UI\nArguments:\nreload - Reloads data\nlocal - Toggles the local hunt marks window\nmini - Toggles the compact hunt bills window\nnext - Flags the next hunt target to find\nnext tp - Flags the next hunt target and teleports if in another zone\nroute - Opens the optimal hunt route page\nlist - list all hunt targets by expansion\nmarks - Opens the Mark of the X achievements page\nmilestones - Opens the hunt kill milestones page\nmarks log - Refreshes and logs all Mark achievement progress and data entries\nsettings - Opens the General settings page"
    }
   ]
  },
@@ -4158,7 +4166,7 @@
   ]
  },
  "lightwarden": {
-  "version": "1.208.2",
+  "version": "1.208.3",
   "scan": 6,
   "commands": [
    {
@@ -5077,7 +5085,7 @@
   ]
  },
  "pandorasbox": {
-  "version": "1.7.0.6",
+  "version": "1.7.0.7",
   "scan": 6,
   "commands": [
    {
@@ -5296,7 +5304,7 @@
   ]
  },
  "platepeek": {
-  "version": "1.3.1.0",
+  "version": "1.4.0.0",
   "scan": 6,
   "commands": [
    {
@@ -6019,7 +6027,7 @@
   ]
  },
  "rollcall": {
-  "version": "1.0.0.0",
+  "version": "1.2.0.0",
   "scan": 6,
   "commands": [
    {
@@ -6091,7 +6099,7 @@
   ]
  },
  "saucy": {
-  "version": "2.2.2.0",
+  "version": "2.2.3.0",
   "scan": 6,
   "commands": [
    {
@@ -6185,6 +6193,16 @@
    {
     "cmd": "/shopdebug",
     "help": "Shop Item Revealer debug commands."
+   }
+  ]
+ },
+ "shoutrunner": {
+  "version": "3.1.0.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/sr",
+    "help": "Open ShoutRunner or use /sr run, /sr stop."
    }
   ]
  },
@@ -6410,7 +6428,7 @@
   ]
  },
  "smartexpertdelivery": {
-  "version": "1.4.3.0",
+  "version": "1.5.0.0",
   "scan": 6,
   "commands": [
    {
@@ -6444,7 +6462,7 @@
   ]
  },
  "snowcloak": {
-  "version": "6.0.3.0",
+  "version": "6.0.4.1",
   "scan": 6,
   "commands": [
    {
@@ -6609,7 +6627,7 @@
   ]
  },
  "spotifyhonorific": {
-  "version": "1.20.2.0",
+  "version": "1.21.0.0",
   "scan": 6,
   "commands": [
    {
