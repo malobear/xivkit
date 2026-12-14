@@ -1,6 +1,7 @@
 {
   "_about": "Third-party plugin repositories pulled into the directory alongside Dalamud's official list. 'url' is the exact address people add under /xlsettings > Experimental > Custom Plugin Repositories. 'id' becomes part of the data, so keep it stable. Order matters: when the same plugin is in several repos, the first one listed wins (the official list always wins over all of these).",
   "repos": [
+    { "id": "malobear", "name": "Malobear", "site": "https://github.com/malobear/Barkeep", "url": "https://raw.githubusercontent.com/malobear/Barkeep/main/repo.json" },
     { "id": "punish", "name": "Puni.sh", "site": "https://puni.sh/", "url": "https://love.puni.sh/ment.json" },
     { "id": "seaofstars", "name": "Sea of Stars", "site": "https://github.com/Ottermandias/SeaOfStars", "url": "https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json" },
     { "id": "nightmarexiv", "name": "NightmareXIV", "site": "https://github.com/NightmareXIV/MyDalamudPlugins", "url": "https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json" },

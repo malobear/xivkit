@@ -203,6 +203,20 @@
    }
   ]
  },
+ "aethergotchi": {
+  "version": "0.1.0.8",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/gotchi",
+    "help": "Toggle all Gotchis. /gotchi start: create one. /gotchi revive: revive dead Gotchis. /gotchi settings: open settings. /gotchi new: same as start."
+   },
+   {
+    "cmd": "/aethergotchi",
+    "help": "Alias for /gotchi. Use the same start, revive, new, and settings options."
+   }
+  ]
+ },
  "aetherialarena": {
   "version": "1.0.0.0",
   "scan": 6,
@@ -325,7 +339,7 @@
   ]
  },
  "altoholic": {
-  "version": "1.17.1.0",
+  "version": "1.17.2.0",
   "scan": 6,
   "commands": [
    {
@@ -418,7 +432,7 @@
   ]
  },
  "arealmrepopulated": {
-  "version": "0.1.16.0",
+  "version": "0.1.17.0",
   "scan": 6,
   "commands": [
    {
@@ -428,7 +442,7 @@
   ]
  },
  "artisan": {
-  "version": "5.0.1.0",
+  "version": "5.0.4.0",
   "scan": 6,
   "commands": [
    {
@@ -498,7 +512,7 @@
   ]
  },
  "autohook": {
-  "version": "6.1.1.4",
+  "version": "6.1.1.6",
   "scan": 6,
   "commands": []
  },
@@ -528,7 +542,7 @@
   "commands": []
  },
  "autoretainer": {
-  "version": "4.6.2.31",
+  "version": "4.6.2.32",
   "scan": 6,
   "commands": [
    {
@@ -570,7 +584,7 @@
   ]
  },
  "avantgarde": {
-  "version": "1.3.0.0",
+  "version": "1.3.1.0",
   "scan": 6,
   "commands": []
  },
@@ -609,6 +623,16 @@
    {
     "cmd": "/bardicmemory",
     "help": null
+   }
+  ]
+ },
+ "barkeep": {
+  "version": "0.1.1.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/barkeep",
+    "help": "Open Barkeep. Use \"/barkeep settings\" for settings."
    }
   ]
  },
@@ -679,7 +703,7 @@
   "commands": []
  },
  "betterdeaths": {
-  "version": "1.0.0.85",
+  "version": "1.0.0.86",
   "scan": 6,
   "commands": [
    {
@@ -721,12 +745,12 @@
   ]
  },
  "betterdiscordrichpresence": {
-  "version": "1.1.0.0",
+  "version": "1.2.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/drp",
-    "help": "Open Discord Rich Presence configuration"
+    "help": "Open Discord Rich Presence configuration. /drp on, off or toggle shows or pauses rich presence, /drp refresh sends it again."
    }
   ]
  },
@@ -779,7 +803,7 @@
   ]
  },
  "betterpartyfinder": {
-  "version": "1.7.0.0",
+  "version": "1.7.0.1",
   "scan": 6,
   "commands": []
  },
@@ -845,7 +869,7 @@
   ]
  },
  "bilingualtooltips": {
-  "version": "1.7.6.0",
+  "version": "1.9.0.0",
   "scan": 6,
   "commands": [
    {
@@ -885,7 +909,7 @@
   "commands": []
  },
  "bossmod": {
-  "version": "7.5.8.19",
+  "version": "7.5.8.25",
   "scan": 6,
   "commands": []
  },
@@ -986,7 +1010,7 @@
   ]
  },
  "cattweaks": {
-  "version": "1.4.2.0",
+  "version": "1.5.2.0",
   "scan": 6,
   "commands": []
  },
@@ -1147,7 +1171,7 @@
   ]
  },
  "chilledleves": {
-  "version": "1.0.2.6",
+  "version": "1.0.2.7",
   "scan": 6,
   "commands": [
    {
@@ -1213,7 +1237,7 @@
   ]
  },
  "cl-showpos": {
-  "version": "1.1.6.7",
+  "version": "1.2.6.7",
   "scan": 6,
   "commands": [
    {
@@ -1491,13 +1515,9 @@
   ]
  },
  "dailyduty": {
-  "version": "6.0.5.3",
+  "version": "6.1.1.4",
   "scan": 6,
   "commands": [
-   {
-    "cmd": "/dd",
-    "help": null
-   },
    {
     "cmd": "/dailyduty",
     "help": null
@@ -1920,7 +1940,7 @@
   "commands": []
  },
  "echoglossian": {
-  "version": "4.2601.1128.2348",
+  "version": "4.2601.1213.19",
   "scan": 6,
   "commands": [
    {
@@ -1933,7 +1953,7 @@
    },
    {
     "cmd": "/eglotranslatordebugger",
-    "help": "Opens the Translator Debugger and Metrics window."
+    "help": null
    }
   ]
  },
@@ -2249,7 +2269,7 @@
   ]
  },
  "fctracker": {
-  "version": "0.0.0.43",
+  "version": "0.0.0.44",
   "scan": 6,
   "commands": [
    {
@@ -2771,6 +2791,16 @@
    }
   ]
  },
+ "greetygreeter": {
+  "version": "1.0.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/gg",
+    "help": "/gg - Open Greety Greeter panel. /gg settings - Open settings."
+   }
+  ]
+ },
  "gubal": {
   "version": "0.5.1.0",
   "scan": 6,
@@ -2807,7 +2837,7 @@
   "commands": []
  },
  "henchman": {
-  "version": "4.0.0.10",
+  "version": "4.0.0.11",
   "scan": 6,
   "commands": [
    {
@@ -2848,7 +2878,7 @@
   "commands": []
  },
  "hitspark": {
-  "version": "0.6.3.0",
+  "version": "0.8.0.0",
   "scan": 6,
   "commands": [
    {
@@ -2960,7 +2990,7 @@
   ]
  },
  "huntalerts": {
-  "version": "1.4.1.13",
+  "version": "1.4.1.16",
   "scan": 6,
   "commands": [
    {
@@ -3289,12 +3319,12 @@
   ]
  },
  "itemvendorlocation": {
-  "version": "2.14.0.1",
+  "version": "3.0.1.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/pvendor",
-    "help": "Displays the Item Vendor Location config window"
+    "help": "Opens the item search window.\n/pvendor settings → Opens the settings window.\n/pvendor <item name> → Finds vendors for matching items."
    }
   ]
  },
@@ -3424,18 +3454,9 @@
   ]
  },
  "knightshopper": {
-  "version": "1.1.0.4",
+  "version": "1.1.0.7",
   "scan": 6,
-  "commands": [
-   {
-    "cmd": "/knightshopper",
-    "help": null
-   },
-   {
-    "cmd": "/shopmore",
-    "help": null
-   }
-  ]
+  "commands": []
  },
  "ktisis": {
   "version": "0.4.1.2",
@@ -3443,7 +3464,7 @@
   "commands": []
  },
  "lapcatcounter": {
-  "version": "1.1.1.1",
+  "version": "1.1.2.0",
   "scan": 6,
   "commands": [
    {
@@ -3479,7 +3500,7 @@
   ]
  },
  "lazyloot": {
-  "version": "5.3.3.3",
+  "version": "5.4.0.0",
   "scan": 6,
   "commands": [
    {
@@ -3497,7 +3518,7 @@
   ]
  },
  "lifestream": {
-  "version": "2.6.1.5",
+  "version": "2.6.1.8",
   "scan": 6,
   "commands": [
    {
@@ -3507,6 +3528,10 @@
    {
     "cmd": "/li",
     "help": "Return to home world. Type /lifestream and switch to \"Help\" tab for a list of built-in shortcuts."
+   },
+   {
+    "cmd": "/litest",
+    "help": null
    }
   ]
  },
@@ -3536,7 +3561,7 @@
   "commands": []
  },
  "lootview": {
-  "version": "1.6.6.0",
+  "version": "1.6.7.0",
   "scan": 6,
   "commands": [
    {
@@ -3662,7 +3687,7 @@
   ]
  },
  "mappingtherealm": {
-  "version": "1.0.0.22",
+  "version": "1.0.0.24",
   "scan": 6,
   "commands": [
    {
@@ -3671,7 +3696,7 @@
    },
    {
     "cmd": "/mtr",
-    "help": "/mtr — Open the main window.\n/mtr flag — Travel to the current map flag.\n/mtr address <number> — Travel to a saved address.\n/mtr <district> <ward> — Travel to a housing ward.\n/mtr <district> <ward> <plot> — Travel to a housing plot.\n/mtr <world> — Request a World Visit."
+    "help": "/mtr — Open the main window.\n/mtr flag — Travel to the current map flag.\n/mtr address <number> — Travel to a saved address.\n/mtr <district> <ward> — Travel to a housing ward.\n/mtr <district> <ward> <plot> — Travel to a housing plot.\n/mtr <world> — Request a World Visit by full name or a unique prefix of at least four characters."
    }
   ]
  },
@@ -3755,7 +3780,7 @@
   "commands": []
  },
  "minigamesemporium": {
-  "version": "0.0.16.4",
+  "version": "0.0.16.5",
   "scan": 6,
   "commands": [
    {
@@ -3830,7 +3855,7 @@
   "commands": []
  },
  "mogvault": {
-  "version": "1.0.0.4",
+  "version": "1.0.0.5",
   "scan": 6,
   "commands": [
    {
@@ -4269,7 +4294,7 @@
   ]
  },
  "pandorasbox": {
-  "version": "1.7.0.5",
+  "version": "1.7.0.6",
   "scan": 6,
   "commands": [
    {
@@ -4484,7 +4509,7 @@
   ]
  },
  "pluginpresetmanager": {
-  "version": "1.0.7.0",
+  "version": "20.0.0.3",
   "scan": 6,
   "commands": [
    {
@@ -4796,12 +4821,12 @@
   ]
  },
  "quicktransfer": {
-  "version": "2.0.0.2",
+  "version": "2.1.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/qt",
-    "help": "Open QuickTransfer settings"
+    "help": null
    }
   ]
  },
@@ -5062,7 +5087,7 @@
   ]
  },
  "saucy": {
-  "version": "2.2.0.1",
+  "version": "2.2.2.0",
   "scan": 6,
   "commands": [
    {
@@ -5077,7 +5102,7 @@
   "commands": []
  },
  "scrollabletabs": {
-  "version": "1.3.1.0",
+  "version": "1.4.0.0",
   "scan": 6,
   "commands": [
    {
@@ -5341,7 +5366,7 @@
   ]
  },
  "skippy": {
-  "version": "2.3.0.0",
+  "version": "2.3.2.0",
   "scan": 6,
   "commands": [
    {
@@ -5366,32 +5391,32 @@
   "commands": []
  },
  "sonarplugin": {
-  "version": "15.757.0.0",
+  "version": "15.758.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/sonar",
-    "help": "Open/close Sonar's main window"
+    "help": "CmdSonarHelp"
    },
    {
     "cmd": "/sonarconfig (or /sonarcfg)",
-    "help": "Open/close Sonar's configuration"
+    "help": "CmdSonarConfigHelp"
    },
    {
     "cmd": "/sonarsupport",
-    "help": "Contact Sonar Support"
+    "help": "CmdSonarSupportHelp"
    },
    {
     "cmd": "/sonaron (or /sonarenable)",
-    "help": "Turn Global Contribute on"
+    "help": "CmdSonarOnHelp"
    },
    {
     "cmd": "/sonaroff (or /sonardisable)",
-    "help": "Turn Global Contribute off"
+    "help": "CmdSonarOffHelp"
    },
    {
     "cmd": "/sonartoggle",
-    "help": "Toggle Global Contribute on/off"
+    "help": "CmdSonarToggleHelp"
    }
   ]
  },
@@ -5839,7 +5864,7 @@
   ]
  },
  "throwcrapout": {
-  "version": "0.6.0.4",
+  "version": "0.6.0.5",
   "scan": 6,
   "commands": [
    {
@@ -5859,7 +5884,7 @@
   ]
  },
  "tidychat": {
-  "version": "3.2.0.1",
+  "version": "3.3.0.1",
   "scan": 6,
   "commands": [
    {
@@ -5905,7 +5930,7 @@
   ]
  },
  "titleedit": {
-  "version": "3.0.7.0",
+  "version": "3.1.1.1",
   "scan": 6,
   "commands": [
    {
@@ -6012,7 +6037,7 @@
   ]
  },
  "trackytrack": {
-  "version": "1.7.5.2",
+  "version": "1.7.5.3",
   "scan": 6,
   "commands": [
    {
@@ -6416,7 +6441,7 @@
   ]
  },
  "wahtools": {
-  "version": "20.0.0.91",
+  "version": "20.0.0.94",
   "scan": 6,
   "commands": [
    {
@@ -6525,7 +6550,7 @@
   ]
  },
  "whichmount": {
-  "version": "1.5.6.0",
+  "version": "1.5.7.0",
   "scan": 6,
   "commands": [
    {

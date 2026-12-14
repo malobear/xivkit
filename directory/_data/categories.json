@@ -45,13 +45,13 @@
     "slug": "ui",
     "name": "UI and HUD",
     "blurb": "Replacements and tweaks for the HUD, hotbars, bars, windows, nameplates, tooltips and menus.",
-    "count": 73
+    "count": 74
   },
   {
     "slug": "chat-social",
     "name": "Chat and social",
     "blurb": "Chat windows and filters, friend lists, linkshells, translation, and tools for staying in touch.",
-    "count": 75
+    "count": 77
   },
   {
     "slug": "audio-music",

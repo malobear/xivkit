@@ -1,5 +1,12 @@
 [
   {
+    "id": "malobear",
+    "name": "Malobear",
+    "site": "https://github.com/malobear/Barkeep",
+    "url": "https://raw.githubusercontent.com/malobear/Barkeep/main/repo.json",
+    "count": 1
+  },
+  {
     "id": "punish",
     "name": "Puni.sh",
     "site": "https://puni.sh/",
@@ -32,7 +39,7 @@
     "name": "Puni.sh (vali)",
     "site": "https://puni.sh/directory",
     "url": "https://puni.sh/api/repository/vali",
-    "count": 6
+    "count": 8
   },
   {
     "id": "punish-aetherlove",
