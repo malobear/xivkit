@@ -80,6 +80,7 @@
     { "id": "snowcloak", "name": "Snowcloak", "site": "https://git.snowcloak-sync.com/Eauldane/SnowcloakClient", "url": "https://git.snowcloak-sync.com/Eauldane/SnowcloakClient/raw/branch/main/repo.json" },
     { "id": "mingi", "name": "Mingi Synchronos", "site": "https://github.com/ghosy27/Mingi-Synchronos-repo", "url": "https://raw.githubusercontent.com/ghosy27/Mingi-Synchronos-repo/main/plogonmaster.json" },
     { "id": "kyuwu-mountify", "name": "Choco (Mountify)", "site": "https://github.com/Kyuwu/Mountify", "url": "https://raw.githubusercontent.com/Kyuwu/Mountify/main/repo.json" },
-    { "id": "kyuwu-entwine", "name": "Choco (Entwine)", "site": "https://entwine.kyuwu.com/", "url": "https://raw.githubusercontent.com/Kyuwu/Entwine/main/repo.json" }
+    { "id": "kyuwu-entwine", "name": "Choco (Entwine)", "site": "https://entwine.kyuwu.com/", "url": "https://raw.githubusercontent.com/Kyuwu/Entwine/main/repo.json" },
+    { "id": "skintattoo", "name": "SkinTattoo (Shiro)", "site": "https://github.com/TheDeathDragon/SkinTattoo", "url": "https://raw.githubusercontent.com/TheDeathDragon/SkinTattoo/repo/repo.json" }
   ]
 }

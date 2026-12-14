@@ -558,5 +558,12 @@
     "site": "https://entwine.kyuwu.com/",
     "url": "https://raw.githubusercontent.com/Kyuwu/Entwine/main/repo.json",
     "count": 1
+  },
+  {
+    "id": "skintattoo",
+    "name": "SkinTattoo (Shiro)",
+    "site": "https://github.com/TheDeathDragon/SkinTattoo",
+    "url": "https://raw.githubusercontent.com/TheDeathDragon/SkinTattoo/repo/repo.json",
+    "count": 1
   }
 ]
