@@ -87,6 +87,11 @@
    }
   ]
  },
+ "actiontimelinereborn": {
+  "version": "7.5.8.4",
+  "scan": 6,
+  "commands": []
+ },
  "activevenuefinder": {
   "version": "2.2.0.1",
   "scan": 6,
@@ -900,6 +905,16 @@
    }
   ]
  },
+ "betterfatelist": {
+  "version": "1.2.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/fatelist",
+    "help": "Toggle the FATE list window"
+   }
+  ]
+ },
  "betterfriendlist": {
   "version": "2.1.4.4",
   "scan": 6,
@@ -994,6 +1009,16 @@
   "scan": 6,
   "commands": []
  },
+ "bigmac": {
+  "version": "1.2.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/bigmac",
+    "help": "Open the BigMac macro editor. Use '/bigmac help' to open the scripting reference."
+   }
+  ]
+ },
  "bignaelquotes": {
   "version": "0.0.9.0",
   "scan": 6,
@@ -1063,6 +1088,20 @@
   "version": "7.5.8.25",
   "scan": 6,
   "commands": []
+ },
+ "bossmodreborn": {
+  "version": "7.5.8.15",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/bmr",
+    "help": "Show boss mod settings UI"
+   },
+   {
+    "cmd": "/bmrai",
+    "help": "Toggle AI mode"
+   }
+  ]
  },
  "bozjabuddy": {
   "version": "1.1.6.9",
@@ -1145,6 +1184,11 @@
     "help": "Toggles LCAction's main window"
    }
   ]
+ },
+ "cammy": {
+  "version": "2.1.1.2",
+  "scan": 6,
+  "commands": []
  },
  "cashflow": {
   "version": "1.0.2.12",
@@ -2215,6 +2259,16 @@
   "scan": 6,
   "commands": []
  },
+ "easyzoomreborn": {
+  "version": "7.5.0.3",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/ez",
+    "help": "Opens the EasyZoomReborn configuration window."
+   }
+  ]
+ },
  "echoglam-plugin": {
   "version": "2.0.7",
   "scan": 6,
@@ -2449,6 +2503,16 @@
   "version": "2.0.1.9",
   "scan": 6,
   "commands": []
+ },
+ "entwine": {
+  "version": "1.4.2.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/entwine",
+    "help": "Opens or closes Entwine.\n\nCommands:\n    /entwine settings - Opens the settings\n    /entwine guide - Opens the guide\n    /entwine changelog - Shows what's new\n    /entwine on|off|toggle - Turns Entwine on or off\n    /entwine hide - Hides everything of Entwine, for pictures (again to show)\n    /entwine touch - Lets you pet and hold without a key (again to stop)\n    /entwine feet - Clicks pet and hold with your feet (again for your hands)\n    /entwine part <name> - Turns one of your parts on or off\n    /entwine wheel - Opens the companions' emote wheel\n    /entwine sync [name] - Puts their animation in step with yours\n    /entwine lineup [name] - Draws them onto your spot, or lets go\n    /entwine lineup reset [name] - Clears the line-up nudges\n    /entwine toys stop - Stops every toy and turns the toy link off\n    /entwine intimate - Opens the intimate menu (18+)\n    /entwine intimate off - Leaves intimate mode\n    /entwine climax|faster|slower|again - As in the intimate menu\nWithout a name, sync and lineup act on the one you're with, else the nearest within 3 m."
+   }
+  ]
  },
  "eurekahelper": {
   "version": "2.0.4.0",
@@ -2915,6 +2979,16 @@
   "commands": [
    {
     "cmd": "/gatherdebug",
+    "help": "Use to open the GatherBuddy interface."
+   }
+  ]
+ },
+ "gatherbuddyreborn": {
+  "version": "7.5.8.21",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/vcollect",
     "help": "Use to open the GatherBuddy interface."
    }
   ]
@@ -3484,6 +3558,16 @@
    }
   ]
  },
+ "huntbuddyreborn": {
+  "version": "7.5.8.3",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/hbr",
+    "help": "Toggles UI\nArguments:\nreload - Reloads data\nlocal - Toggles the local hunt marks window\nnext - Flags the next hunt target to find\nnext tp - Flags the next hunt target and teleports if in another zone\nroute - Opens the optimal hunt route page\nlist - list all hunt targets by expansion\nmarks - Opens the Mark of the X achievements page\nmilestones - Opens the hunt kill milestones page\nmarks log - Refreshes and logs all Mark achievement progress and data entries\nsettings - Opens the General settings page"
+   }
+  ]
+ },
  "hunthelper": {
   "version": "1.0.0.34",
   "scan": 6,
@@ -3952,6 +4036,16 @@
   "scan": 6,
   "commands": []
  },
+ "lacisynchroni": {
+  "version": "2.0.20.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/laci",
+    "help": null
+   }
+  ]
+ },
  "lapcatcounter": {
   "version": "1.1.2.0",
   "scan": 6,
@@ -4006,6 +4100,16 @@
    }
   ]
  },
+ "ledger": {
+  "version": "2.0.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/ledger",
+    "help": "Open Ledger."
+   }
+  ]
+ },
  "lemegeton": {
   "version": "1.0.8.7",
   "scan": 6,
@@ -4035,6 +4139,20 @@
    },
    {
     "cmd": "/litest",
+    "help": null
+   }
+  ]
+ },
+ "lightlesssync": {
+  "version": "3.3.3.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/lightless",
+    "help": "↑;"
+   },
+   {
+    "cmd": "/light",
     "help": null
    }
   ]
@@ -4095,6 +4213,32 @@
    {
     "cmd": "/lv",
     "help": "Toggle LootView window\n→ /lv config - Open settings\n→ /lv currencies - Show or hide the currencies"
+   }
+  ]
+ },
+ "loporritsync": {
+  "version": "1.15.3.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/lop",
+    "help": "Opens the Loporrit UI"
+   },
+   {
+    "cmd": "/loporrit",
+    "help": "Opens the Loporrit UI"
+   },
+   {
+    "cmd": "/ss1",
+    "help": null
+   },
+   {
+    "cmd": "/ss",
+    "help": null
+   },
+   {
+    "cmd": "/lss",
+    "help": null
    }
   ]
  },
@@ -4247,6 +4391,11 @@
   "scan": 6,
   "commands": []
  },
+ "maresempiterne": {
+  "version": "1.15.6.4",
+  "scan": 6,
+  "commands": []
+ },
  "marketboardplugin": {
   "version": "1.13.0.0",
   "scan": 6,
@@ -4327,6 +4476,16 @@
    {
     "cmd": "/mimic",
     "help": "Bring up the main menu with buttons for Tank, Healer, and DPS roles. You can specify the first letter of the role as an argument (e.g. /mimic t)."
+   }
+  ]
+ },
+ "mingisynchronos": {
+  "version": "1.0.4.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/mingi",
+    "help": null
    }
   ]
  },
@@ -4488,6 +4647,20 @@
    }
   ]
  },
+ "mountify": {
+  "version": "1.0.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/mountify",
+    "help": "Toggle the Mountify window. Subcommands: next, prev, pause, play, toggle, vol <0-100>, track, enable, disable, help."
+   },
+   {
+    "cmd": "/mf",
+    "help": "Alias for /mountify."
+   }
+  ]
+ },
  "mounttilt": {
   "version": "1.0.0.1",
   "scan": 6,
@@ -4631,6 +4804,16 @@
    }
   ]
  },
+ "noclippy": {
+  "version": "0.5.0.24",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/noclippy",
+    "help": "/noclippy [on|off|toggle|dry|help] - Toggles the config window if no option is specified."
+   }
+  ]
+ },
  "nokillplugin": {
   "version": "1.2.4.0",
   "scan": 6,
@@ -4677,6 +4860,20 @@
    {
     "cmd": "/ns",
     "help": "Open the NorthStar configuration window"
+   }
+  ]
+ },
+ "nosillyreborn": {
+  "version": "7.5.8.4",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/nosilly",
+    "help": "Open No Silly Reborn. Add on, off, toggle, hold, rules or activity to switch input guarding or jump to a page."
+   },
+   {
+    "cmd": "/nsr",
+    "help": "Same as /nosilly."
    }
   ]
  },
@@ -4926,6 +5123,24 @@
    {
     "cmd": "/psp",
     "help": "Run a party list sort!\n/psp ui → Show the configuration window.\n/psp config → Show the configuration window.\n/psp tutorial → Show the tutorial window again."
+   }
+  ]
+ },
+ "passportcheckerreborn": {
+  "version": "7.5.8.6",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/pfchecker",
+    "help": "Open Passport Checker Reborn menu."
+   },
+   {
+    "cmd": "/pcr",
+    "help": "Open Passport Checker Reborn menu."
+   },
+   {
+    "cmd": "/pcrparty",
+    "help": "Toggle the Party List Overlay on or off."
    }
   ]
  },
@@ -5552,6 +5767,11 @@
    }
   ]
  },
+ "reaction": {
+  "version": "1.3.5.1",
+  "scan": 6,
+  "commands": []
+ },
  "reactionex": {
   "version": "1.0.1.2",
   "scan": 6,
@@ -5569,6 +5789,11 @@
  },
  "realtorch": {
   "version": "1.0.0.0",
+  "scan": 6,
+  "commands": []
+ },
+ "reborntoolbox": {
+  "version": "7.5.0.0",
   "scan": 6,
   "commands": []
  },
@@ -5800,6 +6025,20 @@
    {
     "cmd": "/rollcall",
     "help": "Show or hide the RollCall window."
+   }
+  ]
+ },
+ "rotationsolver": {
+  "version": "7.5.8.23",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/rotation",
+    "help": null
+   },
+   {
+    "cmd": "/rsr",
+    "help": null
    }
   ]
  },
@@ -6194,6 +6433,36 @@
    }
   ]
  },
+ "snowcloak": {
+  "version": "6.0.3.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/snow",
+    "help": "Opens the Snowcloak UI. Aliases include /snowcloak and /sync."
+   },
+   {
+    "cmd": "/snowcloak",
+    "help": null
+   },
+   {
+    "cmd": "/sync",
+    "help": null
+   },
+   {
+    "cmd": "/animsync",
+    "help": "Resets animation state of yourself, your target, and party members so that they all line up. Local only, does not affect unsynced players."
+   },
+   {
+    "cmd": "/venue",
+    "help": "Manage your venues or ads. Use /venue ad to manage advertisements."
+   },
+   {
+    "cmd": "/snowvenueplot",
+    "help": null
+   }
+  ]
+ },
  "somethingneeddoing": {
   "version": "15.20",
   "scan": 6,
@@ -6298,6 +6567,16 @@
    {
     "cmd": "/ssp",
     "help": "Adjust the game's performance volume by the specified quantity."
+   }
+  ]
+ },
+ "sphene": {
+  "version": "1.1.16.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/sphene",
+    "help": null
    }
   ]
  },
@@ -6741,6 +7020,88 @@
    }
   ]
  },
+ "tinycmds": {
+  "version": "8.10.4",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/all",
+    "help": null
+   },
+   {
+    "cmd": "/clearflag",
+    "help": null
+   },
+   {
+    "cmd": "/tinyhelp",
+    "help": null
+   },
+   {
+    "cmd": "/echoerr",
+    "help": null
+   },
+   {
+    "cmd": "/emotetext",
+    "help": null
+   },
+   {
+    "cmd": "/execute",
+    "help": null
+   },
+   {
+    "cmd": "/tinycmds",
+    "help": null
+   },
+   {
+    "cmd": "/findfate",
+    "help": null
+   },
+   {
+    "cmd": "/whereis",
+    "help": null
+   },
+   {
+    "cmd": "/popup",
+    "help": null
+   },
+   {
+    "cmd": "/noop",
+    "help": null
+   },
+   {
+    "cmd": "/playsound",
+    "help": null
+   },
+   {
+    "cmd": "/timer",
+    "help": null
+   },
+   {
+    "cmd": "/useitem",
+    "help": null
+   },
+   {
+    "cmd": "/ifjob",
+    "help": null
+   },
+   {
+    "cmd": "/ifcmd",
+    "help": null
+   },
+   {
+    "cmd": "/ifgp",
+    "help": null
+   },
+   {
+    "cmd": "/ifzone",
+    "help": null
+   },
+   {
+    "cmd": "/ifmount",
+    "help": null
+   }
+  ]
+ },
  "tippy": {
   "version": "1.15.0.0",
   "scan": 6,
@@ -6990,6 +7351,16 @@
    {
     "cmd": "/umbra-toolbar-profile",
     "help": "Switches the toolbar profile. Usage: /umbra-toolbar-profile <profile name>."
+   }
+  ]
+ },
+ "understudy": {
+  "version": "1.0.0.8",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/understudy",
+    "help": "Open the Understudy main window."
    }
   ]
  },
@@ -7362,6 +7733,16 @@
    }
   ]
  },
+ "weave": {
+  "version": "0.99.4.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/weave",
+    "help": "Opens the main window."
+   }
+  ]
+ },
  "wextras": {
   "version": "1.0.0.10",
   "scan": 6,
@@ -7480,6 +7861,11 @@
    }
   ]
  },
+ "wolua": {
+  "version": "4.3.4",
+  "scan": 6,
+  "commands": []
+ },
  "wondroustailssolver": {
   "version": "3.2.2.6",
   "scan": 6,
@@ -7593,6 +7979,30 @@
    }
   ]
  },
+ "xivcomboexpanded": {
+  "version": "2.0.6.3",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/pcombo",
+    "help": "Open the XIV Combo Expanded main interface."
+   }
+  ]
+ },
+ "xivcombovx": {
+  "version": "9.35.3",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/pcombovx",
+    "help": "Open a window to edit custom combo settings."
+   },
+   {
+    "cmd": "/pcombo",
+    "help": null
+   }
+  ]
+ },
  "xivcontrollertoggle": {
   "version": "1.2.5.0",
   "scan": 6,
@@ -7619,6 +8029,16 @@
   "version": "0.4.5",
   "scan": 6,
   "commands": []
+ },
+ "xivesp": {
+  "version": "1.11.4",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/esp",
+    "help": "Check or change the active filter. Subcommands:\n/esp clear -> clear the current filter\n/esp target -> set a substring filter for the full name of your current (soft/hard/focus) target\n/esp substring|string|substr|sub (text) -> set a literal substring name filter\n/esp glob (pattern) -> set a glob name filter\n/esp regex (pattern) -> set a regex name filter\n/esp npc|any -> filter to tag all non-player objects\n/esp dol|gather -> filter to tag all gathering nodes\n/esp current|check -> show current filter (can also omit the subcommand)"
+   }
+  ]
  },
  "xivfatalframe": {
   "version": "1.3.0.1",
@@ -7788,6 +8208,20 @@
    {
     "cmd": "/pzodiac",
     "help": "Open a window to edit various settings."
+   }
+  ]
+ },
+ "zodiacbuddyreborn": {
+  "version": "7.5.6.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/pzodiac",
+    "help": "Open a window to edit various settings."
+   },
+   {
+    "cmd": "/ztarget",
+    "help": "Open the ZodiacBuddy target tracking window."
    }
   ]
  }

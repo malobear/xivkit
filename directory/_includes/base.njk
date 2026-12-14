@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en"{% if adultPage == "true" %} class="adult-page"{% endif %}>
 <head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DQ3SSXDSFK"></script>
@@ -11,6 +11,7 @@
   gtag('config', 'G-DQ3SSXDSFK');
 </script>
 <meta charset="utf-8">
+<script>try{if(sessionStorage.getItem("xivkit-adult-ok")==="1")document.documentElement.classList.add("adult-ok")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ pageTitle }}</title>
 <meta name="description" content="{{ pageDescription }}">
@@ -54,6 +55,16 @@
     <p class="legal">FINAL FANTASY XIV is a registered trademark of Square Enix Holdings Co., Ltd. This is an unofficial, fan-made directory, not affiliated with or endorsed by Square Enix.</p>
   </footer>
 </div>
-<script src="/plugins/directory.js?v={{ 'directory/directory.js' | assetVersion }}"></script>
+<dialog class="age-gate" id="age-gate" aria-labelledby="age-gate-h" aria-describedby="age-gate-text">
+  <h2 id="age-gate-h">Adult content (18+)</h2>
+  <p id="age-gate-text"></p>
+  <p class="age-gate-note">You'll only be asked once per visit.</p>
+  <div class="age-gate-actions">
+    <button type="button" class="age-gate-yes">I'm 18 or older</button>
+    <button type="button" class="age-gate-no">No, go back</button>
+  </div>
+</dialog>
+{% if adultPage == "true" %}<noscript><p class="age-gate-noscript">This plugin is marked 18+. Turn on JavaScript to confirm your age and view it, or go back to the <a href="/plugins/">plugin directory</a>.</p></noscript>
+{% endif %}<script src="/plugins/directory.js?v={{ 'directory/directory.js' | assetVersion }}"></script>
 </body>
 </html>

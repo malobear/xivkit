@@ -9,7 +9,7 @@
     "slug": "roleplay",
     "name": "Roleplay and venues",
     "blurb": "Character profiles, custom titles, RP event calendars, and tools for running or visiting player venues.",
-    "count": 19
+    "count": 20
   },
   {
     "slug": "games",
@@ -21,7 +21,7 @@
     "slug": "glamour",
     "name": "Glamour and mods",
     "blurb": "Outfit, plate and appearance tools, camera and screenshot helpers, and tools for mod loaders and posing.",
-    "count": 42
+    "count": 53
   },
   {
     "slug": "market",
@@ -33,25 +33,25 @@
     "slug": "crafting-gathering",
     "name": "Crafting and gathering",
     "blurb": "Crafting macros and solvers, gathering routes and node timers, fishing helpers, and Island Sanctuary planners.",
-    "count": 29
+    "count": 30
   },
   {
     "slug": "combat",
     "name": "Combat and duties",
     "blurb": "Job gauges, cooldown trackers, mechanic helpers, fly text, and tools for dungeons, roulettes, hunts and other duty content.",
-    "count": 138
+    "count": 147
   },
   {
     "slug": "ui",
     "name": "UI and HUD",
     "blurb": "Replacements and tweaks for the HUD, hotbars, bars, windows, nameplates, tooltips and menus.",
-    "count": 76
+    "count": 80
   },
   {
     "slug": "chat-social",
     "name": "Chat and social",
     "blurb": "Chat windows and filters, friend lists, linkshells, translation, and tools for staying in touch.",
-    "count": 86
+    "count": 87
   },
   {
     "slug": "audio-music",
@@ -69,12 +69,12 @@
     "slug": "quality-of-life",
     "name": "Quality of life",
     "blurb": "Small helpers that remove friction: tweaks, reminders, collection trackers, notifications and shortcuts.",
-    "count": 127
+    "count": 131
   },
   {
     "slug": "other",
     "name": "Other",
     "blurb": "Everything that does not fit a bigger bucket: odd, useful and one-of-a-kind plugins.",
-    "count": 56
+    "count": 62
   }
 ]

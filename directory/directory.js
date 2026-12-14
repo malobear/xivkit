@@ -1,3 +1,32 @@
+// Age check for 18+ plugins. Used by the 18+ filter and by every 18+ plugin page. A "yes"
+// is remembered for the browser session (sessionStorage), so it's asked once per visit.
+var ageGate = (function () {
+  var KEY = "xivkit-adult-ok", root = document.documentElement;
+  var dialog = document.getElementById("age-gate");
+  function ok() { try { return sessionStorage.getItem(KEY) === "1"; } catch (e) { return root.classList.contains("adult-ok"); } }
+  function confirmAge(text, onYes, onNo) {
+    if (ok()) { onYes(); return; }
+    var yes = function () { try { sessionStorage.setItem(KEY, "1"); } catch (e) {} root.classList.add("adult-ok"); onYes(); };
+    if (!dialog || typeof dialog.showModal !== "function") { if (window.confirm(text + " Are you 18 or older?")) yes(); else onNo(); return; }
+    dialog.querySelector("#age-gate-text").textContent = text;
+    var answered = false;
+    var done = function (said) { if (answered) return; answered = true; dialog.close(); if (said) yes(); else onNo(); };
+    dialog.querySelector(".age-gate-yes").onclick = function () { done(true); };
+    dialog.querySelector(".age-gate-no").onclick = function () { done(false); };
+    // Escape counts as no.
+    dialog.oncancel = function (e) { e.preventDefault(); done(false); };
+    dialog.showModal();
+    dialog.querySelector(".age-gate-no").focus();
+  }
+  // An 18+ plugin page stays hidden (see directory.css) until the visitor says yes;
+  // "no" goes back to the directory.
+  if (root.classList.contains("adult-page")) {
+    confirmAge("This plugin is marked 18+. Its page describes sexual or other adult content.",
+      function () {}, function () { location.replace("/plugins/"); });
+  }
+  return confirmAge;
+})();
+
 // Search, filters and sort for the plugin directory. Every plugin is already in the page
 // as plain HTML (so search engines see all of it); this only hides and reorders cards.
 // The current view lives in the URL (?q=, ?sort=, ?recent=1, ...) so it can be shared.
@@ -7,9 +36,10 @@
   if (!input || !lists.length) return;
   var main = lists[lists.length - 1];
   var $ = function (id) { return document.getElementById(id); };
-  var sort = $("sort"), fRecent = $("f-recent"), fTesting = $("f-testing"), fAll = $("f-all"), fThird = $("f-third");
+  var sort = $("sort"), fRecent = $("f-recent"), fTesting = $("f-testing"), fAll = $("f-all"), fThird = $("f-third"), fAdult = $("f-adult");
   var empty = $("empty"), line = $("result-line"), badge = $("filter-count"), panel = document.querySelector(".filter-panel");
   var DAY = 86400, now = Date.now() / 1000;
+  var ADULT_TEXT = "Turning this on shows plugins marked 18+, which include sexual or other adult content.";
   var SORT_TEXT = { installs: "most installed first", updated: "most recently updated first", name: "by name" };
 
   // Plugins that need testing builds, and ones that can't be installed today, are off by
@@ -23,6 +53,10 @@
   if (!thirdCount && fThird) fThird.closest("label").hidden = true;
   if (!offCount && fAll) fAll.closest("label").hidden = true;
   if (!testCount && fTesting) fTesting.closest("label").hidden = true;
+  // 18+ plugins are hidden unless the visitor turns this on and confirms their age.
+  var adultCount = main.querySelectorAll(".plug[data-adult]").length;
+  if ($("adult-count")) $("adult-count").textContent = adultCount;
+  if (!adultCount && fAdult) fAdult.closest("label").hidden = true;
 
   var cards = Array.prototype.slice.call(main.querySelectorAll(".plug"));
   var byKey = {
@@ -35,7 +69,7 @@
     var q = input.value.trim().toLowerCase();
     var key = sort && byKey[sort.value] ? sort.value : "installs";
     var recent = fRecent && fRecent.checked, testing = fTesting && fTesting.checked;
-    var all = fAll && fAll.checked, third = fThird && fThird.checked;
+    var all = fAll && fAll.checked, third = fThird && fThird.checked, adult = fAdult && fAdult.checked;
     var shown = 0;
     lists.forEach(function (list) {
       list.querySelectorAll(".plug").forEach(function (li) {
@@ -44,7 +78,8 @@
           && (all || d.status === "ok")
           && (!recent || now - d.updated < 90 * DAY)
           && (testing || !("testing" in d))
-          && (third || !("third" in d));
+          && (third || !("third" in d))
+          && (adult || !("adult" in d));
         li.hidden = !hit;
         if (list === main && hit) shown++;
       });
@@ -55,14 +90,14 @@
     if (empty) empty.hidden = shown !== 0;
     var lg = document.querySelector(".legend"); if (lg) lg.hidden = !third || !thirdCount;
     // Third-party is on by default, so turning it off is what counts as a filter.
-    var active = recent + testing + all + !third;
+    var active = recent + testing + all + !third + adult;
     if (badge) { badge.textContent = active; badge.hidden = !active; }
 
     if (save === false) return;
     var url = new URL(location.href), p = url.searchParams;
     var set = function (k, on, v) { if (on) p.set(k, v || "1"); else p.delete(k); };
     set("q", q, q); set("sort", key !== "installs", key);
-    set("recent", recent); set("testing", testing); set("all", all); set("third", !third, "0");
+    set("recent", recent); set("testing", testing); set("all", all); set("third", !third, "0"); set("adult", adult);
     history.replaceState(null, "", url);
   }
 
@@ -76,9 +111,16 @@
   // On unless the link says third=0 (older links with third=1 still mean on).
   if (fThird) fThird.checked = p.get("third") !== "0";
   apply(false);
+  // A shared link with adult=1 still asks first; "no" drops it from the view.
+  if (fAdult && p.has("adult") && adultCount) ageGate(ADULT_TEXT, function () { fAdult.checked = true; apply(); }, function () { apply(); });
 
   input.addEventListener("input", apply);
   [sort, fRecent, fTesting, fAll, fThird].forEach(function (el) { if (el) el.addEventListener("change", apply); });
+  if (fAdult) fAdult.addEventListener("change", function () {
+    if (!fAdult.checked) { apply(); return; }
+    fAdult.checked = false; // stays off until the visitor confirms
+    ageGate(ADULT_TEXT, function () { fAdult.checked = true; apply(); }, function () { fAdult.focus(); });
+  });
 
   // On phones the panel starts folded, unless the link already carries filters.
   // Desktop hides the panel's toggle, so it must be open there.

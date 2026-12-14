@@ -193,3 +193,16 @@ html:has(.viewer[open]){overflow:hidden}
 .author-stats{font-size:13px;color:var(--muted)}
 .author-head{margin-bottom:20px}
 .cats .chip-authors{border-style:dashed}
+
+/* 18+ plugins: badge, the age check, and the hidden page behind it */
+.badge-adult{border-color:var(--accent);color:var(--accent)}
+.adult-page:not(.adult-ok) .wrap > :not(.site-nav){visibility:hidden}
+.age-gate{max-width:min(440px,calc(100vw - 32px));border:1px solid var(--border-strong);border-radius:14px;padding:24px;background:var(--card);color:var(--text)}
+.age-gate::backdrop{background:rgba(8,8,10,.88)}
+.age-gate h2{margin:0 0 10px;font-size:22px}
+.age-gate p{margin:0 0 12px;color:var(--text)}
+.age-gate .age-gate-note{color:var(--muted);font-size:14px}
+.age-gate-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.age-gate-actions button{font:600 15px var(--font-sans);padding:10px 16px;border-radius:10px;cursor:pointer;border:1px solid var(--border-strong);background:var(--raised);color:var(--text)}
+.age-gate-actions .age-gate-yes{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.age-gate-noscript{max-width:1040px;margin:24px auto;padding:0 20px}

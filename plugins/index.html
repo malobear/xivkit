@@ -11,9 +11,10 @@
   gtag('config', 'G-DQ3SSXDSFK');
 </script>
 <meta charset="utf-8">
+<script>try{if(sessionStorage.getItem("xivkit-adult-ok")==="1")document.documentElement.classList.add("adult-ok")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FFXIV Dalamud Plugin Directory | XIVKit</title>
-<meta name="description" content="Browse 711 FFXIV Dalamud plugins by category, with install counts, last-updated dates, and install status for each.">
+<meta name="description" content="Browse 748 FFXIV Dalamud plugins by category, with install counts, last-updated dates, and install status for each.">
 <link rel="canonical" href="https://xivkit.com/plugins/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta name="theme-color" content="#0c0b0e" media="(prefers-color-scheme: dark)">
@@ -22,19 +23,19 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="XIVKit">
 <meta property="og:title" content="FFXIV Dalamud Plugin Directory | XIVKit">
-<meta property="og:description" content="Browse 711 FFXIV Dalamud plugins by category, with install counts, last-updated dates, and install status for each.">
+<meta property="og:description" content="Browse 748 FFXIV Dalamud plugins by category, with install counts, last-updated dates, and install status for each.">
 <meta property="og:url" content="https://xivkit.com/plugins/">
 <meta property="og:image" content="https://xivkit.com/og-plugin-directory.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="FFXIV Dalamud Plugin Directory | XIVKit">
-<meta name="twitter:description" content="Browse 711 FFXIV Dalamud plugins by category, with install counts, last-updated dates, and install status for each.">
+<meta name="twitter:description" content="Browse 748 FFXIV Dalamud plugins by category, with install counts, last-updated dates, and install status for each.">
 <meta name="twitter:image" content="https://xivkit.com/og-plugin-directory.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="/brand.css">
-<link rel="stylesheet" href="/plugins/directory.css?v=d654e827aa">
+<link rel="stylesheet" href="/plugins/directory.css?v=31a59cc82b">
 </head>
 <body>
 <div class="wrap">
@@ -47,7 +48,7 @@
   
 <header class="hero">
   <h1>FFXIV plugin directory</h1>
-  <p class="lede">Every plugin in Dalamud's official list, plus well-known third-party repositories, sorted into categories you can actually browse. 711 plugins: 504 official, and 207 third-party ones, marked with a badge (untick Third-party to hide them). Official plugins install straight from the in-game installer.</p>
+  <p class="lede">Every plugin in Dalamud's official list, plus well-known third-party repositories, sorted into categories you can actually browse. 748 plugins: 504 official, and 244 third-party ones, marked with a badge (untick Third-party to hide them). Official plugins install straight from the in-game installer.</p>
   <p class="note">Not sure how to install these? In game, type <code>/xlplugins</code>, open All Plugins, and search for the plugin.</p>
 </header>
 
@@ -68,16 +69,17 @@
     <div class="filters">
       <label class="pill"><input type="checkbox" id="f-recent"><span>Updated in 90 days</span></label>
       <label class="pill"><input type="checkbox" id="f-testing"><span>Testing builds <b id="test-count">0</b></span></label>
-      <label class="pill" title="Plugins from outside Dalamud's official list"><input type="checkbox" id="f-third" checked><span><svg class="src-badge src-badge-inline" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg> Third-party <b id="third-count">207</b></span></label>
+      <label class="pill" title="Plugins from outside Dalamud's official list"><input type="checkbox" id="f-third" checked><span><svg class="src-badge src-badge-inline" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg> Third-party <b id="third-count">244</b></span></label>
+      <label class="pill" title="Plugins with sexual or other adult content. Asks you to confirm you're 18 or older."><input type="checkbox" id="f-adult"><span>18+ <b id="adult-count">0</b></span></label>
       <label class="pill"><input type="checkbox" id="f-all"><span>Not installable <b id="off-count">0</b></span></label>
     </div>
   </details>
 </div>
 
 <div class="cats" role="group" aria-label="Categories">
-  <a class="chip" href="/plugins/">All <span>711</span></a>
-  <a class="chip" href="/plugins/category/housing/">Housing <span>14</span></a><a class="chip" href="/plugins/category/roleplay/">Roleplay and venues <span>19</span></a><a class="chip" href="/plugins/category/games/">Minigames and fun <span>25</span></a><a class="chip" href="/plugins/category/glamour/">Glamour and mods <span>42</span></a><a class="chip" href="/plugins/category/market/">Market and economy <span>33</span></a><a class="chip" href="/plugins/category/crafting-gathering/">Crafting and gathering <span>29</span></a><a class="chip" href="/plugins/category/combat/">Combat and duties <span>138</span></a><a class="chip" href="/plugins/category/ui/">UI and HUD <span>76</span></a><a class="chip" href="/plugins/category/chat-social/">Chat and social <span>86</span></a><a class="chip" href="/plugins/category/audio-music/">Audio and music <span>35</span></a><a class="chip" href="/plugins/category/graphics/">Graphics and performance <span>31</span></a><a class="chip" href="/plugins/category/quality-of-life/">Quality of life <span>127</span></a><a class="chip" href="/plugins/category/other/">Other <span>56</span></a>
-  <a class="chip chip-authors" href="/plugins/authors/">Authors <span>129</span></a>
+  <a class="chip" href="/plugins/">All <span>748</span></a>
+  <a class="chip" href="/plugins/category/housing/">Housing <span>14</span></a><a class="chip" href="/plugins/category/roleplay/">Roleplay and venues <span>20</span></a><a class="chip" href="/plugins/category/games/">Minigames and fun <span>25</span></a><a class="chip" href="/plugins/category/glamour/">Glamour and mods <span>53</span></a><a class="chip" href="/plugins/category/market/">Market and economy <span>33</span></a><a class="chip" href="/plugins/category/crafting-gathering/">Crafting and gathering <span>30</span></a><a class="chip" href="/plugins/category/combat/">Combat and duties <span>147</span></a><a class="chip" href="/plugins/category/ui/">UI and HUD <span>80</span></a><a class="chip" href="/plugins/category/chat-social/">Chat and social <span>87</span></a><a class="chip" href="/plugins/category/audio-music/">Audio and music <span>35</span></a><a class="chip" href="/plugins/category/graphics/">Graphics and performance <span>31</span></a><a class="chip" href="/plugins/category/quality-of-life/">Quality of life <span>131</span></a><a class="chip" href="/plugins/category/other/">Other <span>62</span></a>
+  <a class="chip chip-authors" href="/plugins/authors/">Authors <span>133</span></a>
 </div>
 
 <p class="legend"><svg class="src-badge src-badge-inline" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg> <span><strong>Third-party plugin.</strong> Not in Dalamud's official list and not reviewed by Dalamud's team. Add its repository under <code>/xlsettings</code> first; each plugin page shows how.</span></p>
@@ -85,7 +87,7 @@
 
 <section aria-labelledby="all-h">
   <h2 id="all-h">All plugins</h2>
-  <p class="sub" id="result-line">711 plugins, most installed first.</p>
+  <p class="sub" id="result-line">748 plugins, most installed first.</p>
   <ul class="plug-list" data-filter-list>
     
 <li class="plug" data-q="simple tweaks plugin this was supposed to be simple... caraxi " data-name="simple tweaks plugin" data-installs="9011658" data-updated="1794588257" data-status="ok">
@@ -103,7 +105,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="artisan a &#39;simple&#39; crafting plugin. taurenkey, kawaii, nightmarexiv crafting" data-name="artisan" data-installs="6487532" data-updated="1797081853" data-status="ok" data-third>
+<li class="plug" data-q="artisan a &#39;simple&#39; crafting plugin. taurenkey, kawaii, nightmarexiv crafting" data-name="artisan" data-installs="6487655" data-updated="1797081853" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/artisan/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/6" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -133,6 +135,21 @@
   </a>
 </li>
 
+<li class="plug" data-q="bossmod reborn don&#39;t fail at raid mechanics anymore the combat reborn team combat boss dodge mechanics pve raids trials" data-name="bossmod reborn" data-installs="4098362" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/bossmodreborn/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>B</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">BossMod Reborn</span>
+      <span class="plug-desc">Don&#39;t fail at raid mechanics anymore</span>
+      <span class="plug-meta">
+        <span class="chip-static">Combat and duties</span>
+        <span>4.1M installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
 <li class="plug" data-q="allagan tools get organized in ffxiv, easily locate/show where to sort items, plan your crafting, and search for mobs, duties, airships, and submarines! critical_impact inventory sorting filtering" data-name="allagan tools" data-installs="3999012" data-updated="1794501004" data-status="ok">
   <a class="plug-link" href="/plugins/inventorytools/">
     <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/testing-live/InventoryTools/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>A</span></span>
@@ -148,7 +165,22 @@
   </a>
 </li>
 
-<li class="plug" data-q="autohook makes fishing less (or more) boring det, croizat gathering fishing" data-name="autohook" data-installs="3174478" data-updated="1797009567" data-status="ok" data-third>
+<li class="plug" data-q="rotation solver reborn analyses combat information every frame and finds the best action. the combat reborn team combat rotation auto solver pve pvp" data-name="rotation solver reborn" data-installs="3703387" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/rotationsolver/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/RSR_Icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>R</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Rotation Solver Reborn</span>
+      <span class="plug-desc">Analyses combat information every frame and finds the best action.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Combat and duties</span>
+        <span>3.7M installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="autohook makes fishing less (or more) boring det, croizat gathering fishing" data-name="autohook" data-installs="3174533" data-updated="1797009567" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/autohook/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/47" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -163,7 +195,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="boss mod don&#39;t fail at raid mechanics anymore veyn, xan_0 " data-name="boss mod" data-installs="3028511" data-updated="1797188971" data-status="ok" data-third>
+<li class="plug" data-q="boss mod don&#39;t fail at raid mechanics anymore veyn, xan_0 " data-name="boss mod" data-installs="3028664" data-updated="1797188971" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/bossmod/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/30" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>B</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -178,7 +210,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="autoretainer collect and assign ventures to your retainers from the comfort of your bed. kawaii, nightmarexiv " data-name="autoretainer" data-installs="2898198" data-updated="1796944317" data-status="ok" data-third>
+<li class="plug" data-q="autoretainer collect and assign ventures to your retainers from the comfort of your bed. kawaii, nightmarexiv " data-name="autoretainer" data-installs="2898316" data-updated="1796944317" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/autoretainer/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/24" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -208,7 +240,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="questionable a tiny quest helper plugin. the puni.sh quest squad quest msq qol utility" data-name="questionable" data-installs="2668106" data-updated="1795215779" data-status="ok" data-third>
+<li class="plug" data-q="questionable a tiny quest helper plugin. the puni.sh quest squad quest msq qol utility" data-name="questionable" data-installs="2668128" data-updated="1795215779" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/questionable/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/94" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>Q</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -253,7 +285,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="autoduty dungeons while you sleep, eat, or work. (swimsuit shtola made easy.) erdelf, herculezz auto duty dungeon trial raid unsync level erdelf" data-name="autoduty" data-installs="2525022" data-updated="1796443655" data-status="ok" data-third>
+<li class="plug" data-q="autoduty dungeons while you sleep, eat, or work. (swimsuit shtola made easy.) erdelf, herculezz auto duty dungeon trial raid unsync level erdelf" data-name="autoduty" data-installs="2525036" data-updated="1796443655" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/autoduty/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/54" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -283,7 +315,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="splatoon scriptable overlay engine for drawing mechanics, markers, and indicators in real-time nightmarexiv utility accessibility" data-name="splatoon" data-installs="2396599" data-updated="1793070912" data-status="ok" data-third>
+<li class="plug" data-q="splatoon scriptable overlay engine for drawing mechanics, markers, and indicators in real-time nightmarexiv utility accessibility" data-name="splatoon" data-installs="2396601" data-updated="1793070912" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/splatoon/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/10" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>S</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -358,7 +390,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="vnavmesh move around! veyn, xan_0 " data-name="vnavmesh" data-installs="1994296" data-updated="1793814366" data-status="ok" data-third>
+<li class="plug" data-q="vnavmesh move around! veyn, xan_0 " data-name="vnavmesh" data-installs="1994308" data-updated="1793814366" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/vnavmesh/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/48" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>V</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -433,7 +465,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="yes already clicks yes in various dialogs you&#39;ve specified. daemitus, croizat " data-name="yes already" data-installs="1653138" data-updated="1795731283" data-status="ok" data-third>
+<li class="plug" data-q="yes already clicks yes in various dialogs you&#39;ve specified. daemitus, croizat " data-name="yes already" data-installs="1653146" data-updated="1795731283" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/yesalready/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/26" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>Y</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -493,7 +525,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="pandora&#39;s box do you dare to open pandora&#39;s box? taurenkey, nightmarexiv, croizat qol tweaks automation convenience" data-name="pandora&#39;s box" data-installs="1580860" data-updated="1796753391" data-status="ok" data-third>
+<li class="plug" data-q="pandora&#39;s box do you dare to open pandora&#39;s box? taurenkey, nightmarexiv, croizat qol tweaks automation convenience" data-name="pandora&#39;s box" data-installs="1580881" data-updated="1796753391" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/pandorasbox/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/8" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>P</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -538,7 +570,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="ice&#39;s cosmic exploration (ice) welcome to, the dark side of, the moooon ice gatherers" data-name="ice&#39;s cosmic exploration (ice)" data-installs="1378126" data-updated="1795218640" data-status="ok" data-third>
+<li class="plug" data-q="ice&#39;s cosmic exploration (ice) welcome to, the dark side of, the moooon ice gatherers" data-name="ice&#39;s cosmic exploration (ice)" data-installs="1378128" data-updated="1795218640" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/ice/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/70" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>I</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -553,7 +585,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="saucy when working for mgp is too much effort. taurenkey, kage, nightmarexiv gold saucer mgp automation" data-name="saucy" data-installs="1325587" data-updated="1797204435" data-status="ok" data-third>
+<li class="plug" data-q="saucy when working for mgp is too much effort. taurenkey, kage, nightmarexiv gold saucer mgp automation" data-name="saucy" data-installs="1325816" data-updated="1797204435" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/saucy/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/7" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>S</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -568,7 +600,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="wrath combo condenses combos and mutually exclusive abilities onto a single button - and then some. team wrath combat rotation pvp" data-name="wrath combo" data-installs="1319915" data-updated="1796223532" data-status="ok" data-third>
+<li class="plug" data-q="wrath combo condenses combos and mutually exclusive abilities onto a single button - and then some. team wrath combat rotation pvp" data-name="wrath combo" data-installs="1319926" data-updated="1796223532" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/wrathcombo/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/60" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>W</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -598,7 +630,22 @@
   </a>
 </li>
 
-<li class="plug" data-q="cbt 🐎 yet another tweaks collection plugin. croizat automation tweaks" data-name="cbt 🐎" data-installs="1187050" data-updated="1796321246" data-status="ok" data-third>
+<li class="plug" data-q="gatherbuddy reborn simplify gathering and fishing to the extreme. the combat reborn team gathering fishing mining botany weather alarms automatic forager" data-name="gatherbuddy reborn" data-installs="1272493" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/gatherbuddyreborn/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/GBR_Icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>G</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">GatherBuddy Reborn</span>
+      <span class="plug-desc">Simplify Gathering and Fishing to the extreme.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Crafting and gathering</span>
+        <span>1.3M installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="cbt 🐎 yet another tweaks collection plugin. croizat automation tweaks" data-name="cbt 🐎" data-installs="1187055" data-updated="1796321246" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/automaton/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/34" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>C</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -808,7 +855,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="v(ery) island automate island sanctuary activities veyn, croizat " data-name="v(ery) island" data-installs="950029" data-updated="1794757512" data-status="ok" data-third>
+<li class="plug" data-q="v(ery) island automate island sanctuary activities veyn, croizat " data-name="v(ery) island" data-installs="950032" data-updated="1794757512" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/visland/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/28" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>V</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -853,7 +900,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="something need doing work work. daemitus, croizat " data-name="something need doing" data-installs="871846" data-updated="1796336787" data-status="ok" data-third>
+<li class="plug" data-q="something need doing work work. daemitus, croizat " data-name="something need doing" data-installs="871851" data-updated="1796336787" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/somethingneeddoing/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/25" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>S</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -1393,7 +1440,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="avarice positional feedback with pixel perfect rear/flank tracking, range indicators, and more. kawaii, nightmarexiv combat" data-name="avarice" data-installs="409732" data-updated="1785546003" data-status="ok" data-third>
+<li class="plug" data-q="avarice positional feedback with pixel perfect rear/flank tracking, range indicators, and more. kawaii, nightmarexiv combat" data-name="avarice" data-installs="409734" data-updated="1785546003" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/avarice/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/11" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -1753,7 +1800,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="henchman what&#39;s my next mission, boss? knightmore " data-name="henchman" data-installs="285199" data-updated="1796936958" data-status="ok" data-third>
+<li class="plug" data-q="henchman what&#39;s my next mission, boss? knightmore " data-name="henchman" data-installs="285201" data-updated="1796936958" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/henchman/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/85" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>H</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -1783,7 +1830,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="aetherment auto-updating and more customizable mods sevii ui modding" data-name="aetherment" data-installs="275007" data-updated="0" data-status="ok" data-third>
+<li class="plug" data-q="aetherment auto-updating and more customizable mods sevii ui modding" data-name="aetherment" data-installs="275008" data-updated="0" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/aetherment/">
     <span class="plug-ico"><img class="plug-icon" src="https://aetherment.sevii.dev/plugin/logo" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -1888,7 +1935,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="lazyloot dungeon loot but lazy. taurenkey, gid, nightmarexiv loot utility other" data-name="lazyloot" data-installs="260805" data-updated="1796753221" data-status="ok" data-third>
+<li class="plug" data-q="lazyloot dungeon loot but lazy. taurenkey, gid, nightmarexiv loot utility other" data-name="lazyloot" data-installs="260810" data-updated="1796753221" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/lazyloot/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/9" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>L</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -2113,7 +2160,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="satisfier simplify custom deliveries. veyn, croizat " data-name="satisfier" data-installs="202979" data-updated="1795646629" data-status="ok" data-third>
+<li class="plug" data-q="satisfier simplify custom deliveries. veyn, croizat " data-name="satisfier" data-installs="202981" data-updated="1795646629" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/vsatisfy/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/58" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>S</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -2368,7 +2415,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="chilled leves i heard you like your leves on the rocks. ice leves crafters gatherers" data-name="chilled leves" data-installs="161651" data-updated="1796734927" data-status="ok" data-third>
+<li class="plug" data-q="chilled leves i heard you like your leves on the rocks. ice leves crafters gatherers" data-name="chilled leves" data-installs="161655" data-updated="1796734927" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/chilledleves/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/68" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>C</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -2968,6 +3015,21 @@
   </a>
 </li>
 
+<li class="plug" data-q="noclippy reduces the effects of lag on certain aspects of the game, and can show gcd clips unknownx " data-name="noclippy" data-installs="95470" data-updated="1777510404" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/noclippy/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">N</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">NoClippy</span>
+      <span class="plug-desc">Reduces the effects of lag on certain aspects of the game, and can show GCD clips</span>
+      <span class="plug-meta">
+        <span class="chip-static">Other</span>
+        <span>95k installs</span>
+        <span>Updated 2026-04-30</span>
+      </span>
+    </span>
+  </a>
+</li>
+
 <li class="plug" data-q="dragoonmaycry a plugin that ranks your performance based on your fundamentals in combat felscream dmc style combo greed" data-name="dragoonmaycry" data-installs="95239" data-updated="1791073235" data-status="ok">
   <a class="plug-link" href="/plugins/dragoonmaycry/">
     <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/stable/DragoonMayCry/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>D</span></span>
@@ -2998,7 +3060,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="orbwalker s p a c e g l i d i n g kawaii, nightmarexiv " data-name="orbwalker" data-installs="95001" data-updated="1796162486" data-status="ok" data-third>
+<li class="plug" data-q="orbwalker s p a c e g l i d i n g kawaii, nightmarexiv " data-name="orbwalker" data-installs="95003" data-updated="1796162486" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/orbwalker/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/12" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>O</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -3143,6 +3205,21 @@
         <span class="chip-static">Chat and social</span>
         <span>86k installs</span>
         <span>Updated 2026-11-13</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="passport checker reborn shows a member-info overlay alongside party finder listings. the combat reborn team party finder overlay integration fflogs tomestone raid high end" data-name="passport checker reborn" data-installs="85671" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/passportcheckerreborn/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/PCR_Icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>P</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Passport Checker Reborn</span>
+      <span class="plug-desc">Shows a member-info overlay alongside party finder listings.</span>
+      <span class="plug-meta">
+        <span class="chip-static">UI and HUD</span>
+        <span>86k installs</span>
+        
       </span>
     </span>
   </a>
@@ -3598,7 +3675,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="glamour log gotta collect &#39;em all croizat glamour" data-name="glamour log" data-installs="69394" data-updated="1795285442" data-status="ok" data-third>
+<li class="plug" data-q="glamour log gotta collect &#39;em all croizat glamour" data-name="glamour log" data-installs="69395" data-updated="1795285442" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/glamourlog/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/136" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>G</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -3733,7 +3810,37 @@
   </a>
 </li>
 
-<li class="plug" data-q="mappingtherealm from here to there, by land, sea, sky, or aetheryte. knightmore navigation routing smartnav" data-name="mappingtherealm" data-installs="63915" data-updated="1797083287" data-status="ok" data-third>
+<li class="plug" data-q="cammy a simple editor for the game&#39;s camera settings unknownx " data-name="cammy" data-installs="64522" data-updated="1777904465" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/cammy/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/plugins/Cammy/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>C</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Cammy</span>
+      <span class="plug-desc">A simple editor for the game&#39;s camera settings</span>
+      <span class="plug-meta">
+        <span class="chip-static">Glamour and mods</span>
+        <span>65k installs</span>
+        <span>Updated 2026-05-04</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="easyzoom reborn easy zoom distance unlock and fov control. /ez opens the easyzoomreborn configuration window. the combat reborn team zoom camera" data-name="easyzoom reborn" data-installs="64443" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/easyzoomreborn/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/EZR_Icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>E</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">EasyZoom Reborn</span>
+      <span class="plug-desc">Easy zoom distance unlock and fov control. /ez opens the EasyZoomReborn configuration window.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Glamour and mods</span>
+        <span>64k installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="mappingtherealm from here to there, by land, sea, sky, or aetheryte. knightmore navigation routing smartnav" data-name="mappingtherealm" data-installs="63940" data-updated="1797083287" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/mappingtherealm/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/189" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>M</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -3838,7 +3945,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="hyperborea what if we gposed in the mordion gaol? kawaii, nightmarexiv gpose" data-name="hyperborea" data-installs="54848" data-updated="1795988719" data-status="ok" data-third>
+<li class="plug" data-q="hyperborea what if we gposed in the mordion gaol? kawaii, nightmarexiv gpose" data-name="hyperborea" data-installs="54850" data-updated="1795988719" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/hyperborea/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/45" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>H</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -3988,6 +4095,21 @@
   </a>
 </li>
 
+<li class="plug" data-q="actiontimeline reborn show your actions in real-time. the combat reborn team ui" data-name="actiontimeline reborn" data-installs="47601" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/actiontimelinereborn/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/ATR_Icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">ActionTimeline Reborn</span>
+      <span class="plug-desc">Show your actions in real-time.</span>
+      <span class="plug-meta">
+        <span class="chip-static">UI and HUD</span>
+        <span>48k installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
 <li class="plug" data-q="automountbgm automatically control mount bgm for individual mounts! variablevixen " data-name="automountbgm" data-installs="46516" data-updated="1777695989" data-status="ok">
   <a class="plug-link" href="/plugins/automountbgm/">
     <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/testing-live/AutoMountBgm/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>A</span></span>
@@ -4108,7 +4230,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="gearsetter find gear upgrades vera.lyn gearset gearsets" data-name="gearsetter" data-installs="41606" data-updated="1777759856" data-status="ok" data-third>
+<li class="plug" data-q="gearsetter find gear upgrades vera.lyn gearset gearsets" data-name="gearsetter" data-installs="41610" data-updated="1777759856" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/gearsetter/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/98" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>G</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -4268,6 +4390,21 @@
         <span class="chip-static">Roleplay and venues</span>
         <span>33k installs</span>
         <span>Updated 2026-05-14</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="reborn toolbox let that sink in! the combat reborn team toolbox reborn" data-name="reborn toolbox" data-installs="32518" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/reborntoolbox/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/refs/heads/main/IconAssets/BPR_Icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>R</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Reborn Toolbox</span>
+      <span class="plug-desc">Let that sink in!</span>
+      <span class="plug-meta">
+        <span class="chip-static">Combat and duties</span>
+        <span>33k installs</span>
+        
       </span>
     </span>
   </a>
@@ -4438,7 +4575,22 @@
   </a>
 </li>
 
-<li class="plug" data-q="palantir lost in a deep dungeon with nothing but dry bread and water? kawaii, ice deep dungeon palace of the dead heaven-on-high eureka orthos pilgrim&#39;s traverse" data-name="palantir" data-installs="27695" data-updated="1794057617" data-status="ok" data-third>
+<li class="plug" data-q="zodiacbuddy reborn finally a reason to open your relic book on purpose! the combat reborn team automatic relics" data-name="zodiacbuddy reborn" data-installs="27861" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/zodiacbuddyreborn/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/ZBR_Icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>Z</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">ZodiacBuddy Reborn</span>
+      <span class="plug-desc">Finally a reason to open your Relic Book on purpose!</span>
+      <span class="plug-meta">
+        <span class="chip-static">Combat and duties</span>
+        <span>28k installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="palantir lost in a deep dungeon with nothing but dry bread and water? kawaii, ice deep dungeon palace of the dead heaven-on-high eureka orthos pilgrim&#39;s traverse" data-name="palantir" data-installs="27696" data-updated="1794057617" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/palantir/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/169" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>P</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -4477,6 +4629,21 @@
       <span class="plug-meta">
         <span class="chip-static">Crafting and gathering</span>
         <span>28k installs</span>
+        <span>Updated 2026-04-30</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="reaction qol for the battle system. unknownx " data-name="reaction" data-installs="27349" data-updated="1777513055" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/reaction/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">R</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">ReAction</span>
+      <span class="plug-desc">QoL for the battle system.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Quality of life</span>
+        <span>27k installs</span>
         <span>Updated 2026-04-30</span>
       </span>
     </span>
@@ -4603,7 +4770,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="knightshopper knightshopping made easy - shopmore, click less. knightmore " data-name="knightshopper" data-installs="24728" data-updated="1796995073" data-status="ok" data-third>
+<li class="plug" data-q="knightshopper knightshopping made easy - shopmore, click less. knightmore " data-name="knightshopper" data-installs="24734" data-updated="1796995073" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/knightshopper/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/173" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>K</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -4618,7 +4785,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="wahtools fish, hunt, gardening wah toolkit wah hunting fishing utility" data-name="wahtools" data-installs="24657" data-updated="1797210514" data-status="ok" data-third>
+<li class="plug" data-q="wahtools fish, hunt, gardening wah toolkit wah hunting fishing utility" data-name="wahtools" data-installs="24677" data-updated="1797210514" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/wahtools/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/180" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>W</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -4678,7 +4845,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="better deaths a clearer party death review. nainaiowo death recap combat progression" data-name="better deaths" data-installs="24552" data-updated="1797084137" data-status="ok" data-third>
+<li class="plug" data-q="better deaths a clearer party death review. nainaiowo death recap combat progression" data-name="better deaths" data-installs="24553" data-updated="1797084137" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/betterdeaths/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/160" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>B</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -4948,7 +5115,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="huntalerts notifies you when hunt trains are starting soon asuna hunt train boat rank" data-name="huntalerts" data-installs="20001" data-updated="1797140859" data-status="ok" data-third>
+<li class="plug" data-q="huntalerts notifies you when hunt trains are starting soon asuna hunt train boat rank" data-name="huntalerts" data-installs="20006" data-updated="1797140859" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/huntalerts/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/143" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>H</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -4963,7 +5130,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="deliveroo better grand company deliveries vera.lyn " data-name="deliveroo" data-installs="19972" data-updated="1777864065" data-status="ok" data-third>
+<li class="plug" data-q="deliveroo better grand company deliveries vera.lyn " data-name="deliveroo" data-installs="19973" data-updated="1777864065" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/deliveroo/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/79" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>D</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -5273,6 +5440,21 @@
         <span class="chip-static">Minigames and fun</span>
         <span>16k installs</span>
         <span>Updated 2026-05-01</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="dalamudrepobrowser browse and add third party repositories in an instant unknownx " data-name="dalamudrepobrowser" data-installs="16387" data-updated="1700166956" data-status="unavailable" data-third>
+  <a class="plug-link" href="/plugins/dalamudrepobrowser/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">D</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">DalamudRepoBrowser <span class="badge badge-off">Not in installer</span></span>
+      <span class="plug-desc">Browse and add third party repositories in an instant</span>
+      <span class="plug-meta">
+        <span class="chip-static">UI and HUD</span>
+        <span>16k installs</span>
+        <span>Updated 2023-11-16</span>
       </span>
     </span>
   </a>
@@ -5818,6 +6000,21 @@
   </a>
 </li>
 
+<li class="plug" data-q="ooblugin oob oob unknownx " data-name="ooblugin" data-installs="10676" data-updated="1696378706" data-status="unavailable" data-third>
+  <a class="plug-link" href="/plugins/ooblugin/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">O</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">OOBlugin <span class="badge badge-off">Not in installer</span></span>
+      <span class="plug-desc">oob oob</span>
+      <span class="plug-meta">
+        <span class="chip-static">Other</span>
+        <span>11k installs</span>
+        <span>Updated 2023-10-04</span>
+      </span>
+    </span>
+  </a>
+</li>
+
 <li class="plug" data-q="chatter saves and filters chats. james keesey chat utility cats" data-name="chatter" data-installs="10521" data-updated="1777697551" data-status="ok">
   <a class="plug-link" href="/plugins/chatter/">
     <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/testing-live/Chatter/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>C</span></span>
@@ -5848,7 +6045,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="skippy allows you to skip a lot of categories of cutscenes, including msq roulette dungeons &amp; trials, inn login sequence, ocean fishing and more! boxu boxu skippy skipcutscene skip cutscene" data-name="skippy" data-installs="10189" data-updated="1797171315" data-status="ok" data-third>
+<li class="plug" data-q="skippy allows you to skip a lot of categories of cutscenes, including msq roulette dungeons &amp; trials, inn login sequence, ocean fishing and more! boxu boxu skippy skipcutscene skip cutscene" data-name="skippy" data-installs="10199" data-updated="1797171315" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/skippy/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/130" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>S</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -5888,6 +6085,21 @@
         <span class="chip-static">Chat and social</span>
         <span>10k installs</span>
         <span>Updated 2026-04-30</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="no silly reborn for those who click their own buttons, but sometimes click the wrong ones. the combat reborn team combat overlay rotation auto pve pvp high end" data-name="no silly reborn" data-installs="10072" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/nosillyreborn/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/refs/heads/main/IconAssets/NSR_Icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>N</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">No Silly Reborn</span>
+      <span class="plug-desc">For those who click their own buttons, but sometimes click the wrong ones.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Combat and duties</span>
+        <span>10k installs</span>
+        
       </span>
     </span>
   </a>
@@ -6013,7 +6225,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="gather &amp; chill the gathering companion that we all needed. ice gather miner botanist fisher crafting helper chill gather and chill gather n chill" data-name="gather &amp; chill" data-installs="9396" data-updated="1796605006" data-status="ok" data-third>
+<li class="plug" data-q="gather &amp; chill the gathering companion that we all needed. ice gather miner botanist fisher crafting helper chill gather and chill gather n chill" data-name="gather &amp; chill" data-installs="9399" data-updated="1796605006" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/gatherchill/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/138" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>G</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -6298,7 +6510,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="chocoholic kweh! kawaii chocobo gold saucer race mgp" data-name="chocoholic" data-installs="7448" data-updated="1778089832" data-status="ok" data-third>
+<li class="plug" data-q="chocoholic kweh! kawaii chocobo gold saucer race mgp" data-name="chocoholic" data-installs="7449" data-updated="1778089832" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/chocoholic/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/116" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>C</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -7078,6 +7290,21 @@
   </a>
 </li>
 
+<li class="plug" data-q="understudy your raid progression and currency tracker. churin raid tomestones gear tracking" data-name="understudy" data-installs="3810" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/understudy/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/aventurescence/churinplugins/main/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>U</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Understudy</span>
+      <span class="plug-desc">Your raid progression and currency tracker.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Combat and duties</span>
+        <span>4k installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
 <li class="plug" data-q="stormtalons gives the value of current targets health in stormtalons from the dead game wildstar. chickenstew ui utility" data-name="stormtalons" data-installs="3762" data-updated="1778521871" data-status="ok">
   <a class="plug-link" href="/plugins/stormtalons/">
     <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/stable/Stormtalons/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>S</span></span>
@@ -7108,7 +7335,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="mogvault lost an item? your moogle knows where, kupo! knightmore inventory retainer search glamour collections" data-name="mogvault" data-installs="3667" data-updated="1796940240" data-status="ok" data-third>
+<li class="plug" data-q="mogvault lost an item? your moogle knows where, kupo! knightmore inventory retainer search glamour collections" data-name="mogvault" data-installs="3668" data-updated="1796940240" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/mogvault/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/186" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>M</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -8023,7 +8250,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="buildingway /gamemode creative abyeon housing pose util jump" data-name="buildingway" data-installs="1445" data-updated="1781761294" data-status="ok" data-third>
+<li class="plug" data-q="buildingway /gamemode creative abyeon housing pose util jump" data-name="buildingway" data-installs="1446" data-updated="1781761294" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/buildingway/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/120" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>B</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -8123,6 +8350,21 @@
         <span class="chip-static">Minigames and fun</span>
         <span>1k installs</span>
         <span>Updated 2026-05-12</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="hunt buddy reborn a buddy for hunts. the combat reborn team hunt bill" data-name="hunt buddy reborn" data-installs="1358" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/huntbuddyreborn/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/HBR_Icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>H</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Hunt Buddy Reborn</span>
+      <span class="plug-desc">A buddy for hunts.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Combat and duties</span>
+        <span>1k installs</span>
+        
       </span>
     </span>
   </a>
@@ -8498,6 +8740,21 @@
         <span class="chip-static">Chat and social</span>
         <span>1k installs</span>
         <span>Updated 2026-07-04</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="fractionality deprecated unknownx " data-name="fractionality" data-installs="1037" data-updated="1680237651" data-status="unavailable" data-third>
+  <a class="plug-link" href="/plugins/fractionality/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">F</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Fractionality <span class="badge badge-off">Not in installer</span></span>
+      <span class="plug-desc">DEPRECATED</span>
+      <span class="plug-meta">
+        <span class="chip-static">Other</span>
+        <span>1k installs</span>
+        <span>Updated 2023-03-31</span>
       </span>
     </span>
   </a>
@@ -9103,7 +9360,7 @@
   </a>
 </li>
 
-<li class="plug" data-q="touristmod finish your sightseeing log. alydev utility sightseeing log vista completion" data-name="touristmod" data-installs="434" data-updated="1787079786" data-status="ok" data-third>
+<li class="plug" data-q="touristmod finish your sightseeing log. alydev utility sightseeing log vista completion" data-name="touristmod" data-installs="435" data-updated="1787079786" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/touristmod/">
     <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/171" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>T</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
@@ -9111,7 +9368,7 @@
       <span class="plug-desc">Finish your sightseeing log.</span>
       <span class="plug-meta">
         <span class="chip-static">UI and HUD</span>
-        <span>434 installs</span>
+        <span>435 installs</span>
         <span>Updated 2026-08-18</span>
       </span>
     </span>
@@ -10498,51 +10755,6 @@
   </a>
 </li>
 
-<li class="plug" data-q="aethertweaks gear upgrade marks, bis and materia help, quick selling, retainer timers and checklists. aethertweaks contributors ui tweaks qol" data-name="aethertweaks" data-installs="0" data-updated="1797199281" data-status="ok" data-third>
-  <a class="plug-link" href="/plugins/aethertweaks/">
-    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
-    <span class="plug-body">
-      <span class="plug-name">AetherTweaks</span>
-      <span class="plug-desc">Gear upgrade marks, BiS and materia help, quick selling, retainer timers and checklists.</span>
-      <span class="plug-meta">
-        <span class="chip-static">Quality of life</span>
-        <span>0 installs</span>
-        <span>Updated 2026-12-13</span>
-      </span>
-    </span>
-  </a>
-</li>
-
-<li class="plug" data-q="aetherduty runs duties on a loop, with loot goals and item protection. seruthei duty dungeon loot" data-name="aetherduty" data-installs="0" data-updated="0" data-status="ok" data-third>
-  <a class="plug-link" href="/plugins/aetherduty/">
-    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
-    <span class="plug-body">
-      <span class="plug-name">AetherDuty</span>
-      <span class="plug-desc">Runs duties on a loop, with loot goals and item protection.</span>
-      <span class="plug-meta">
-        <span class="chip-static">Combat and duties</span>
-        <span>0 installs</span>
-        
-      </span>
-    </span>
-  </a>
-</li>
-
-<li class="plug" data-q="aethermarket sells your bags and keeps your retainers&#39; listings cheapest, with pricing guards. plus ways to make gil. seruthei market retainer undercut sell gil" data-name="aethermarket" data-installs="0" data-updated="0" data-status="ok" data-third>
-  <a class="plug-link" href="/plugins/aethermarket/">
-    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
-    <span class="plug-body">
-      <span class="plug-name">AetherMarket</span>
-      <span class="plug-desc">Sells your bags and keeps your retainers&#39; listings cheapest, with pricing guards. Plus ways to make gil.</span>
-      <span class="plug-meta">
-        <span class="chip-static">Market and economy</span>
-        <span>0 installs</span>
-        
-      </span>
-    </span>
-  </a>
-</li>
-
 <li class="plug" data-q="chronofoil opt-in crowdsourced packet capturing tool perchbird " data-name="chronofoil" data-installs="0" data-updated="0" data-status="ok" data-third>
   <a class="plug-link" href="/plugins/chronofoil-plugin/">
     <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/ProjectChronofoil/Chronofoil.Plugin/main/src/Data/icon_small.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>C</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
@@ -10753,6 +10965,351 @@
   </a>
 </li>
 
+<li class="plug" data-q="xiv combo very expanded  attick, daemitus, variablevixen " data-name="xiv combo very expanded" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/xivcombovx/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">X</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">XIV Combo Very Expanded</span>
+      <span class="plug-desc"></span>
+      <span class="plug-meta">
+        <span class="chip-static">Other</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="xivesp  variablevixen search esp find locate" data-name="xivesp" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/xivesp/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">X</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">XivEsp</span>
+      <span class="plug-desc"></span>
+      <span class="plug-meta">
+        <span class="chip-static">Combat and duties</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="betterfatelist  variablevixen fate" data-name="betterfatelist" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/betterfatelist/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">B</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">BetterFateList</span>
+      <span class="plug-desc"></span>
+      <span class="plug-meta">
+        <span class="chip-static">Combat and duties</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="tinycommands  variablevixen " data-name="tinycommands" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/tinycmds/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">T</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">TinyCommands</span>
+      <span class="plug-desc"></span>
+      <span class="plug-meta">
+        <span class="chip-static">UI and HUD</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="wolua  variablevixen " data-name="wolua" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/wolua/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">W</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">WoLua</span>
+      <span class="plug-desc"></span>
+      <span class="plug-meta">
+        <span class="chip-static">Chat and social</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="xiv combo expanded condenses combos and mutually exclusive abilities onto a single button. attick, daemitus, khayle combo xivcombo expanded pcombo" data-name="xiv combo expanded" data-installs="0" data-updated="1789126739" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/xivcomboexpanded/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/daemitus/XIVComboPlugin/master/res/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>X</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">XIV Combo Expanded</span>
+      <span class="plug-desc">Condenses combos and mutually exclusive abilities onto a single button.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Other</span>
+        <span>0 installs</span>
+        <span>Updated 2026-09-11</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="lightless sync let others see you as you see yourself. lightless team customization sync" data-name="lightless sync" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/lightlesssync/">
+    <span class="plug-ico"><img class="plug-icon" src="https://git.lightless-sync.org/Lightless-Sync/LightlessSync/raw/branch/main/LightlessSync/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>L</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Lightless Sync</span>
+      <span class="plug-desc">Let others see you as you see yourself.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Glamour and mods</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="playersync let others see you as you see yourself. the playersync team customization" data-name="playersync" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/maresempiterne/">
+    <span class="plug-ico"><img class="plug-icon" src="https://maresempiterne.io/download/plugin/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>P</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">PlayerSync</span>
+      <span class="plug-desc">Let others see you as you see yourself.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Glamour and mods</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="loporrit sync social modding for everyone! huggingway customization" data-name="loporrit sync" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/loporritsync/">
+    <span class="plug-ico"><img class="plug-icon" src="https://plugin.lop-sync.com/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>L</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Loporrit Sync</span>
+      <span class="plug-desc">Social modding for everyone!</span>
+      <span class="plug-meta">
+        <span class="chip-static">Glamour and mods</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="laci synchroni let others see you as you see yourself. laci synchroni team and contributors " data-name="laci synchroni" data-installs="0" data-updated="1795973906" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/lacisynchroni/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/LaciSynchroni/repo/main/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>L</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Laci Synchroni</span>
+      <span class="plug-desc">Let others see you as you see yourself.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Other</span>
+        <span>0 installs</span>
+        <span>Updated 2026-11-29</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="sphene become endless. return to living memory. sphenedev customization" data-name="sphene" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/sphene/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/SpheneDev/repo/main/images/Sphene.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>S</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Sphene</span>
+      <span class="plug-desc">Become Endless. Return to Living Memory.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Glamour and mods</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="shrinku manage your mods. back them up. restore them when needed. sphenedev customization" data-name="shrinku" data-installs="0" data-updated="0" data-status="unavailable" data-third>
+  <a class="plug-link" href="/plugins/shrinku/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/SpheneDev/repo/main/images/ShrinkU.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>S</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">ShrinkU <span class="badge badge-off">Not in installer</span></span>
+      <span class="plug-desc">Manage your Mods. Back them up. Restore them when needed.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Glamour and mods</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="venue plus easily manage your staff members, create vip lists, and register your djs for your event. register your club and support your staff with this tool sphenedev &amp; keq.art customization" data-name="venue plus" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/venueplus/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/SpheneDev/repo/main/images/venueplus.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>V</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Venue Plus</span>
+      <span class="plug-desc">Easily manage your staff members, create VIP lists, and register your DJs for your event. Register your club and suppor…</span>
+      <span class="plug-meta">
+        <span class="chip-static">Roleplay and venues</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="snowcloak sync come in from the cold and show us your true self. eauldane customisation customization sync snowcloak" data-name="snowcloak sync" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/snowcloak/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/Eauldane/SnowcloakClient/refs/heads/main/Snowcloak/images/logo.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>S</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Snowcloak Sync</span>
+      <span class="plug-desc">Come in from the cold and show us your true self.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Glamour and mods</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="bigmac macros with a bit of sauce. eauldane macros scripting" data-name="bigmac" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/bigmac/">
+    <span class="plug-ico"><img class="plug-icon" src="https://eauldane.com/logos/bigmac.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>B</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">BigMac</span>
+      <span class="plug-desc">Macros with a bit of sauce.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Quality of life</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="ledger scratch that completionist itch. eauldane achievements completionist orchestrion mounts triple triad minions" data-name="ledger" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/ledger/">
+    <span class="plug-ico"><img class="plug-icon" src="https://eauldane.com/logos/ledger.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>L</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Ledger</span>
+      <span class="plug-desc">Scratch that completionist itch.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Quality of life</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="weave weave yourself a new appearance. eauldane modding appearance glamour glamor mods" data-name="weave" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/weave/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">W</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Weave</span>
+      <span class="plug-desc">Weave yourself a new appearance.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Glamour and mods</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="mingi synchronos let others see you as you see yourself. ghosy synchronize mods" data-name="mingi synchronos" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/mingisynchronos/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/ghosy27/Mingi-Synchronos-repo/main/MingiSynchronos/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>M</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Mingi Synchronos</span>
+      <span class="plug-desc">Let others see you as you see yourself.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Glamour and mods</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="mountify plays spotify when you mount up. choco spotify music mount bgm chocobo" data-name="mountify" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/mountify/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/Kyuwu/Mountify/main/Mountify/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>M</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Mountify</span>
+      <span class="plug-desc">Plays Spotify when you mount up.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Quality of life</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="entwine characters that touch: hands that hold, hugs, and (18+) parts that go in and react. choco gpose posing bones hands nsfw" data-name="entwine" data-installs="0" data-updated="1797197244" data-status="ok" data-third data-adult hidden>
+  <a class="plug-link" href="/plugins/entwine/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/Kyuwu/Entwine/main/Entwine/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>E</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">Entwine <span class="badge badge-adult">18+</span></span>
+      <span class="plug-desc">Characters that touch: hands that hold, hugs, and (18+) parts that go in and react.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Glamour and mods</span>
+        <span>0 installs</span>
+        <span>Updated 2026-12-13</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="aethertweaks gear upgrade marks, bis and materia help, quick selling, retainer timers and checklists. aethertweaks contributors ui tweaks qol" data-name="aethertweaks" data-installs="0" data-updated="1797199281" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/aethertweaks/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/Seruthei/AetherTweaks/main/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">AetherTweaks</span>
+      <span class="plug-desc">Gear upgrade marks, BiS and materia help, quick selling, retainer timers and checklists.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Quality of life</span>
+        <span>0 installs</span>
+        <span>Updated 2026-12-13</span>
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="aetherduty runs duties on a loop, with loot goals and item protection. seruthei duty dungeon loot" data-name="aetherduty" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/aetherduty/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">AetherDuty</span>
+      <span class="plug-desc">Runs duties on a loop, with loot goals and item protection.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Combat and duties</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
+<li class="plug" data-q="aethermarket sells your bags and keeps your retainers&#39; listings cheapest, with pricing guards. plus ways to make gil. seruthei market retainer undercut sell gil" data-name="aethermarket" data-installs="0" data-updated="0" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/aethermarket/">
+    <span class="plug-ico"><span class="plug-icon plug-icon-blank" aria-hidden="true">A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
+    <span class="plug-body">
+      <span class="plug-name">AetherMarket</span>
+      <span class="plug-desc">Sells your bags and keeps your retainers&#39; listings cheapest, with pricing guards. Plus ways to make gil.</span>
+      <span class="plug-meta">
+        <span class="chip-static">Market and economy</span>
+        <span>0 installs</span>
+        
+      </span>
+    </span>
+  </a>
+</li>
+
   </ul>
   <p class="empty" id="empty" hidden>No plugins match. Try a different search or clear a filter.</p>
 </section>
@@ -10776,6 +11333,15 @@
     <p class="legal">FINAL FANTASY XIV is a registered trademark of Square Enix Holdings Co., Ltd. This is an unofficial, fan-made directory, not affiliated with or endorsed by Square Enix.</p>
   </footer>
 </div>
-<script src="/plugins/directory.js?v=c76bec02de"></script>
+<dialog class="age-gate" id="age-gate" aria-labelledby="age-gate-h" aria-describedby="age-gate-text">
+  <h2 id="age-gate-h">Adult content (18+)</h2>
+  <p id="age-gate-text"></p>
+  <p class="age-gate-note">You'll only be asked once per visit.</p>
+  <div class="age-gate-actions">
+    <button type="button" class="age-gate-yes">I'm 18 or older</button>
+    <button type="button" class="age-gate-no">No, go back</button>
+  </div>
+</dialog>
+<script src="/plugins/directory.js?v=962b55ce26"></script>
 </body>
 </html>

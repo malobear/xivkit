@@ -467,5 +467,96 @@
     "site": "https://github.com/Drakansoul/DisPlace",
     "url": "https://raw.githubusercontent.com/Drakansoul/DisPlace/master/DisPlacePlugin.json",
     "count": 1
+  },
+  {
+    "id": "combatreborn",
+    "name": "Combat Reborn",
+    "site": "https://github.com/FFXIV-CombatReborn/CombatRebornRepo",
+    "url": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
+    "count": 11
+  },
+  {
+    "id": "variablevixen",
+    "name": "VariableVixen",
+    "site": "https://github.com/VariableVixen/MyDalamudPlugins",
+    "url": "https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json",
+    "count": 5
+  },
+  {
+    "id": "daemitus",
+    "name": "daemitus",
+    "site": "https://github.com/daemitus/MyDalamudPlugins",
+    "url": "https://raw.githubusercontent.com/daemitus/MyDalamudPlugins/master/pluginmaster.json",
+    "count": 1
+  },
+  {
+    "id": "unknownx7",
+    "name": "UnknownX7",
+    "site": "https://github.com/UnknownX7/DalamudPluginRepo",
+    "url": "https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json",
+    "count": 6
+  },
+  {
+    "id": "lightless",
+    "name": "Lightless Sync",
+    "site": "https://lightless-sync.org/",
+    "url": "https://repo.lightless-sync.org/",
+    "count": 1
+  },
+  {
+    "id": "playersync",
+    "name": "PlayerSync",
+    "site": "https://playersync.io/",
+    "url": "https://playersync.io/download/plugin/repo.json",
+    "count": 1
+  },
+  {
+    "id": "loporrit",
+    "name": "Loporrit Sync",
+    "site": "https://github.com/loporrit/LoporritSync",
+    "url": "https://plugin.lop-sync.com/repo.json",
+    "count": 1
+  },
+  {
+    "id": "laci",
+    "name": "Laci Synchroni",
+    "site": "https://github.com/LaciSynchroni/repo",
+    "url": "https://raw.githubusercontent.com/LaciSynchroni/repo/main/plogonmaster.json",
+    "count": 1
+  },
+  {
+    "id": "sphene",
+    "name": "Sphene",
+    "site": "https://github.com/SpheneDev/repo",
+    "url": "https://raw.githubusercontent.com/SpheneDev/repo/main/plogonmaster.json",
+    "count": 3
+  },
+  {
+    "id": "snowcloak",
+    "name": "Snowcloak",
+    "site": "https://git.snowcloak-sync.com/Eauldane/SnowcloakClient",
+    "url": "https://git.snowcloak-sync.com/Eauldane/SnowcloakClient/raw/branch/main/repo.json",
+    "count": 4
+  },
+  {
+    "id": "mingi",
+    "name": "Mingi Synchronos",
+    "site": "https://github.com/ghosy27/Mingi-Synchronos-repo",
+    "url": "https://raw.githubusercontent.com/ghosy27/Mingi-Synchronos-repo/main/plogonmaster.json",
+    "count": 1
+  },
+  {
+    "id": "kyuwu-mountify",
+    "name": "Choco (Mountify)",
+    "site": "https://github.com/Kyuwu/Mountify",
+    "url": "https://raw.githubusercontent.com/Kyuwu/Mountify/main/repo.json",
+    "count": 1
+  },
+  {
+    "id": "kyuwu-entwine",
+    "name": "Choco (Entwine)",
+    "site": "https://entwine.kyuwu.com/",
+    "url": "https://raw.githubusercontent.com/Kyuwu/Entwine/main/repo.json",
+    "count": 1
   }
 ]

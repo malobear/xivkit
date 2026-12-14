@@ -12,7 +12,7 @@ eleventyExcludeFromCollections: true
 {%- for a in authors %}
   <url><loc>{{ site.origin }}{{ site.base }}author/{{ a.slug }}/</loc>{% set d = a.lastUpdate | isoDate %}{% if d %}<lastmod>{{ d }}</lastmod>{% endif %}</url>
 {%- endfor %}
-{%- for p in plugins %}{% if p.status != "unavailable" %}
+{%- for p in plugins %}{% if p.status != "unavailable" and not p.adult %}
   <url><loc>{{ site.origin }}{{ site.base }}{{ p.slug }}/</loc>{% set d = p.lastUpdate | isoDate %}{% if d %}<lastmod>{{ d }}</lastmod>{% endif %}</url>
 {%- endif %}{% endfor %}
 </urlset>

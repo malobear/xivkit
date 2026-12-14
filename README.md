@@ -171,6 +171,14 @@ round badge on their icon and title, a "Third-party" filter (on by default; turn
 install step with a copy button for the repository address. Add a repo by adding one line there
 and running `pnpm plugins`.
 
+Plugins with sexual or other adult content are marked 18+ in `directory/content/adult.json` (by
+slug, or by repo id for a whole repository). The fetch script also marks any plugin whose name,
+punchline or tags say NSFW, 18+ or lewd, and prints the full 18+ list on every run so it can be
+checked. They are hidden from every list until a visitor turns on the 18+ filter (off by default)
+and confirms their age in a dialog, and their own pages stay hidden behind the same dialog, where
+"No" goes back to the directory. A "yes" is remembered for the browser session. 18+ pages get
+`noindex`, are left out of the sitemap, and never show up as a similar plugin on other pages.
+
 Some plugin pages get a "Commands and tips" section, for popular plugins whose own docs don't
 list their chat commands. It has two parts:
 
