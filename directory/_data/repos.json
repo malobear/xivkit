@@ -257,5 +257,215 @@
     "site": "https://echoxiv.com/",
     "url": "https://echoxiv.com/pluginmaster.json",
     "count": 5
+  },
+  {
+    "id": "haselnussbomber",
+    "name": "Haselnussbomber",
+    "site": "https://github.com/Haselnussbomber/MyDalamudPlugins",
+    "url": "https://raw.githubusercontent.com/Haselnussbomber/MyDalamudPlugins/main/repo.json",
+    "count": 3
+  },
+  {
+    "id": "iinact",
+    "name": "IINACT",
+    "site": "https://github.com/marzent/IINACT",
+    "url": "https://raw.githubusercontent.com/marzent/IINACT/main/repo.json",
+    "count": 1
+  },
+  {
+    "id": "paissa",
+    "name": "Paissa Heavy Industries",
+    "site": "https://github.com/paissaheavyindustries/Dalamud-Repo",
+    "url": "https://raw.githubusercontent.com/paissaheavyindustries/Dalamud-Repo/main/repo.json",
+    "count": 5
+  },
+  {
+    "id": "aida-enna",
+    "name": "Aida Enna",
+    "site": "https://github.com/Aida-Enna/XIVPlugins",
+    "url": "https://raw.githubusercontent.com/Aida-Enna/XIVPlugins/main/repo.json",
+    "count": 4
+  },
+  {
+    "id": "aetherment",
+    "name": "Aetherment",
+    "site": "https://aetherment.sevii.dev/",
+    "url": "https://aetherment.sevii.dev/plugin",
+    "count": 1
+  },
+  {
+    "id": "meddle",
+    "name": "Meddle",
+    "site": "https://github.com/PassiveModding/Meddle",
+    "url": "https://raw.githubusercontent.com/PassiveModding/Meddle/main/repo.json",
+    "count": 1
+  },
+  {
+    "id": "remakeplace",
+    "name": "ReMakePlace",
+    "site": "https://github.com/RemakePlace/plugin",
+    "url": "https://raw.githubusercontent.com/RemakePlace/plugin/master/ReMakePlacePlugin.json",
+    "count": 1
+  },
+  {
+    "id": "midibard-ori",
+    "name": "MidiBard 2 (Ori)",
+    "site": "https://github.com/reckhou/DalamudPlugins-Ori",
+    "url": "https://raw.githubusercontent.com/reckhou/DalamudPlugins-Ori/api6/pluginmaster.json",
+    "count": 1
+  },
+  {
+    "id": "aireil",
+    "name": "Aireil",
+    "site": "https://github.com/Aireil/MyDalamudPlugins",
+    "url": "https://raw.githubusercontent.com/Aireil/MyDalamudPlugins/master/pluginmaster.json",
+    "count": 1
+  },
+  {
+    "id": "lmeter",
+    "name": "LMeter",
+    "site": "https://github.com/lichie567/LMeter",
+    "url": "https://raw.githubusercontent.com/lichie567/LMeter/main/repo.json",
+    "count": 1
+  },
+  {
+    "id": "caraxi",
+    "name": "Caraxi",
+    "site": "https://repo.caraxian.com/",
+    "url": "https://repo.caraxian.com",
+    "count": 1
+  },
+  {
+    "id": "valiice",
+    "name": "Valiice",
+    "site": "https://github.com/Valiice/DalamudPluginRepo",
+    "url": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
+    "count": 16
+  },
+  {
+    "id": "ricimon",
+    "name": "Ricimon",
+    "site": "https://github.com/Ricimon/FFXIV-ProximityVoiceChat",
+    "url": "https://raw.githubusercontent.com/Ricimon/FFXIV-ProximityVoiceChat/master/repo.json",
+    "count": 3
+  },
+  {
+    "id": "sebane1-artemis",
+    "name": "Sebane1 (Artemis Roleplaying Kit)",
+    "site": "https://github.com/Sebane1/RoleplayingVoiceDalamud",
+    "url": "https://raw.githubusercontent.com/Sebane1/RoleplayingVoiceDalamud/master/repo.json",
+    "count": 1
+  },
+  {
+    "id": "sebane1-aquestreborn",
+    "name": "Sebane1 (A Quest Reborn)",
+    "site": "https://github.com/Sebane1/AQuestReborn",
+    "url": "https://raw.githubusercontent.com/Sebane1/AQuestReborn/master/repo.json",
+    "count": 1
+  },
+  {
+    "id": "sebane1-xivmediaplayer",
+    "name": "Sebane1 (XivMediaPlayer)",
+    "site": "https://github.com/Sebane1/XivMediaPlayer",
+    "url": "https://raw.githubusercontent.com/Sebane1/XivMediaPlayer/main/repo.json",
+    "count": 1
+  },
+  {
+    "id": "sebane1-draganddrop",
+    "name": "Sebane1 (Drag And Drop Texturing)",
+    "site": "https://github.com/Sebane1/DragAndDropTexturing",
+    "url": "https://raw.githubusercontent.com/Sebane1/DragAndDropTexturing/master/repo.json",
+    "count": 1
+  },
+  {
+    "id": "glance",
+    "name": "Glance",
+    "site": "https://github.com/khamass/Glance",
+    "url": "https://raw.githubusercontent.com/khamass/Glance/main/repo.json",
+    "count": 1
+  },
+  {
+    "id": "xivvoices",
+    "name": "XivVoices",
+    "site": "https://xivv.keifufu.dev/",
+    "url": "https://xivv.keifufu.dev/repo",
+    "count": 1
+  },
+  {
+    "id": "aetherphone",
+    "name": "Aetherphone",
+    "site": "https://aetherphone.net/",
+    "url": "https://aetherphone.net/repo.json",
+    "count": 1
+  },
+  {
+    "id": "ohkannaduh",
+    "name": "OhKannaDuh",
+    "site": "https://github.com/OhKannaDuh/plugins",
+    "url": "https://raw.githubusercontent.com/OhKannaDuh/plugins/refs/heads/master/manifest.json",
+    "count": 1
+  },
+  {
+    "id": "anya-hichu",
+    "name": "anya-hichu",
+    "site": "https://github.com/anya-hichu/DalamudPluginRepo",
+    "url": "https://raw.githubusercontent.com/anya-hichu/DalamudPluginRepo/main/custom.json",
+    "count": 8
+  },
+  {
+    "id": "anomek",
+    "name": "Anomek",
+    "site": "https://github.com/anomek/MyDalamudPlugins",
+    "url": "https://raw.githubusercontent.com/anomek/MyDalamudPlugins/master/pluginmaster.json",
+    "count": 3
+  },
+  {
+    "id": "seruthei",
+    "name": "Seruthei",
+    "site": "https://github.com/Seruthei/AetherPlugins",
+    "url": "https://raw.githubusercontent.com/Seruthei/AetherPlugins/main/repo.json",
+    "count": 3
+  },
+  {
+    "id": "chronofoil",
+    "name": "Chronofoil",
+    "site": "https://github.com/ProjectChronofoil/Chronofoil.Plugin",
+    "url": "https://raw.githubusercontent.com/ProjectChronofoil/Chronofoil.Plugin/main/repo.json",
+    "count": 1
+  },
+  {
+    "id": "tomestone",
+    "name": "Tomestone.gg",
+    "site": "https://github.com/TomestoneGG/Dalamud.Tomestone",
+    "url": "https://raw.githubusercontent.com/TomestoneGG/Dalamud.Tomestone/master/repo.json",
+    "count": 1
+  },
+  {
+    "id": "lightwarden",
+    "name": "Lightwarden",
+    "site": "https://github.com/hbyunjoe/FFXIV-Lightwarden",
+    "url": "https://raw.githubusercontent.com/hbyunjoe/FFXIV-Lightwarden/main/repo.json",
+    "count": 1
+  },
+  {
+    "id": "rennagasaki",
+    "name": "RenNagasaki",
+    "site": "https://github.com/RenNagasaki/MyDalamudPlugins",
+    "url": "https://raw.githubusercontent.com/RenNagasaki/MyDalamudPlugins/master/pluginmaster.json",
+    "count": 4
+  },
+  {
+    "id": "xivzone",
+    "name": "dalamud.xiv.zone",
+    "site": "https://dalamud.xiv.zone",
+    "url": "https://dalamud.xiv.zone",
+    "count": 6
+  },
+  {
+    "id": "displace",
+    "name": "DisPlace",
+    "site": "https://github.com/Drakansoul/DisPlace",
+    "url": "https://raw.githubusercontent.com/Drakansoul/DisPlace/master/DisPlacePlugin.json",
+    "count": 1
   }
 ]
