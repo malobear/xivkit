@@ -9,7 +9,7 @@
     "slug": "roleplay",
     "name": "Roleplay and venues",
     "blurb": "Character profiles, custom titles, RP event calendars, and tools for running or visiting player venues.",
-    "count": 16
+    "count": 17
   },
   {
     "slug": "games",
@@ -21,7 +21,7 @@
     "slug": "glamour",
     "name": "Glamour and mods",
     "blurb": "Outfit, plate and appearance tools, camera and screenshot helpers, and tools for mod loaders and posing.",
-    "count": 30
+    "count": 31
   },
   {
     "slug": "market",
@@ -39,7 +39,7 @@
     "slug": "combat",
     "name": "Combat and duties",
     "blurb": "Job gauges, cooldown trackers, mechanic helpers, fly text, and tools for dungeons, roulettes, hunts and other duty content.",
-    "count": 121
+    "count": 123
   },
   {
     "slug": "ui",
@@ -57,7 +57,7 @@
     "slug": "audio-music",
     "name": "Audio and music",
     "blurb": "Orchestrion, bard and music helpers, plus sound and volume controls.",
-    "count": 29
+    "count": 30
   },
   {
     "slug": "graphics",

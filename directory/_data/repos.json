@@ -250,5 +250,12 @@
     "site": "https://puni.sh/directory",
     "url": "https://puni.sh/api/repository/chika",
     "count": 1
+  },
+  {
+    "id": "echoxiv-jfray",
+    "name": "EchoXIV (jFray)",
+    "site": "https://echoxiv.com/",
+    "url": "https://echoxiv.com/pluginmaster.json",
+    "count": 5
   }
 ]

@@ -1939,6 +1939,20 @@
   "scan": 6,
   "commands": []
  },
+ "echoglam-plugin": {
+  "version": "2.0.7",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/echoglam",
+    "help": "Opens EchoGlam."
+   },
+   {
+    "cmd": "/eg",
+    "help": "Opens EchoGlam."
+   }
+  ]
+ },
  "echoglossian": {
   "version": "4.2601.1213.19",
   "scan": 6,
@@ -1954,6 +1968,62 @@
    {
     "cmd": "/eglotranslatordebugger",
     "help": null
+   }
+  ]
+ },
+ "echomix-plugin": {
+  "version": "2.0.2",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/echomix",
+    "help": "Opens the EchoMix window."
+   },
+   {
+    "cmd": "/el",
+    "help": "Jumps straight to the EchoMix Listener view."
+   },
+   {
+    "cmd": "/emix",
+    "help": "Jumps straight to the EchoMix DJ Deck view."
+   }
+  ]
+ },
+ "echonav-plugin": {
+  "version": "1.0.0.5",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/echonav",
+    "help": "Opens EchoNav."
+   }
+  ]
+ },
+ "echoroleplay-plugin": {
+  "version": "1.0.0.5",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/echorp",
+    "help": "Opens EchoRoleplay."
+   },
+   {
+    "cmd": "/erp",
+    "help": "Opens EchoRoleplay. Short for /echorp."
+   }
+  ]
+ },
+ "echosim-plugin": {
+  "version": "2.0.0.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/echosim",
+    "help": "Open the EchoSim rotation simulator. Also /es."
+   },
+   {
+    "cmd": "/es",
+    "help": "Open the EchoSim rotation simulator."
    }
   ]
  },

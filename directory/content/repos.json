@@ -36,6 +36,7 @@
     { "id": "punish-taurenkey", "name": "Puni.sh (taurenkey)", "site": "https://puni.sh/directory", "url": "https://puni.sh/api/repository/taurenkey" },
     { "id": "punish-glyceri", "name": "Puni.sh (glyceri)", "site": "https://puni.sh/directory", "url": "https://puni.sh/api/repository/glyceri" },
     { "id": "punish-boxu", "name": "Puni.sh (boxu)", "site": "https://puni.sh/directory", "url": "https://puni.sh/api/repository/boxu" },
-    { "id": "punish-chika", "name": "Puni.sh (chika)", "site": "https://puni.sh/directory", "url": "https://puni.sh/api/repository/chika" }
+    { "id": "punish-chika", "name": "Puni.sh (chika)", "site": "https://puni.sh/directory", "url": "https://puni.sh/api/repository/chika" },
+    { "id": "echoxiv-jfray", "name": "EchoXIV (jFray)", "site": "https://echoxiv.com/", "url": "https://echoxiv.com/pluginmaster.json" }
   ]
 }
