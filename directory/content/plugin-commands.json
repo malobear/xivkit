@@ -50,7 +50,7 @@
   ]
  },
  "acrylicxiv": {
-  "version": "0.1.0.0",
+  "version": "0.1.2.0",
   "scan": 6,
   "commands": [
    {
@@ -279,7 +279,7 @@
   ]
  },
  "aetherloveplugin": {
-  "version": "2.8.0.0",
+  "version": "2.9.0.0",
   "scan": 6,
   "commands": [
    {
@@ -544,7 +544,7 @@
   ]
  },
  "arealmrepopulated": {
-  "version": "0.1.17.0",
+  "version": "0.1.18.0",
   "scan": 6,
   "commands": [
    {
@@ -620,7 +620,7 @@
   ]
  },
  "autoduty": {
-  "version": "0.0.0.403",
+  "version": "0.0.0.408",
   "scan": 6,
   "commands": [
    {
@@ -634,7 +634,7 @@
   ]
  },
  "autohook": {
-  "version": "6.1.1.6",
+  "version": "6.1.1.7",
   "scan": 6,
   "commands": []
  },
@@ -653,7 +653,7 @@
   ]
  },
  "automaton": {
-  "version": "69.240",
+  "version": "69.241",
   "scan": 6,
   "commands": [
    {
@@ -688,12 +688,12 @@
   ]
  },
  "autoretainer": {
-  "version": "4.6.2.32",
+  "version": "4.6.2.37",
   "scan": 6,
   "commands": [
    {
     "cmd": "/autoretainer",
-    "help": "Open plugin interface\r\n/ays - alias for /autoretainer\r\n/autoretainer e|enable → Enable plugin\r\n/autoretainer d|disable - Disable plugin\r\n/autoretainer t|toggle - toggle plugin\r\n/autoretainer m|multi - toggle MultiMode\r\n/autoretainer relog Character Name@WorldName - relog to the targeted character if configured\r\n/autoretainer b|browser - open venture browser\r\n/autoretainer debug - toggle debug menu and verbose output\r\n/autoretainer shutdown <hours> [minutes] [seconds] - schedule a game shutdown in this amount of time\r\n/autoretainer itemsell - begin selling items to NPC or retainer if possible\r\n/autoretainer het - enter nearby own house or apartment if possible\r\n/autoretainer reset - reset all pending tasks\r\n/autoretainer deliver - deliver expert delivery items\r\n/autoretainer armoire - deliver all eligible items into armoire\r\n/autoretainer dresser - deliver all eligible items into glamour dresser (requires Glamour Log plugin)"
+    "help": "Open plugin interface\r\n/ays - alias for /autoretainer\r\n/autoretainer e|enable → Enable plugin\r\n/autoretainer d|disable - Disable plugin\r\n/autoretainer t|toggle - toggle plugin\r\n/autoretainer m|multi - toggle MultiMode\r\n/autoretainer relog Character Name@WorldName - relog to the targeted character if configured\r\n/autoretainer b|browser - open venture browser\r\n/autoretainer debug - toggle debug menu and verbose output\r\n/autoretainer shutdown <hours> [minutes] [seconds] - schedule a game shutdown in this amount of time\r\n/autoretainer itemsell - begin selling items to NPC or retainer if possible\r\n/autoretainer entrust <plan name> - entrust items at a nearby bell\r\n/autoretainer withdraw <plan name> - withdraw items at a nearby bell\r\n/autoretainer het - enter nearby own house or apartment if possible\r\n/autoretainer reset - reset all pending tasks\r\n/autoretainer deliver - deliver expert delivery items\r\n/autoretainer armoire - deliver all eligible items into armoire\r\n/autoretainer dresser - deliver all eligible items into glamour dresser (requires Glamour Log plugin)"
    },
    {
     "cmd": "/ays",
@@ -735,7 +735,7 @@
   "commands": []
  },
  "avantgarde": {
-  "version": "1.3.1.0",
+  "version": "1.3.2.0",
   "scan": 6,
   "commands": []
  },
@@ -819,7 +819,7 @@
   "commands": []
  },
  "battlevest": {
-  "version": "1.0.2.3",
+  "version": "1.0.2.8",
   "scan": 6,
   "commands": [
    {
@@ -896,7 +896,7 @@
   ]
  },
  "betterdiscordrichpresence": {
-  "version": "1.2.0.0",
+  "version": "1.2.1.0",
   "scan": 6,
   "commands": [
    {
@@ -1040,12 +1040,12 @@
   ]
  },
  "bilingualtooltips": {
-  "version": "1.9.0.0",
+  "version": "1.11.0.1",
   "scan": 6,
   "commands": [
    {
     "cmd": "/btt",
-    "help": "main command entry:\n└ /btt → open the main window.\n└ /btt c|config → open the configuration window.\n└ /btt ml|history → open the lookup history window.\n└ /btt dialogue → toggle the NPC dialogue translation window."
+    "help": "main command entry:\n└ /btt or /btt help → open the guide.\n└ /btt changelog → open the changelog.\n└ /btt c|config → toggle the configuration window.\n└ /btt ml|history → toggle the lookup history window.\n└ /btt search → toggle the search window.\n└ /btt dialogue → toggle the NPC dialogue overlay."
    }
   ]
  },
@@ -1075,7 +1075,7 @@
   ]
  },
  "bocchi": {
-  "version": "4.5.0.1",
+  "version": "5.0.0.0",
   "scan": 6,
   "commands": []
  },
@@ -1085,12 +1085,12 @@
   "commands": []
  },
  "bossmod": {
-  "version": "7.5.8.26",
+  "version": "7.5.8.29",
   "scan": 6,
   "commands": []
  },
  "bossmodreborn": {
-  "version": "7.5.8.15",
+  "version": "7.5.8.34",
   "scan": 6,
   "commands": [
    {
@@ -1205,7 +1205,7 @@
   ]
  },
  "cattweaks": {
-  "version": "1.5.2.0",
+  "version": "1.6.0.0",
   "scan": 6,
   "commands": []
  },
@@ -1310,6 +1310,16 @@
    {
     "cmd": "/chatterdebug",
     "help": "Opens the Chatter main window."
+   }
+  ]
+ },
+ "chatterbox": {
+  "version": "1.2.1.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/chatterbox",
+    "help": "Open the Chatterbox window."
    }
   ]
  },
@@ -1680,6 +1690,16 @@
    }
   ]
  },
+ "crowdfix": {
+  "version": "0.1.7.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/crowdfix",
+    "help": "Open the CrowdFix settings."
+   }
+  ]
+ },
  "crystalradio": {
   "version": "1.0.0.0",
   "scan": 6,
@@ -1760,7 +1780,7 @@
   ]
  },
  "dailyduty": {
-  "version": "6.1.1.4",
+  "version": "6.1.2.2",
   "scan": 6,
   "commands": [
    {
@@ -1883,7 +1903,7 @@
   ]
  },
  "deepdungeondex": {
-  "version": "2.15.0.0",
+  "version": "2.15.1.0",
   "scan": 6,
   "commands": []
  },
@@ -2426,12 +2446,12 @@
   ]
  },
  "echosync": {
-  "version": "0.10.0.0",
+  "version": "1.0.0.1",
   "scan": 6,
   "commands": [
    {
     "cmd": "/es",
-    "help": "Opens the config window"
+    "help": null
    }
   ]
  },
@@ -2464,7 +2484,7 @@
   ]
  },
  "emotelog": {
-  "version": "1.1.7.1",
+  "version": "1.1.8.0",
   "scan": 6,
   "commands": [
    {
@@ -2513,12 +2533,12 @@
   "commands": []
  },
  "entwine": {
-  "version": "1.4.2.0",
+  "version": "1.7.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/entwine",
-    "help": "Opens or closes Entwine.\n\nCommands:\n    /entwine settings - Opens the settings\n    /entwine guide - Opens the guide\n    /entwine changelog - Shows what's new\n    /entwine on|off|toggle - Turns Entwine on or off\n    /entwine hide - Hides everything of Entwine, for pictures (again to show)\n    /entwine touch - Lets you pet and hold without a key (again to stop)\n    /entwine feet - Clicks pet and hold with your feet (again for your hands)\n    /entwine part <name> - Turns one of your parts on or off\n    /entwine wheel - Opens the companions' emote wheel\n    /entwine sync [name] - Puts their animation in step with yours\n    /entwine lineup [name] - Draws them onto your spot, or lets go\n    /entwine lineup reset [name] - Clears the line-up nudges\n    /entwine toys stop - Stops every toy and turns the toy link off\n    /entwine intimate - Opens the intimate menu (18+)\n    /entwine intimate off - Leaves intimate mode\n    /entwine climax|faster|slower|again - As in the intimate menu\nWithout a name, sync and lineup act on the one you're with, else the nearest within 3 m."
+    "help": "Opens or closes Entwine.\n\nCommands:\n    /entwine settings - Opens the settings\n    /entwine guide - Opens the guide\n    /entwine changelog - Shows what's new\n    /entwine on|off|toggle - Turns Entwine on or off\n    /entwine hide - Hides everything of Entwine, for pictures (again to show)\n    /entwine touch - Lets you pet and hold without a key (again to stop)\n    /entwine feet - Clicks pet and hold with your feet (again for your hands)\n    /entwine feel gentle|natural|firm - How your hands pet and stroke\n    /entwine stay - A hold stays when you let go (again to stop)\n    /entwine lift - Takes every hand and foot that stays off\n    /entwine keeps - A hand you moved to and fro on a penis strokes on by itself (18+)\n    /entwine part <name> - Turns one of your parts on or off\n    /entwine role give|receive|both|touch - What you do (18+)\n    /entwine wheel - Opens the companions' emote wheel\n    /entwine sync [name] - Puts their animation in step with yours\n    /entwine lineup [name] - Draws them onto your spot, or lets go\n    /entwine lineup reset [name] - Clears the line-up nudges\n    /entwine toys stop - Stops every toy and turns the toy link off\n    /entwine intimate - Opens the intimate menu (18+)\n    /entwine intimate off - Ends the round for both of you\n    /entwine climax|faster|slower|again - As in the intimate menu\n    /entwine cum - Your penis cums now (18+, cum on)\n    /entwine cum push - Pushes out the cum that fills you\n    /entwine clean - Cleans the cum off you, on your pairs' screens too\n    /entwine clean all - Cleans all cum on your screen\nWithout a name, sync and lineup act on the one you're with, else the nearest within 3 m."
    }
   ]
  },
@@ -2747,12 +2767,12 @@
   "commands": []
  },
  "fcch": {
-  "version": "2.6.0.0",
+  "version": "2.7.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/fcch",
-    "help": "Opens settings.\n- Deposit: da (All) | da1-da5 (Tabs) | ds (Custom) | dd (Dupes) | dc (Crystals)\n- Withdraw: wa (All) | wa1-wa5 (Tabs) | ws (Custom) | wp (Workshop) | wc (Crystals)\n- Gil: gd (Deposit) | gw (Withdraw) - e.g. 5k, 1m, 50%, all"
+    "help": null
    }
   ]
  },
@@ -2767,7 +2787,7 @@
   ]
  },
  "fctracker": {
-  "version": "0.0.0.44",
+  "version": "0.0.0.45",
   "scan": 6,
   "commands": [
    {
@@ -2919,7 +2939,7 @@
   ]
  },
  "foxyjumpscare": {
-  "version": "1.4.2.0",
+  "version": "1.4.3.0",
   "scan": 6,
   "commands": [
    {
@@ -2992,7 +3012,7 @@
   ]
  },
  "gatherbuddyreborn": {
-  "version": "7.5.8.22",
+  "version": "7.5.8.26",
   "scan": 6,
   "commands": [
    {
@@ -3002,12 +3022,12 @@
   ]
  },
  "gatherchill": {
-  "version": "1.0.0.11",
+  "version": "1.0.0.17",
   "scan": 6,
   "commands": [
    {
     "cmd": "/gatherchill",
-    "help": "Open plugin interface\r\n/gatherchill start - Starts running list\r\n/gatherchill stop - Stops plugin\r\n/gatherchill overlay - opens the overlay\r\n/forager - other option\r\n/chill - other OTHER option"
+    "help": "Open plugin interface\n/gatherchill start - Starts running list\n/gatherchill stop - Stops plugin\n/gatherchill overlay - opens the overlay\n/forager - other option\n/chill - other OTHER option"
    },
    {
     "cmd": "/forager",
@@ -3204,7 +3224,7 @@
   ]
  },
  "gratis": {
-  "version": "0.1.3.0",
+  "version": "0.1.4.3",
   "scan": 6,
   "commands": [
    {
@@ -3233,10 +3253,6 @@
    },
    {
     "cmd": "/msq",
-    "help": null
-   },
-   {
-    "cmd": "/travel",
     "help": null
    },
    {
@@ -3389,7 +3405,7 @@
   "commands": []
  },
  "henchman": {
-  "version": "4.0.0.11",
+  "version": "4.0.0.12",
   "scan": 6,
   "commands": [
    {
@@ -3430,7 +3446,7 @@
   "commands": []
  },
  "hitspark": {
-  "version": "0.8.0.0",
+  "version": "0.9.0.0",
   "scan": 6,
   "commands": [
    {
@@ -3444,7 +3460,7 @@
   ]
  },
  "honorific": {
-  "version": "1.7.5.1",
+  "version": "1.7.5.2",
   "scan": 6,
   "commands": [
    {
@@ -3691,7 +3707,7 @@
   ]
  },
  "ice": {
-  "version": "1.0.0.7",
+  "version": "1.0.0.8",
   "scan": 6,
   "commands": [
    {
@@ -3714,7 +3730,7 @@
   "commands": []
  },
  "iinact": {
-  "version": "2.10.4.0",
+  "version": "2.10.4.1",
   "scan": 6,
   "commands": [
    {
@@ -4134,7 +4150,7 @@
   "commands": []
  },
  "lifestream": {
-  "version": "2.6.1.8",
+  "version": "2.6.1.10",
   "scan": 6,
   "commands": [
    {
@@ -4166,7 +4182,7 @@
   ]
  },
  "lightwarden": {
-  "version": "1.208.3",
+  "version": "1.208.8",
   "scan": 6,
   "commands": [
    {
@@ -4215,7 +4231,7 @@
   "commands": []
  },
  "lootview": {
-  "version": "1.6.7.0",
+  "version": "1.6.8.0",
   "scan": 6,
   "commands": [
    {
@@ -4555,7 +4571,7 @@
   ]
  },
  "mitrecap": {
-  "version": "1.1.0.0",
+  "version": "1.2.0.0",
   "scan": 6,
   "commands": [
    {
@@ -4608,7 +4624,7 @@
   "commands": []
  },
  "mogvault": {
-  "version": "1.0.0.5",
+  "version": "1.0.0.7",
   "scan": 6,
   "commands": [
    {
@@ -4618,7 +4634,7 @@
   ]
  },
  "monsterloothunter": {
-  "version": "1.6.24.7",
+  "version": "1.6.25.7",
   "scan": 6,
   "commands": [
    {
@@ -5065,7 +5081,7 @@
   ]
  },
  "paissawah": {
-  "version": "1.0.0.7",
+  "version": "20.0.0.2",
   "scan": 6,
   "commands": [
    {
@@ -5085,7 +5101,7 @@
   ]
  },
  "pandorasbox": {
-  "version": "1.7.0.7",
+  "version": "1.7.0.10",
   "scan": 6,
   "commands": [
    {
@@ -5338,7 +5354,7 @@
   ]
  },
  "pluginpresetmanager": {
-  "version": "20.0.0.3",
+  "version": "20.0.0.4",
   "scan": 6,
   "commands": [
    {
@@ -5504,7 +5520,7 @@
   ]
  },
  "pvpstats": {
-  "version": "2.7.1.1",
+  "version": "2.7.2.0",
   "scan": 6,
   "commands": [
    {
@@ -5576,7 +5592,7 @@
   ]
  },
  "questionable": {
-  "version": "15.756.3.64",
+  "version": "15.756.3.65",
   "scan": 6,
   "commands": [
    {
@@ -5698,7 +5714,7 @@
   ]
  },
  "quicktransfer": {
-  "version": "2.1.0.0",
+  "version": "2.2.0.0",
   "scan": 6,
   "commands": [
    {
@@ -5861,7 +5877,7 @@
   "commands": []
  },
  "remakeplaceplugin": {
-  "version": "7.5.1.0",
+  "version": "7.5.2.0",
   "scan": 6,
   "commands": []
  },
@@ -5870,8 +5886,13 @@
   "scan": 6,
   "commands": []
  },
+ "removeduplicatepf": {
+  "version": "1.2.3.0",
+  "scan": 6,
+  "commands": []
+ },
  "repairdeez": {
-  "version": "20.0.0.6",
+  "version": "20.0.0.7",
   "scan": 6,
   "commands": [
    {
@@ -5881,12 +5902,12 @@
   ]
  },
  "repairme": {
-  "version": "1.0.1.22",
+  "version": "2.1.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/repairme",
-    "help": "RepairMe plugin configuration"
+    "help": "RepairMe plugin configuration. Usage: /repairme [condition|spiritbond|missing] [bar|percent|alert]"
    }
   ]
  },
@@ -6037,7 +6058,7 @@
   ]
  },
  "rotationsolver": {
-  "version": "7.5.8.23",
+  "version": "7.5.8.28",
   "scan": 6,
   "commands": [
    {
@@ -6099,7 +6120,7 @@
   ]
  },
  "saucy": {
-  "version": "2.2.3.0",
+  "version": "2.2.4.0",
   "scan": 6,
   "commands": [
    {
@@ -6124,7 +6145,7 @@
   ]
  },
  "scrollabletabs": {
-  "version": "1.4.0.0",
+  "version": "1.5.0.0",
   "scan": 6,
   "commands": [
    {
@@ -6197,12 +6218,12 @@
   ]
  },
  "shoutrunner": {
-  "version": "3.1.0.1",
+  "version": "3.1.0.2",
   "scan": 6,
   "commands": [
    {
     "cmd": "/sr",
-    "help": "Open ShoutRunner or use /sr run, /sr stop."
+    "help": "Open ShoutRunner or use /sr run [preset name], /sr stop."
    }
   ]
  },
@@ -6302,12 +6323,12 @@
   ]
  },
  "simplemarketboard": {
-  "version": "1.12.0.0",
+  "version": "1.13.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/smb",
-    "help": "main command entry:\n└ /smb → open the main window (market data table).\n└ /smb c|config → open the configuration window."
+    "help": null
    },
    {
     "cmd": "/mb",
@@ -6609,7 +6630,7 @@
   ]
  },
  "splatoon": {
-  "version": "3.9.2.33",
+  "version": "3.9.2.34",
   "scan": 6,
   "commands": [
    {
@@ -6627,7 +6648,7 @@
   ]
  },
  "spotifyhonorific": {
-  "version": "1.21.0.0",
+  "version": "1.22.1.0",
   "scan": 6,
   "commands": [
    {
@@ -6693,12 +6714,12 @@
   "commands": []
  },
  "statustimers": {
-  "version": "1.0.4.1",
+  "version": "1.0.4.2",
   "scan": 6,
   "commands": [
    {
     "cmd": "/statustimers",
-    "help": "Open the main window"
+    "help": "Open settings. Use setup for a new profile or toggleall to show or hide overlays."
    }
   ]
  },
@@ -6930,7 +6951,7 @@
   ]
  },
  "texttotalk": {
-  "version": "1.40.10.0",
+  "version": "1.41.0.0",
   "scan": 6,
   "commands": [
    {
@@ -7005,7 +7026,7 @@
   ]
  },
  "throwcrapout": {
-  "version": "0.6.0.5",
+  "version": "0.6.0.7",
   "scan": 6,
   "commands": [
    {
@@ -7025,7 +7046,7 @@
   ]
  },
  "tidychat": {
-  "version": "3.3.0.1",
+  "version": "3.3.1.0",
   "scan": 6,
   "commands": [
    {
@@ -7181,12 +7202,12 @@
   ]
  },
  "toastingwayplugin": {
-  "version": "1.4.0.1",
+  "version": "2.0.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/tw",
-    "help": "Open configuration"
+    "help": "Open configuration (/tw anchor, /tw test, /tw resetanchor)"
    }
   ]
  },
@@ -7201,6 +7222,16 @@
    {
     "cmd": "/ts",
     "help": "Toggle the main window.\n         If given \"party\" or \"p\" as argument, open the party view and refresh the party state.\n         If given anything else, open the single view and search for a character name.\n         Support all player character placeholders (<t>, <1>, <mo>, etc.)."
+   }
+  ]
+ },
+ "tomfoolery": {
+  "version": "1.0.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/tomfoolery",
+    "help": "Open TomFoolery. /tomfoolery on|off switches targeting."
    }
   ]
  },
@@ -7274,7 +7305,7 @@
   ]
  },
  "trackytrack": {
-  "version": "1.7.5.3",
+  "version": "1.7.5.4",
   "scan": 6,
   "commands": [
    {
@@ -7648,7 +7679,7 @@
   ]
  },
  "vsatisfy": {
-  "version": "0.0.0.51",
+  "version": "0.0.0.52",
   "scan": 6,
   "commands": [
    {
@@ -7668,7 +7699,7 @@
   ]
  },
  "wahbuttons": {
-  "version": "20.0.0.4",
+  "version": "20.0.0.6",
   "scan": 6,
   "commands": [
    {
@@ -7678,7 +7709,7 @@
   ]
  },
  "wahjumps": {
-  "version": "20.0.0.2",
+  "version": "20.0.0.3",
   "scan": 6,
   "commands": [
    {
@@ -7688,7 +7719,7 @@
   ]
  },
  "wahtools": {
-  "version": "20.0.0.94",
+  "version": "20.0.0.100",
   "scan": 6,
   "commands": [
    {
@@ -7702,12 +7733,12 @@
   ]
  },
  "wahventory": {
-  "version": "20.0.0.11",
+  "version": "20.0.0.12",
   "scan": 6,
   "commands": [
    {
     "cmd": "/wahventory",
-    "help": "Open the wahventory window\n/wahventory auto - Execute auto-discard for configured items"
+    "help": "Open the Wahventory window\n/wahventory auto - Discard what is on your auto-discard list"
    }
   ]
  },
@@ -7752,7 +7783,7 @@
   ]
  },
  "weatherman": {
-  "version": "2.5.0.6",
+  "version": "2.5.0.10",
   "scan": 6,
   "commands": [
    {
@@ -7762,12 +7793,12 @@
   ]
  },
  "weave": {
-  "version": "0.99.4.0",
+  "version": "0.99.5.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/weave",
-    "help": "Opens the main window."
+    "help": "Open Weave. Use /weave profiler to toggle the rendering profiler."
    }
   ]
  },
@@ -8205,7 +8236,7 @@
   ]
  },
  "yesalready": {
-  "version": "1.15.8.0",
+  "version": "1.15.9.0",
   "scan": 6,
   "commands": [
    {
