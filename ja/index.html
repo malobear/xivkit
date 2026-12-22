@@ -486,14 +486,6 @@
         <a href="https://xivtodo.com/" target="_blank" rel="noopener noreferrer"><img class="favicon" alt="" loading="lazy" decoding="async"><span class="link-body">XIV To-Do<span class="desc" data-i18n="items.xivtodo">ダンジョン・レイド・討滅戦のクリア状況トラッカー(デイリーのチェックリストとしてはやや使いにくい)</span></span></a>
         <div class="tags"><span class="badge use" data-i18n="pages.index.status.use">使っている</span><button type="button" data-tag-key="checklist">チェックリスト</button><button type="button" data-tag-key="dungeons">ダンジョン</button><button type="button" data-tag-key="raids">レイド</button></div>
       </li>
-      <li data-status="use" data-tags="msq, tracker, checklist">
-        <a href="https://msqtracker.com/" target="_blank" rel="noopener noreferrer"><img class="favicon" alt="" loading="lazy" decoding="async"><span class="link-body">MSQTracker<span class="desc" data-i18n="items.msqtracker">メインクエストの進行状況トラッカー。ただしクエスト一覧はパッチ7.5前半までで止まっています(進行状況はブラウザにのみ保存、共有リンクはなくエクスポート/インポートで移行)</span></span></a>
-        <div class="tags"><span class="badge use" data-i18n="pages.index.status.use">使っている</span><button type="button" data-tag-key="msq">メインクエスト</button><button type="button" data-tag-key="tracker">トラッカー</button><button type="button" data-tag-key="checklist">チェックリスト</button></div>
-      </li>
-      <li data-status="use" data-tags="msq, tracker, checklist">
-        <a href="https://ffxiv-progress.com/" target="_blank" rel="noopener noreferrer"><img class="favicon" alt="" loading="lazy" decoding="async"><span class="link-body">FFXIV Progress<span class="desc" data-i18n="items.ffxivprogress">MSQ進行状況トラッカー。Endwalker以降更新が止まっているので、それ以降は上記のMSQTrackerを利用</span></span></a>
-        <div class="tags"><span class="badge use" data-i18n="pages.index.status.use">使っている</span><button type="button" data-tag-key="msq">メインクエスト</button><button type="button" data-tag-key="tracker">トラッカー</button><button type="button" data-tag-key="checklist">チェックリスト</button></div>
-      </li>
       <li data-status="use" data-tags="collectibles, minions, mounts">
         <a href="https://ffxivcollect.com/" target="_blank" rel="noopener noreferrer"><img class="favicon" alt="" loading="lazy" decoding="async"><span class="link-body">FFXIV Collect<span class="desc" data-i18n="items.ffxivcollect">追っているミニオン、マウント、その他コレクションを検索・比較</span></span></a>
         <div class="tags"><span class="badge use" data-i18n="pages.index.status.use">使っている</span><button type="button" data-tag-key="collectibles">コレクション</button><button type="button" data-tag-key="minions">ミニオン</button><button type="button" data-tag-key="mounts">マウント</button></div>
@@ -712,6 +704,7 @@
 
   <footer>
     <span data-i18n-rich="pages.index.footerLine1">プラグインをお探しなら<a href="plugins/" data-token="plugins" data-i18n="pages.index.pluginsLinkLabel">プラグインディレクトリ</a>をどうぞ。</span>
+    <span data-i18n-rich="pages.index.archiveLine">以前掲載していたツールは<a href="archive.html" data-token="archive" data-i18n="pages.index.archiveLinkLabel">ツールアーカイブ</a>にあります。</span>
     <span data-i18n-rich="shared.footerGithubLine">ソースは<a href="https://github.com/malobear/xivkit" data-token="github" data-i18n="shared.githubLinkLabel">GitHub</a>で公開。何か抜けていたら、PRを送るか連絡してください。</span>
     <p class="legal" data-i18n="shared.legal">FINAL FANTASY XIVはSquare Enix Holdings Co., Ltd.の登録商標です。本サイトは非公式のファン制作リストであり、Square Enixとは関係なく、その承認を受けたものでもありません。</p>
   </footer>
@@ -720,7 +713,7 @@
 <script src="https://cdn.jsdelivr.net/npm/i18next@26.4.0/dist/umd/i18next.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/i18next-http-backend@4.0.1/i18nextHttpBackend.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/i18next-browser-languagedetector@8.2.1/dist/umd/i18nextBrowserLanguageDetector.min.js"></script>
-<script src="i18n.js?v=a8eb656b"></script>
+<script src="i18n.js?v=90768f98"></script>
 <script>
 (function () {
   var items = Array.prototype.slice.call(document.querySelectorAll('li[data-tags]'));

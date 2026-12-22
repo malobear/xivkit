@@ -158,8 +158,8 @@
     "teamcraft": "Listes d'artisanat, alarmes, itinéraires de récolte",
     "currencyspending": "Trop d'une monnaie ? Choisissez la monnaie, la quantité et le serveur pour trouver quel objet acheter afin d'obtenir le plus de gils",
     "xivtodo": "Suivi des donjons, raids et défis terminés (moins utile pour la liste des quotidiennes)",
-    "msqtracker": "Suivi du scénario principal dont la liste de quêtes s'arrête au début du patch 7.5 (la progression n'est enregistrée que dans le navigateur ; export/import pour la transférer, pas de lien partageable)",
-    "ffxivprogress": "Suivi de la progression du MSQ ; n'a plus été mis à jour depuis Endwalker, utilisez MSQTracker ci-dessus pour tout ce qui suit",
+    "msqtracker": "Tableau de bord du scénario principal. La progression est enregistrée dans le navigateur, avec export et import pour la transférer",
+    "ffxivprogress": "Suivi du scénario principal en anglais, français et allemand",
     "ffxivcollect": "Consulter et comparer les mascottes, montures et autres objets à collectionner que vous suivez",
     "eurekatracker": "Suivi des temps d'apparition des NM d'Eureka, la référence de la communauté",
     "paissadb": "Suit les parcelles et quartiers disponibles en temps réel, ce que j'utilise pour chercher et comparer les options avant d'enchérir",
@@ -240,6 +240,16 @@
     "plugindirectory": "Tous les plugins Dalamud de la liste officielle et des dépôts tiers connus, classés par catégorie, avec les étapes d'installation et les commandes de chat de chaque plugin"
   },
   "pages": {
+    "archive": {
+      "h1": "Archive des outils",
+      "lede": "Des outils que je listais et que j'ai retirés depuis. La plupart fonctionnent encore. Vous trouverez ici la raison de leur retrait et ce que j'utilise maintenant.",
+      "heading": "Retirés en décembre 2026",
+      "why": "Pourquoi il est ici",
+      "instead": "À la place",
+      "insteadLink": "Suivi MSQ de XIVKit",
+      "msqWhy": "J'ai créé mon propre outil de suivi, je ne garde donc plus les deux dans la liste. MSQTracker l'a inspiré et reste un bon tableau de bord si vous n'utilisez qu'un seul navigateur. Il manque à sa liste les quatre dernières quêtes de la mise à jour 7.5.",
+      "progWhy": "Sa dernière mise à jour annoncée date d'août 2024, avec l'ajout des quêtes de Dawntrail. Mon propre outil couvre toutes les quêtes parues depuis."
+    },
     "index": {
       "h1": "Outils, calculateurs et guides FFXIV",
       "tagline": "Une liste évolutive d'outils et de liens FFXIV, mise à jour à chaque fois que je trouve quelque chose qui vaut la peine d'être gardé.",
@@ -247,6 +257,8 @@
       "emptyStateText": "Aucun outil ne correspond à cette recherche.",
       "footerLine1": "À la recherche de plugins ? Consultez l'{plugins}.",
       "pluginsLinkLabel": "annuaire de plugins",
+      "archiveLine": "Vous cherchez un outil qui était ici ? Consultez l'{archive}.",
+      "archiveLinkLabel": "archive des outils",
       "sections": {
         "market": "Marché & Économie",
         "progress": "Progression & Listes de vérification",

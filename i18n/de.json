@@ -158,8 +158,8 @@
     "teamcraft": "Handwerkslisten, Erinnerungen, Sammelrouten",
     "currencyspending": "Zu viel von einer Währung übrig? Währung, Menge und Server wählen und herausfinden, welcher Kauf am meisten Gil einbringt",
     "xivtodo": "Tracker für abgeschlossene Dungeons, Raids und Trials (für die tägliche Checkliste weniger geeignet)",
-    "msqtracker": "Fortschrittstracker für das Hauptszenario, dessen Questliste aber im frühen Patch 7.5 endet (Fortschritt wird nur im Browser gespeichert; Export/Import zum Übertragen, kein teilbarer Link)",
-    "ffxivprogress": "MSQ-Fortschrittstracker; erhält seit Endwalker keine Updates mehr, für alles danach lieber MSQTracker oben verwenden",
+    "msqtracker": "Dashboard für das Hauptszenario. Der Fortschritt wird im Browser gespeichert und lässt sich per Export/Import übertragen",
+    "ffxivprogress": "Fortschrittstracker für das Hauptszenario auf Englisch, Französisch und Deutsch",
     "ffxivcollect": "Minions, Reittiere und andere Sammelobjekte nachschlagen und vergleichen",
     "eurekatracker": "Tracker für Eureka-NM-Spawnzeiten, der Community-Standard",
     "paissadb": "Zeigt freie Grundstücke und Bezirke in Echtzeit, mein Werkzeug zum Suchen und Vergleichen vor dem Bieten",
@@ -240,6 +240,16 @@
     "plugindirectory": "Alle Dalamud-Plugins aus der offiziellen Liste und bekannten Drittanbieter-Repositorys, nach Kategorien sortiert, mit Installationsschritten und den Chatbefehlen jedes Plugins"
   },
   "pages": {
+    "archive": {
+      "h1": "Tool-Archiv",
+      "lede": "Tools, die früher auf der Liste standen und die ich inzwischen herausgenommen habe. Die meisten funktionieren noch. Hier siehst du, warum sie weg sind und was ich jetzt nutze.",
+      "heading": "Herausgenommen im Dezember 2026",
+      "why": "Warum es hier ist",
+      "instead": "Stattdessen",
+      "insteadLink": "XIVKit MSQ-Tracker",
+      "msqWhy": "Ich habe einen eigenen Tracker gebaut und führe deshalb nicht mehr beide auf. MSQTracker war das Vorbild dafür und ist weiterhin ein gutes Dashboard, wenn du nur in einem Browser mitzählst. In der Questliste fehlen die letzten vier Quests von Patch 7.5.",
+      "progWhy": "Das letzte angekündigte Update kam im August 2024 mit den Dawntrail-Quests. Mein eigener Tracker enthält alle Quests seitdem."
+    },
     "index": {
       "h1": "FFXIV-Tools, Rechner und Guides",
       "tagline": "Eine laufende Liste von FFXIV-Tools und Links. Wird aktualisiert, sobald ich etwas Sehenswertes finde.",
@@ -247,6 +257,8 @@
       "emptyStateText": "Keine Tools passen zu dieser Suche.",
       "footerLine1": "Auf der Suche nach Plugins? Sieh dir das {plugins} an.",
       "pluginsLinkLabel": "Plugin-Verzeichnis",
+      "archiveLine": "Suchst du ein Tool, das früher hier stand? Schau ins {archive}.",
+      "archiveLinkLabel": "Tool-Archiv",
       "sections": {
         "market": "Markt & Wirtschaft",
         "progress": "Fortschritt & Checklisten",

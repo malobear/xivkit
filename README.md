@@ -27,6 +27,10 @@ Two list pages share the same structure, styling, and search/tag script:
   sidebar's All / I use this / Not tried yet buttons filter on it (also `?show=use` or
   `?show=untried`). Once a not-tried tool earns regular use, change its status to `use`
   and its badge. Sections without a badge (Curated Guides, Past Event Guides) are our own pages.
+- `archive.html`: tools retired from the list, each with why it left and what to use instead. Linked
+  from the home page footer, `noindex`, and not in the sitemap. To retire a tool, move its entry here
+  from `index.html`, keep its `items.<slug>` description, and add the reason under `pages.archive` in
+  all four `i18n/*.json` files.
 - `watchlist.html` (and `ja/`, `de/`, `fr/`): a redirect stub to `?show=untried` on the
   home page. The watchlist used to be its own page; keep the stubs so old links work.
 - `housing-for-beginners.html`: the housing guide, in its own dark "Nocturne" look. Styles live in `housing-guide/housing-guide.css`, and the icons are a trimmed copy of Phosphor Icons (MIT) in `housing-guide/phosphor/` (`icons.css` lists only the icons the page uses; add a rule there when you use a new one). The size picker, step checklist, demolition timeline and utility filters are small scripts at the bottom of the page. All the text is plain HTML, so search engines and the translated copies see everything.
