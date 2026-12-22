@@ -65,6 +65,7 @@
     }
   },
   "tags": {
+    "bingo": "bingo",
     "browser": "browser",
     "builder": "builder",
     "calculator": "calculator",
@@ -164,6 +165,7 @@
     "paissadb": "Tracks open housing plots and wards in real time, what I use to find and review options before bidding",
     "housingplotviewer": "Browse screenshots and views for every plot so you can judge whether you'd like it without visiting in game",
     "ffxivvenues": "Directory and schedule of player-run venues across NA/EU data centers",
+    "luckydauber": "Chrome extension I made for venue bingo on bingo.gamba.pro: highlights called numbers, shows how close each card is to winning, and can daub for you. Check that your host allows helpers first",
     "eorzeacollection": "Vanilla (no-mod) glamour gallery. Browse and save outfits for in-game use",
     "fashionreportxiv": "Weekly Gold Saucer Fashion Report hints, plus a solver that builds a high-scoring glam from items already in your inventory",
     "discord": "Main way I message friends and stay in touch with the community (heavy daily use)",

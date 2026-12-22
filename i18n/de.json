@@ -65,6 +65,7 @@
     }
   },
   "tags": {
+    "bingo": "Bingo",
     "browser": "Browser",
     "builder": "Builder",
     "calculator": "Rechner",
@@ -164,6 +165,7 @@
     "paissadb": "Zeigt freie Grundstücke und Bezirke in Echtzeit, mein Werkzeug zum Suchen und Vergleichen vor dem Bieten",
     "housingplotviewer": "Screenshots und Ausblicke jedes Grundstücks durchsuchen, um zu entscheiden, ob es einem gefällt, ohne dafür ins Spiel zu müssen",
     "ffxivvenues": "Verzeichnis und Terminplan spielergeführter Venues in den NA/EU-Rechenzentren",
+    "luckydauber": "Von mir entwickelte Chrome-Erweiterung für Venue-Bingo auf bingo.gamba.pro: hebt gezogene Zahlen hervor, zeigt, wie nah jede Karte am Gewinn ist, und markiert Zahlen auf Wunsch automatisch. Kläre vorher, ob der Veranstalter Hilfstools erlaubt",
     "eorzeacollection": "Glamour-Galerie ohne Mods. Outfits durchsuchen und für den Ingame-Einsatz speichern",
     "fashionreportxiv": "Wöchentliche Hinweise zum Fashion Report im Goldsaucer, plus ein Solver, der aus Gegenständen im eigenen Inventar ein Outfit mit hoher Punktzahl zusammenstellt",
     "discord": "Mein wichtigster Weg, um mit Freunden und der Community in Kontakt zu bleiben (täglich viel genutzt)",

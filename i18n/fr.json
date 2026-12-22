@@ -65,6 +65,7 @@
     }
   },
   "tags": {
+    "bingo": "bingo",
     "browser": "navigateur",
     "builder": "générateur",
     "calculator": "calculateur",
@@ -164,6 +165,7 @@
     "paissadb": "Suit les parcelles et quartiers disponibles en temps réel, ce que j'utilise pour chercher et comparer les options avant d'enchérir",
     "housingplotviewer": "Parcourez les captures d'écran et les vues de chaque parcelle pour juger si elle vous plaît sans avoir à vous y rendre en jeu",
     "ffxivvenues": "Annuaire et calendrier des lieux gérés par les joueurs sur les data centers NA/EU",
+    "luckydauber": "Extension Chrome que j'ai créée pour le bingo en lieu RP sur bingo.gamba.pro : met en évidence les numéros appelés, montre à quel point chaque carte est proche de gagner et peut cocher les numéros à votre place. Vérifiez d'abord que l'organisateur autorise ce type d'outil",
     "eorzeacollection": "Galerie de glamour sans mods. Parcourez et enregistrez des tenues pour un usage en jeu",
     "fashionreportxiv": "Indices hebdomadaires pour le Fashion Report du Cirque des Mascarons, plus un solveur qui compose une tenue à haut score à partir des objets déjà dans votre inventaire",
     "discord": "Mon principal moyen de contacter mes amis et de rester en lien avec la communauté (usage quotidien intensif)",
