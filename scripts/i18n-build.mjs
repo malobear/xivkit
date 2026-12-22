@@ -36,6 +36,7 @@ const PAGES = [
   { file: "msq-tracker.html", seo: "msqTracker", langs: LANGS, namespaces: ["pages.msqTracker"] },
   { file: "currency-planner.html", seo: "currencyPlanner", langs: LANGS, namespaces: ["cp"] },
   { file: "crafted-gear.html", seo: "craftedGear", langs: LANGS, namespaces: ["cg"] },
+  { file: "birthday-converter.html", seo: "birthdayConverter", langs: LANGS, namespaces: ["bc"] },
   { file: "housing-for-beginners.html", seo: "housingForBeginners", langs: LANGS, namespaces: ["hh"] },
 ];
 

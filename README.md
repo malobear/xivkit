@@ -9,7 +9,7 @@ A curated, hand-picked list of FFXIV tools I actually use. Kept small on purpose
 - [Tools](https://xivkit.com/): market board data, crafting trackers, theorycrafting calculators, progress checklists, glamour and mod sources, and other reference sites. Each one is badged "I use this" or "Not tried yet", and a filter shows either group.
 - [Plugins](https://xivkit.com/plugins.html): Dalamud plugins I actually use, with a note on which ones need a custom repo.
 - Guides: [Jump Puzzle Macros](https://xivkit.com/jump-puzzle-macros.html), [Second Hunt for Astronomy](https://xivkit.com/second-hunt-for-astronomy.html), [Hunt for Astronomy](https://xivkit.com/hunt-for-astronomy.html), [Keybound Brawler](https://xivkit.com/keybound-brawler.html), [Fan Fest Bingo Maker](https://xivkit.com/fanfest-bingo.html), [Trade-In Mounts](https://xivkit.com/trade-in-mounts.html), [Inventory & Retainer Decluttering](https://xivkit.com/inventory-decluttering.html), [Retainer Ventures](https://xivkit.com/retainer-ventures.html), and [Maps Night Shopping List](https://xivkit.com/treasure-maps.html), with live market prices where it helps.
-- Tools: [MSQ Tracker](https://xivkit.com/msq-tracker.html), a Main Scenario Quest tracker whose link carries your current quest, with a PNG progress card to share, and [Crafted Gear Shopping List](https://xivkit.com/crafted-gear.html), the cheapest HQ market board price for each piece of the current crafted gear for any combat, crafting, or gathering job.
+- Tools: [MSQ Tracker](https://xivkit.com/msq-tracker.html), a Main Scenario Quest tracker whose link carries your current quest, with a PNG progress card to share, and [Crafted Gear Shopping List](https://xivkit.com/crafted-gear.html), the cheapest HQ market board price for each piece of the current crafted gear for any combat, crafting, or gathering job, and [FF14 Birthday Converter](https://xivkit.com/birthday-converter.html), which turns a real date into an Eorzean nameday and back.
 
 ## Suggest a tool
 
@@ -113,7 +113,7 @@ pnpm i18n:check   # fail if any of that is out of date (also runs in CI on push)
   Only do this once the page's body copy is translated, not just its nav and footer. The
   build skips any language where a key the page uses is missing, and prints which ones.
 - Opted-in pages: `index.html`, `plugins.html`,
-  `hunt-for-astronomy.html`, `second-hunt-for-astronomy.html`, `msq-tracker.html`, `currency-planner.html`, `crafted-gear.html`, `housing-for-beginners.html`. Every other page stays English-only
+  `hunt-for-astronomy.html`, `second-hunt-for-astronomy.html`, `msq-tracker.html`, `currency-planner.html`, `crafted-gear.html`, `birthday-converter.html`, `housing-for-beginners.html`. Every other page stays English-only
   and translates in the browser as before.
 - Old `?lang=xx` links, and a language the visitor picked earlier, forward to the
   matching copy when one exists.
@@ -267,6 +267,12 @@ languages, icons, tradeability and categories come from XIVAPI. To add a currenc
 (`VERDICT` in the page) and any note under `cp.notes` in the four `i18n/*.json` files. The
 verdicts are a judgment call based on past expansions: revisit them when the 8.0 patch notes
 are out.
+
+### Birthday converter data
+
+`birthday-converter.html` needs no data file. `TWICE` in its script lists the real dates the game
+maps to two suns (every moon has 32), and the static table on the page comes from the same rule.
+The dates come from a 2014 forum guide, so spot-check a few in character creation if the game ever changes it.
 
 ### MSQ tracker data
 

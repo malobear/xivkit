@@ -62,6 +62,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xivkit.com/crafted-gear.html"/>
   </url>
   <url>
+    <loc>https://xivkit.com/birthday-converter.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xivkit.com/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xivkit.com/ja/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://xivkit.com/de/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xivkit.com/fr/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xivkit.com/birthday-converter.html"/>
+  </url>
+  <url>
     <loc>https://xivkit.com/treasure-maps.html</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
@@ -289,6 +298,33 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://xivkit.com/de/crafted-gear.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://xivkit.com/fr/crafted-gear.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xivkit.com/crafted-gear.html"/>
+  </url>
+  <url>
+    <loc>https://xivkit.com/ja/birthday-converter.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xivkit.com/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xivkit.com/ja/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://xivkit.com/de/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xivkit.com/fr/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xivkit.com/birthday-converter.html"/>
+  </url>
+  <url>
+    <loc>https://xivkit.com/de/birthday-converter.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xivkit.com/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xivkit.com/ja/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://xivkit.com/de/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xivkit.com/fr/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xivkit.com/birthday-converter.html"/>
+  </url>
+  <url>
+    <loc>https://xivkit.com/fr/birthday-converter.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xivkit.com/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xivkit.com/ja/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://xivkit.com/de/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xivkit.com/fr/birthday-converter.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xivkit.com/birthday-converter.html"/>
   </url>
   <url>
     <loc>https://xivkit.com/ja/housing-for-beginners.html</loc>
