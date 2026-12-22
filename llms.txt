@@ -23,8 +23,7 @@ The site is static and every page is plain HTML. Market board prices on the guid
 ## Lists
 
 - [Tools, Calculators & Guides](https://xivkit.com/): The home page: live-price FFXIV calculators and guides, plus a curated tool list grouped by use (market and economy, theorycrafting, progress trackers, glamour, housing, reference databases, community sites). Each tool is marked as one the maintainer uses or one not tried yet.
-- [Plugins](https://xivkit.com/plugins.html): Dalamud plugins in active use, tagged by whether they're in the default plugin directory or need a custom (experimental) repo.
-- [Plugin directory](https://xivkit.com/plugins/): Browsable directory of Dalamud plugins, official and from well-known third-party repositories (marked with a badge), by category with install counts, install status and how-to-install steps. Generated from the live plugin lists.
+- [Plugin directory](https://xivkit.com/plugins/): Browsable directory of Dalamud plugins, official and from well-known third-party repositories (marked with a badge), by category with install counts, install status and how-to-install steps. Generated from the live plugin lists, plus a short list of mod sites and setup guides.
 
 ## Plugin directory categories
 

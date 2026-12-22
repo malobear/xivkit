@@ -7,7 +7,6 @@ A curated, hand-picked list of FFXIV tools I actually use. Kept small on purpose
 ## What's on the site
 
 - [Tools](https://xivkit.com/): market board data, crafting trackers, theorycrafting calculators, progress checklists, glamour and mod sources, and other reference sites. Each one is badged "I use this" or "Not tried yet", and a filter shows either group.
-- [Plugins](https://xivkit.com/plugins.html): Dalamud plugins I actually use, with a note on which ones need a custom repo.
 - Guides: [Jump Puzzle Macros](https://xivkit.com/jump-puzzle-macros.html), [Second Hunt for Astronomy](https://xivkit.com/second-hunt-for-astronomy.html), [Hunt for Astronomy](https://xivkit.com/hunt-for-astronomy.html), [Keybound Brawler](https://xivkit.com/keybound-brawler.html), [Fan Fest Bingo Maker](https://xivkit.com/fanfest-bingo.html), [Trade-In Mounts](https://xivkit.com/trade-in-mounts.html), [Inventory & Retainer Decluttering](https://xivkit.com/inventory-decluttering.html), [Retainer Ventures](https://xivkit.com/retainer-ventures.html), and [Maps Night Shopping List](https://xivkit.com/treasure-maps.html), with live market prices where it helps.
 - Tools: [MSQ Tracker](https://xivkit.com/msq-tracker.html), a Main Scenario Quest tracker whose link carries your current quest, with a PNG progress card to share, and [Crafted Gear Shopping List](https://xivkit.com/crafted-gear.html), the cheapest HQ market board price for each piece of the current crafted gear for any combat, crafting, or gathering job, and [FF14 Birthday Converter](https://xivkit.com/birthday-converter.html), which turns a real date into an Eorzean nameday and back.
 
@@ -19,7 +18,7 @@ FINAL FANTASY XIV is a registered trademark of Square Enix Holdings Co., Ltd. Th
 
 ## Pages
 
-Two list pages share the same structure, styling, and search/tag script:
+The list pages and redirects:
 
 - `index.html`: every tool, in one list. Each `<li>` carries `data-status="use"` (I use
   it myself) or `data-status="untried"` (heard about it or seen others use it, not a
@@ -32,13 +31,11 @@ Two list pages share the same structure, styling, and search/tag script:
   from `index.html`, keep its `items.<slug>` description, and add the reason under `pages.archive` in
   all four `i18n/*.json` files.
 - `watchlist.html` (and `ja/`, `de/`, `fr/`): a redirect stub to `?show=untried` on the
-  home page. The watchlist used to be its own page; keep the stubs so old links work.
+  home page. The watchlist used to be its own page; keep the stubs so old links work. The language
+  copies of redirect stubs come from `REDIRECTS` in `scripts/i18n-build.mjs`.
 - `housing-for-beginners.html`: the housing guide, in its own dark "Nocturne" look. Styles live in `housing-guide/housing-guide.css`, and the icons are a trimmed copy of Phosphor Icons (MIT) in `housing-guide/phosphor/` (`icons.css` lists only the icons the page uses; add a rule there when you use a new one). The size picker, step checklist, demolition timeline and utility filters are small scripts at the bottom of the page. All the text is plain HTML, so search engines and the translated copies see everything.
-- `plugins.html`: Dalamud plugins I actually use. Kept separate since these are
-  third-party client mods, not sanctioned tools like the others, and the page carries
-  a note about that. Tag any plugin that isn't in Dalamud's default plugin directory
-  (i.e. needs a custom repo added under Dalamud Settings → Experimental) with
-  `experimental`.
+- `plugins.html` (and `ja/`, `de/`, `fr/`): a redirect stub to the plugin directory. It used to be a
+  hand-picked plugin list; the mod sites and setup guides from it are now in `directory/index.njk`.
 
 Guides are standalone pages hosted on the site and listed under "Curated Guides" on
 the home page: `jump-puzzle-macros.html`, `second-hunt-for-astronomy.html`, `hunt-for-astronomy.html`, `keybound-brawler.html`, `fanfest-bingo.html`, `trade-in-mounts.html`,
@@ -85,8 +82,7 @@ the `i18n/*.json` files. Item **names** stay in English/original form in every
 language (they're mostly brand names); only descriptions, tags, and UI chrome are
 translated. When you add a new `<li>`, also add its description under a unique slug
 in `i18n/en.json`'s `items` object (e.g. `"myslug": "Short description"`), then set
-`data-i18n="items.myslug"` on the `<span class="desc">` in each of the three HTML
-files where it's needed. Adding the same key to `i18n/ja.json`, `de.json`, and
+`data-i18n="items.myslug"` on the `<span class="desc">` in the page. Adding the same key to `i18n/ja.json`, `de.json`, and
 `fr.json` is optional: a missing key falls back to the English text automatically,
 so the site never breaks, it just shows English for that one entry until translated.
 
@@ -116,7 +112,7 @@ pnpm i18n:check   # fail if any of that is out of date (also runs in CI on push)
   its translated `seo.<key>.title` and `seo.<key>.description` to all four JSON files.
   Only do this once the page's body copy is translated, not just its nav and footer. The
   build skips any language where a key the page uses is missing, and prints which ones.
-- Opted-in pages: `index.html`, `plugins.html`,
+- Opted-in pages: `index.html`,
   `hunt-for-astronomy.html`, `second-hunt-for-astronomy.html`, `msq-tracker.html`, `currency-planner.html`, `crafted-gear.html`, `birthday-converter.html`, `housing-for-beginners.html`. Every other page stays English-only
   and translates in the browser as before.
 - Old `?lang=xx` links, and a language the visitor picked earlier, forward to the
@@ -227,7 +223,7 @@ branch = `main`, folder = `/ (root)`. Save, then the site will start working. Cu
 
 The brand is a wordmark, `XIV` in ink and `KIT` in red, set in Cinzel, with two themes:
 Noir (dark, the default) and Silk (light, via `prefers-color-scheme`). `brand.css` holds the shared palette, fonts and wordmark and loads after each page's own
-inline styles. The three directory pages (home, plugins, jump puzzle
+inline styles. The two directory pages (home, jump puzzle
 macros) also load `brand-directory.css` (section labels, cards, pills, nav), and the
 inventory decluttering guide loads `brand-guide.css`. To change a colour or font, edit
 `brand.css`. The two hunt for astronomy guides and the trade-in mounts guide keep their own variable
