@@ -31,6 +31,7 @@ const AFTER = {
   "msq-tracker": /^\s*<p class="lede" data-i18n="pages\.msqTracker\.lede">.*<\/p>$/m,
   "currency-planner": /^\s*<p class="lede" data-i18n="cp\.lede">.*<\/p>$/m,
   "treasure-maps": /^\s*<p class="lede">Pick the lowest level.*<\/p>$/m,
+  "ffxiv-mods": /^\s*<p class="lede">FF14 mods change.*<\/p>$/m,
   "inventory-decluttering": /^<p>Staring at a full bag\?.*<\/p>$/m,
 };
 

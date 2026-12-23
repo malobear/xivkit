@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DQ3SSXDSFK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DQ3SSXDSFK');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FFXIV Mods: How to Install Them and Where to Find Them | XIVKit</title>
+<meta name="description" content="How to install FFXIV mods with Penumbra and Glamourer, step by step, plus the FF14 mod sites I use, what to do when a mod won't show, and whether mods are allowed.">
+<link rel="canonical" href="https://xivkit.com/ffxiv-mods.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="theme-color" content="#0c0b0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f5f8" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="XIVKit">
+<meta property="og:title" content="FFXIV Mods: How to Install Them and Where to Find Them | XIVKit">
+<meta property="og:description" content="How to install FFXIV mods with Penumbra and Glamourer, step by step, plus the FF14 mod sites I use, what to do when a mod won't show, and whether mods are allowed.">
+<meta property="og:url" content="https://xivkit.com/ffxiv-mods.html">
+<meta property="og:image" content="https://xivkit.com/og-ffxiv-mods.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FFXIV mods: how to install them and where to find them">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FFXIV Mods: How to Install Them and Where to Find Them | XIVKit">
+<meta name="twitter:description" content="How to install FFXIV mods with Penumbra and Glamourer, step by step, plus the FF14 mod sites I use, what to do when a mod won't show, and whether mods are allowed.">
+<meta name="twitter:image" content="https://xivkit.com/og-ffxiv-mods.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "dateModified": "2026-12-22",
+  "headline": "FFXIV Mods: How to Install Them and Where to Find Them",
+  "url": "https://xivkit.com/ffxiv-mods.html",
+  "image": "https://xivkit.com/og-ffxiv-mods.png",
+  "description": "How to install FFXIV mods with Penumbra and Glamourer, step by step, plus the FF14 mod sites I use, what to do when a mod won't show, and whether mods are allowed.",
+  "inLanguage": "en",
+  "isPartOf": { "@id": "https://xivkit.com/#website" }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-size:16px;line-height:24px;overflow-x:hidden}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--text)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 64px;display:flex;flex-direction:column;gap:24px}
+
+.site-nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;padding:18px 0 0;font-size:14px;line-height:20px}
+.site-nav a:not(.wordmark){color:var(--muted);text-decoration:none}
+.site-nav a:not(.wordmark):hover{color:var(--accent)}
+.site-nav .wordmark{margin:0 12px 0 0;font-size:22px}
+#lang-bar{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+#lang-bar button{font:500 12px/16px var(--font-mono);background:var(--raised);color:var(--muted);border:1px solid transparent;border-radius:999px;padding:4px 10px;cursor:pointer}
+#lang-bar button:hover{color:var(--accent);border-color:var(--accent)}
+#lang-bar button.active{background:var(--accent-solid);color:var(--on-accent);font-weight:600}
+
+main{display:flex;flex-direction:column;gap:24px}
+.hero{display:flex;flex-direction:column;gap:8px;padding:16px 0 0}
+h1{margin:0;font:600 clamp(30px,5vw,40px)/1.1 var(--font-sans);letter-spacing:-0.02em;color:var(--text);max-width:22ch}
+.lede{margin:0;max-width:64ch;color:var(--muted)}
+h2{display:flex;align-items:center;gap:12px;margin:0 0 14px;font:600 12px/16px var(--font-mono);letter-spacing:1.2px;text-transform:uppercase;color:var(--accent)}
+h2::after{content:"";flex:1;height:1px;background:var(--border)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px}
+.notice{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:20px;max-width:80ch}
+
+h1{max-width:26ch}
+section{scroll-margin-top:16px}
+code{font:500 .9em var(--font-mono);background:var(--raised);border-radius:6px;padding:2px 6px;white-space:nowrap}
+.warn{border-left:3px solid var(--accent)}
+.warn p{margin:0;max-width:80ch}
+.warn p+p{margin-top:8px}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0}
+.steps>li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 16px;padding:24px 0;border-top:1px solid var(--border)}
+.steps>li:first-child{border-top:0;padding-top:4px}
+.steps>li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--border-strong);border-radius:50%;font:600 16px/1 var(--font-mono)}
+.steps h3{margin:0 0 6px;font:600 20px/28px var(--font-sans);padding-top:6px}
+.steps p{margin:0 0 10px;max-width:72ch}
+.steps p:last-child{margin-bottom:0}
+.steps ul{margin:0 0 10px;padding-left:20px;max-width:72ch}
+.steps li li{margin:4px 0}
+.copy{display:flex;align-items:center;gap:8px;max-width:760px;margin:0 0 10px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:8px 8px 8px 14px}
+.copy code{flex:1;min-width:0;white-space:normal;overflow-wrap:anywhere;background:none;padding:0;font-size:14px;line-height:20px}
+.copy button{flex:none;font:600 14px/20px var(--font-sans);color:var(--text);background:transparent;border:1px solid var(--border-strong);border-radius:10px;padding:8px 14px;cursor:pointer}
+.copy button:hover{border-color:var(--accent)}
+.sites{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.sites h3{display:flex;align-items:center;gap:10px;margin:0;font:600 18px/24px var(--font-sans)}
+.sites h3 img{box-sizing:content-box;padding:3px;background:#f7f5f8;border-radius:6px}
+.sites h3 a{color:var(--text);text-decoration:none}
+.sites h3 a:hover{color:var(--accent)}
+.sites p{margin:8px 0 0;color:var(--muted)}
+.sites .tag{margin-top:6px;font:500 12px/16px var(--font-mono);color:var(--text)}
+.after{margin:14px 0 0;color:var(--muted);max-width:80ch}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:4px 32px;padding:12px 0;border-top:1px solid var(--border)}
+.list li:first-child{border-top:0;padding-top:0}
+.list a{font-weight:600}
+.list span{color:var(--muted);max-width:72ch}
+.qa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4px 32px;padding:16px 0;border-top:1px solid var(--border)}
+.qa:first-child{border-top:0;padding-top:0}
+.qa h3{margin:0 0 4px;font:600 16px/24px var(--font-sans)}
+.qa p{margin:0;color:var(--muted)}
+footer.sources{font-size:14px;line-height:20px;color:var(--muted);border-top:1px solid var(--border);padding-top:20px}
+footer.sources p{margin:8px 0;max-width:80ch}
+footer.sources .legal{font-size:13px}
+.qa p+p{margin-top:8px}
+.qa p{max-width:72ch}
+@media (max-width:1000px){.sites{grid-template-columns:1fr}}
+@media (max-width:768px){
+  #lang-bar{margin-left:0;width:100%}
+  .steps>li{grid-template-columns:1fr;gap:10px}
+  .steps h3{padding-top:0}
+  .copy{flex-direction:column;align-items:stretch;padding:12px}
+  .list li,.qa{grid-template-columns:1fr}
+}
+</style>
+<link rel="stylesheet" href="brand.css">
+<link rel="stylesheet" href="guide-updated.css">
+</head>
+<body>
+<div class="wrap">
+
+<nav class="site-nav">
+  <a class="wordmark" href="./" aria-label="XIVKit home">XIV<b>KIT</b></a>
+  <a href="./" data-i18n="shared.nav.tools">Tools</a>
+  <a href="plugins/" data-i18n="shared.nav.directory">Plugin directory</a>
+  <a href="./#guides" data-i18n="shared.nav.guides">Guides</a>
+  <div id="lang-bar"><button type="button" class="tag-pill lang-pill active" data-lang="en">EN</button><button type="button" class="tag-pill lang-pill" data-lang="ja">日本語</button><button type="button" class="tag-pill lang-pill" data-lang="de">DE</button><button type="button" class="tag-pill lang-pill" data-lang="fr">FR</button></div>
+</nav>
+
+<header class="hero">
+  <h1>FFXIV mods: how to install them and where to find them</h1>
+  <p class="lede">FF14 mods change how your game looks: gear, hair, bodies, animations, and more. Penumbra loads them and Glamourer dresses your character. Here's how to set both up, and the sites I get mods from.</p>
+  <!-- guide-updated:start -->
+  <p class="guide-updated" data-updated="2026-12-22"><span class="gu-text">Updated Dec 22, 2026</span></p>
+  <!-- guide-updated:end -->
+</header>
+
+<main>
+<section class="card warn" aria-label="Before you start">
+  <p><strong>Use mods at your own risk.</strong> Square Enix's user agreement still applies, and mods aren't officially supported. The game's director has said he tolerates mods kept to personal use, but not ones that affect other players or the game's services. <a href="https://na.finalfantasyxiv.com/lodestone/topics/detail/9e5517bca992ff35133f519db15eb456d2183251" target="_blank" rel="noopener noreferrer">Read the full statement</a>.</p>
+  <p>Mods only work on PC. Don't talk about them in game chat.</p>
+</section>
+
+<section aria-labelledby="setup">
+  <h2 id="setup">Set up Penumbra and Glamourer</h2>
+  <ol class="steps">
+    <li><div>
+      <h3>Add the plugin repository</h3>
+      <p>Install <a href="https://goatcorp.github.io/" target="_blank" rel="noopener noreferrer">XIVLauncher</a> and start the game through it. It comes with <a href="https://dalamud.dev/" target="_blank" rel="noopener noreferrer">Dalamud</a>, which runs the plugins.</p>
+      <p>In game, type <code>/xlsettings</code> and open the Experimental tab. Scroll past Dev Plugins to <strong>Custom Plugin Repositories</strong>, paste this address, click the + button, then save.</p>
+      <div class="copy"><code id="repo">https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json</code><button type="button" id="copy">Copy</button></div>
+      <p>This is Sea of Stars, one address that covers Penumbra, Glamourer, and most of the plugins on this page.</p>
+    </div></li>
+    <li><div>
+      <h3>Install Penumbra and give it a folder</h3>
+      <p>Type <code>/xlplugins</code>, search for <a href="plugins/penumbra/">Penumbra</a>, and install it. Then make a new, empty folder for your mods, like <code>C:\FFXIV Mods</code>, and enter it as the Root Directory in Penumbra's settings.</p>
+      <ul>
+        <li>Keep it out of your game folder, your Dalamud folder, and Downloads.</li>
+        <li>Pick a fast drive with plenty of space.</li>
+        <li>Don't put files in it yourself. Penumbra manages what's inside.</li>
+      </ul>
+    </div></li>
+    <li><div>
+      <h3>Install Glamourer</h3>
+      <p>Find <a href="plugins/glamourer/">Glamourer</a> in the same plugin list. It changes your character's gear and looks on your screen, so you can wear a modded item without owning the piece it replaces. It needs Penumbra to work.</p>
+    </div></li>
+    <li><div>
+      <h3>Add your first mod</h3>
+      <p>Download a mod and import the file in Penumbra. Mod files end in <code>.pmp</code>, <code>.ttmp2</code>, or <code>.ttmp</code>, and you don't unzip them. Select the mod, enable it, and choose its options if it has any.</p>
+      <p>Put on the item it replaces, or pick that item in Glamourer. If nothing changes, type <code>/penumbra redraw self</code>.</p>
+    </div></li>
+  </ol>
+  <p class="after">Want pictures for each step? <a href="https://reniguide.carrd.co/" target="_blank" rel="noopener noreferrer">The Reni Guide</a> is the walkthrough I'd send a friend, and it goes further into collections, designs, and fixing old mods.</p>
+</section>
+
+<section aria-labelledby="sites">
+  <h2 id="sites">Where to find FFXIV mods</h2>
+  <ul class="sites">
+    <li class="card"><h3><img src="https://www.google.com/s2/favicons?domain=www.xivmodarchive.com&amp;sz=64" alt="" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'"><a href="https://www.xivmodarchive.com/" target="_blank" rel="noopener noreferrer">XIV Mod Archive</a></h3><p class="tag">Mostly free</p><p>The biggest collection, and where I look first: gear, hair, bodies, and animations. Each page says whether the mod works in Dawntrail, so check that before you download.</p></li>
+    <li class="card"><h3><img src="https://www.google.com/s2/favicons?domain=heliosphere.app&amp;sz=64" alt="" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'"><a href="https://heliosphere.app/" target="_blank" rel="noopener noreferrer">Heliosphere</a></h3><p class="tag">Installs into Penumbra</p><p>My second stop. With <a href="plugins/heliosphere-plugin/">its plugin</a>, mods install straight into Penumbra and can update themselves, which makes it the easiest place to start.</p></li>
+    <li class="card"><h3><img src="https://www.google.com/s2/favicons?domain=www.glamourdresser.com&amp;sz=64" alt="" width="20" height="20" loading="lazy" onerror="this.style.visibility='hidden'"><a href="https://www.glamourdresser.com/" target="_blank" rel="noopener noreferrer">Glamour Dresser</a></h3><p class="tag">Paid and free</p><p>A lot of paid work from individual creators. Many of them make mods free after a while, so check their Patreon before you buy.</p></li>
+  </ul>
+  <p class="after">Expect some adult content on mod sites, so check the filters before you browse.</p>
+</section>
+
+<section aria-labelledby="more">
+  <h2 id="more">Plugins that go well with mods</h2>
+  <ul class="list">
+    <li><a href="plugins/customizeplus/">Customize+</a><span>Adjusts your character's proportions beyond what the character creator allows.</span></li>
+    <li><a href="plugins/simpleheels/">Simple Heels</a><span>Fixes your height when modded shoes leave you floating or sunk into the floor.</span></li>
+    <li><a href="plugins/brio/">Brio</a><span>Poses, lighting, and extra actors for group pose.</span></li>
+    <li><a href="plugins/glamaholic/">Glamaholic</a><span>Saves as many glamour plates as you want, and can try on Eorzea Collection looks through Glamourer.</span></li>
+  </ul>
+  <p class="after">Penumbra, Glamourer, and the first three here all come from the address in step 1. Glamaholic is in Dalamud's official list. See the <a href="plugins/">plugin directory</a> for everything else.</p>
+</section>
+
+<section aria-labelledby="sync">
+  <h2 id="sync">Showing your mods to friends</h2>
+  <p style="margin:0;max-width:72ch">Other players can't see your mods. Sync plugins like <a href="plugins/lightlesssync/">Lightless Sync</a> and <a href="plugins/maresempiterne/">PlayerSync</a> share your look with people you pair with, as long as they use the same one.</p>
+  <p class="after">Know the risk first. Changes that other people can see are the kind the director's statement calls a problem, and Mare Synchronos, a very popular sync plugin, shut down in August 2025. If you do sync, <a href="https://compressyourself.carrd.co/" target="_blank" rel="noopener noreferrer">Compress Yourself</a> shows how to shrink your textures so you load faster for everyone.</p>
+</section>
+
+<section aria-labelledby="faq">
+  <h2 id="faq">Questions</h2>
+  <div class="qa">
+    <h3>Are FFXIV mods allowed?</h3>
+    <div><p>Not officially. The user agreement still applies, so any mod carries some risk. In August 2025 the director wrote that he sees no reason to go after players for general, personal use, and asked for two things: don't let it affect other players, and don't harm the game or its services.</p></div>
+  </div>
+  <div class="qa">
+    <h3>Why isn't my mod showing up?</h3>
+    <div><p>Check that it's enabled in Penumbra and that you're wearing the exact item it replaces. Then type <code>/penumbra redraw self</code>.</p><p>If two mods change the same thing, Penumbra marks a conflict and the one with the higher priority wins. Raise the priority of the one you want.</p></div>
+  </div>
+  <div class="qa">
+    <h3>Why did my mods stop working after a patch?</h3>
+    <div><p>Plugins need updating after most game patches. Wait for Dalamud and Penumbra to update, and don't reinstall anything in the meantime. Mods made before Dawntrail may need converting, which the Reni Guide covers.</p></div>
+  </div>
+  <div class="qa">
+    <h3>Do mods change my game files?</h3>
+    <div><p>Not with Penumbra. It swaps files in while the game runs, so you can turn a mod off without repairing or reinstalling anything.</p></div>
+  </div>
+  <div class="qa">
+    <h3>Can I use mods on PlayStation or Xbox?</h3>
+    <div><p>No. Penumbra and Dalamud only run on the PC version.</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="sources">
+  <h2>Sources</h2>
+  <p>Setup steps follow the <a href="https://github.com/Ottermandias/SeaOfStars" target="_blank" rel="noopener noreferrer">Sea of Stars</a> and <a href="https://github.com/xivdev/Penumbra" target="_blank" rel="noopener noreferrer">Penumbra</a> instructions and <a href="https://reniguide.carrd.co/" target="_blank" rel="noopener noreferrer">The Reni Guide</a>. Naoki Yoshida's statement on mods is on <a href="https://na.finalfantasyxiv.com/lodestone/topics/detail/9e5517bca992ff35133f519db15eb456d2183251" target="_blank" rel="noopener noreferrer">the Lodestone</a>. XIVKit isn't affiliated with any of these sites or creators.</p>
+  <p data-i18n-rich="shared.footerGithubLine">Source on <a href="https://github.com/malobear/xivkit" target="_blank" rel="noopener noreferrer" data-token="github" data-i18n="shared.githubLinkLabel">GitHub</a>. See something missing? Open a PR or ping me.</p>
+  <p class="legal" data-i18n="shared.legal">FINAL FANTASY XIV is a registered trademark of Square Enix Holdings Co., Ltd. This is an unofficial, fan-made list, not affiliated with or endorsed by Square Enix.</p>
+</footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/i18next@26.4.0/dist/umd/i18next.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/i18next-http-backend@4.0.1/i18nextHttpBackend.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/i18next-browser-languagedetector@8.2.1/dist/umd/i18nextBrowserLanguageDetector.min.js"></script>
+<script src="i18n.js?v=55a6db40"></script>
+<script>
+document.getElementById("copy").addEventListener("click", function () {
+  var btn = this, text = document.getElementById("repo").textContent;
+  function done(msg) { btn.textContent = msg; setTimeout(function () { btn.textContent = "Copy"; }, 2000); }
+  if (!navigator.clipboard) { done("Select it"); return; }
+  navigator.clipboard.writeText(text).then(function () { done("Copied"); }, function () { done("Select it"); });
+});
+</script>
+</body>
+</html>
