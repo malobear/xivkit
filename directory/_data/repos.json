@@ -11,7 +11,7 @@
     "name": "Puni.sh",
     "site": "https://puni.sh/",
     "url": "https://love.puni.sh/ment.json",
-    "count": 14
+    "count": 15
   },
   {
     "id": "seaofstars",
@@ -74,7 +74,7 @@
     "name": "Puni.sh (nainai)",
     "site": "https://puni.sh/directory",
     "url": "https://puni.sh/api/repository/nainai",
-    "count": 5
+    "count": 4
   },
   {
     "id": "punish-raya",
@@ -193,7 +193,7 @@
     "name": "Puni.sh (knightmore)",
     "site": "https://puni.sh/directory",
     "url": "https://puni.sh/api/repository/knightmore",
-    "count": 4
+    "count": 3
   },
   {
     "id": "punish-herc",
@@ -340,7 +340,7 @@
     "name": "Valiice",
     "site": "https://github.com/Valiice/DalamudPluginRepo",
     "url": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
-    "count": 18
+    "count": 19
   },
   {
     "id": "ricimon",
@@ -473,7 +473,7 @@
     "name": "Combat Reborn",
     "site": "https://github.com/FFXIV-CombatReborn/CombatRebornRepo",
     "url": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
-    "count": 11
+    "count": 12
   },
   {
     "id": "variablevixen",

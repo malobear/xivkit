@@ -88,9 +88,14 @@
   ]
  },
  "actiontimelinereborn": {
-  "version": "7.5.8.4",
+  "version": "7.5.8.6",
   "scan": 6,
-  "commands": []
+  "commands": [
+   {
+    "cmd": "/atr",
+    "help": "Opens the settings. Add cfg to list, read and change settings from chat."
+   }
+  ]
  },
  "activevenuefinder": {
   "version": "2.2.0.1",
@@ -415,7 +420,7 @@
   ]
  },
  "altoholic": {
-  "version": "1.17.2.0",
+  "version": "1.18.0.0",
   "scan": 6,
   "commands": [
    {
@@ -544,7 +549,7 @@
   ]
  },
  "arealmrepopulated": {
-  "version": "0.1.18.0",
+  "version": "0.1.19.0",
   "scan": 6,
   "commands": [
    {
@@ -554,7 +559,7 @@
   ]
  },
  "artisan": {
-  "version": "5.0.4.0",
+  "version": "5.0.5.0",
   "scan": 6,
   "commands": [
    {
@@ -620,7 +625,7 @@
   ]
  },
  "autoduty": {
-  "version": "0.0.0.408",
+  "version": "0.0.0.409",
   "scan": 6,
   "commands": [
    {
@@ -653,7 +658,7 @@
   ]
  },
  "automaton": {
-  "version": "69.241",
+  "version": "69.242",
   "scan": 6,
   "commands": [
    {
@@ -688,12 +693,12 @@
   ]
  },
  "autoretainer": {
-  "version": "4.6.2.37",
+  "version": "4.6.2.43",
   "scan": 6,
   "commands": [
    {
     "cmd": "/autoretainer",
-    "help": "Open plugin interface\r\n/ays - alias for /autoretainer\r\n/autoretainer e|enable → Enable plugin\r\n/autoretainer d|disable - Disable plugin\r\n/autoretainer t|toggle - toggle plugin\r\n/autoretainer m|multi - toggle MultiMode\r\n/autoretainer relog Character Name@WorldName - relog to the targeted character if configured\r\n/autoretainer b|browser - open venture browser\r\n/autoretainer debug - toggle debug menu and verbose output\r\n/autoretainer shutdown <hours> [minutes] [seconds] - schedule a game shutdown in this amount of time\r\n/autoretainer itemsell - begin selling items to NPC or retainer if possible\r\n/autoretainer entrust <plan name> - entrust items at a nearby bell\r\n/autoretainer withdraw <plan name> - withdraw items at a nearby bell\r\n/autoretainer het - enter nearby own house or apartment if possible\r\n/autoretainer reset - reset all pending tasks\r\n/autoretainer deliver - deliver expert delivery items\r\n/autoretainer armoire - deliver all eligible items into armoire\r\n/autoretainer dresser - deliver all eligible items into glamour dresser (requires Glamour Log plugin)"
+    "help": "Open plugin interface\r\n/ays - alias for /autoretainer\r\n/autoretainer e|enable → Enable plugin\r\n/autoretainer d|disable - Disable plugin\r\n/autoretainer t|toggle - toggle plugin\r\n/autoretainer m|multi - toggle MultiMode\r\n/autoretainer relog Character Name@WorldName - relog to the targeted character if configured\r\n/autoretainer b|browser - open venture browser\r\n/autoretainer debug - toggle debug menu and verbose output\r\n/autoretainer shutdown <hours> [minutes] [seconds] - schedule a game shutdown in this amount of time\r\n/autoretainer itemsell - begin selling items to NPC or retainer if possible\r\n/autoretainer entrust <plan name> - entrust to assigned retainers\r\n/autoretainer entrustall <plan name> - entrust to all available retainers\r\n/autoretainer withdraw <plan name> - withdraw items at a nearby bell\r\n/autoretainer het - enter nearby own house or apartment if possible\r\n/autoretainer reset - reset all pending tasks\r\n/autoretainer deliver - deliver expert delivery items\r\n/autoretainer armoire - deliver all eligible items into armoire\r\n/autoretainer dresser - deliver all eligible items into glamour dresser (requires Glamour Log plugin)"
    },
    {
     "cmd": "/ays",
@@ -1055,7 +1060,7 @@
   "commands": []
  },
  "blackjackbuttler": {
-  "version": "2.0.0.6",
+  "version": "2.0.2.0",
   "scan": 6,
   "commands": [
    {
@@ -1075,7 +1080,7 @@
   ]
  },
  "bocchi": {
-  "version": "5.0.0.0",
+  "version": "5.1.0.2",
   "scan": 6,
   "commands": []
  },
@@ -1085,12 +1090,12 @@
   "commands": []
  },
  "bossmod": {
-  "version": "7.5.8.29",
+  "version": "7.5.8.30",
   "scan": 6,
   "commands": []
  },
  "bossmodreborn": {
-  "version": "7.5.8.34",
+  "version": "7.5.8.39",
   "scan": 6,
   "commands": [
    {
@@ -1142,7 +1147,7 @@
   ]
  },
  "bsthelper": {
-  "version": "0.1.7.0",
+  "version": "20.0.0.2",
   "scan": 6,
   "commands": [
    {
@@ -1205,7 +1210,7 @@
   ]
  },
  "cattweaks": {
-  "version": "1.6.0.0",
+  "version": "1.6.1.0",
   "scan": 6,
   "commands": []
  },
@@ -1314,7 +1319,7 @@
   ]
  },
  "chatterbox": {
-  "version": "1.2.1.0",
+  "version": "1.3.1.0",
   "scan": 6,
   "commands": [
    {
@@ -1334,7 +1339,7 @@
   ]
  },
  "chattranslated": {
-  "version": "3.6.1.4",
+  "version": "3.6.2.0",
   "scan": 6,
   "commands": [
    {
@@ -1406,7 +1411,7 @@
   ]
  },
  "chilledleves": {
-  "version": "1.0.2.7",
+  "version": "1.0.2.9",
   "scan": 6,
   "commands": [
    {
@@ -1780,7 +1785,7 @@
   ]
  },
  "dailyduty": {
-  "version": "6.1.2.2",
+  "version": "6.1.2.9",
   "scan": 6,
   "commands": [
    {
@@ -2304,7 +2309,7 @@
   ]
  },
  "echoglossian": {
-  "version": "4.2601.1213.19",
+  "version": "4.2601.1221.6",
   "scan": 6,
   "commands": [
    {
@@ -2533,12 +2538,12 @@
   "commands": []
  },
  "entwine": {
-  "version": "1.7.0.0",
+  "version": "1.9.2.1",
   "scan": 6,
   "commands": [
    {
     "cmd": "/entwine",
-    "help": "Opens or closes Entwine.\n\nCommands:\n    /entwine settings - Opens the settings\n    /entwine guide - Opens the guide\n    /entwine changelog - Shows what's new\n    /entwine on|off|toggle - Turns Entwine on or off\n    /entwine hide - Hides everything of Entwine, for pictures (again to show)\n    /entwine touch - Lets you pet and hold without a key (again to stop)\n    /entwine feet - Clicks pet and hold with your feet (again for your hands)\n    /entwine feel gentle|natural|firm - How your hands pet and stroke\n    /entwine stay - A hold stays when you let go (again to stop)\n    /entwine lift - Takes every hand and foot that stays off\n    /entwine keeps - A hand you moved to and fro on a penis strokes on by itself (18+)\n    /entwine part <name> - Turns one of your parts on or off\n    /entwine role give|receive|both|touch - What you do (18+)\n    /entwine wheel - Opens the companions' emote wheel\n    /entwine sync [name] - Puts their animation in step with yours\n    /entwine lineup [name] - Draws them onto your spot, or lets go\n    /entwine lineup reset [name] - Clears the line-up nudges\n    /entwine toys stop - Stops every toy and turns the toy link off\n    /entwine intimate - Opens the intimate menu (18+)\n    /entwine intimate off - Ends the round for both of you\n    /entwine climax|faster|slower|again - As in the intimate menu\n    /entwine cum - Your penis cums now (18+, cum on)\n    /entwine cum push - Pushes out the cum that fills you\n    /entwine clean - Cleans the cum off you, on your pairs' screens too\n    /entwine clean all - Cleans all cum on your screen\nWithout a name, sync and lineup act on the one you're with, else the nearest within 3 m."
+    "help": "Opens or closes Entwine.\n\nCommands:\n    /entwine settings - Opens the settings\n    /entwine guide - Opens the guide\n    /entwine changelog - Shows what's new\n    /entwine on|off|toggle - Turns Entwine on or off\n    /entwine hide - Hides everything of Entwine, for pictures (again to show)\n    /entwine touch - Lets you pet and hold without a key (again to stop)\n    /entwine feet - Clicks use your hands, your feet, or whatever reaches, in turn\n    /entwine feel gentle|natural|firm - How your hands pet and stroke\n    /entwine stay - A hold stays when you let go (again to stop)\n    /entwine lift - Takes every hand and foot that stays off\n    /entwine keeps - A hand you moved to and fro on a penis strokes on by itself (18+)\n    /entwine part <name> - Turns one of your parts on or off\n    /entwine role give|receive|both|touch - What you do (18+)\n    /entwine wheel - Opens the companions' emote wheel\n    /entwine sync [name] - Puts their animation in step with yours\n    /entwine adjust [name] - Moves and turns one of you from where you both are, or lets go\n    /entwine adjust reset [name] - Back to where you both really are\n    /entwine lineup [name] - Puts one of you exactly on the other's spot, or lets go\n    /entwine toys stop - Stops every toy and turns the toy link off\n    /entwine intimate - Opens the intimate menu, or starts on your own (18+)\n    /entwine intimate off - Ends the round\n    /entwine climax|faster|slower|again - As in the intimate menu\n    /entwine cum - You cum now (18+, cum on)\n    /entwine cum push - Pushes out the cum that fills you\n    /entwine clean - Cleans the cum off you, on your pairs' screens too\n    /entwine clean all - Cleans all cum on your screen\nWithout a name, sync, adjust and lineup act on the one you're with, else the nearest within 3 m."
    }
   ]
  },
@@ -2672,7 +2677,7 @@
   "commands": []
  },
  "facade": {
-  "version": "1.0.0.4",
+  "version": "1.0.0.5",
   "scan": 6,
   "commands": [
    {
@@ -2748,7 +2753,7 @@
   ]
  },
  "fatelimit": {
-  "version": "0.3.0.0",
+  "version": "0.3.1.0",
   "scan": 6,
   "commands": [
    {
@@ -2767,7 +2772,7 @@
   "commands": []
  },
  "fcch": {
-  "version": "2.7.0.0",
+  "version": "2.9.0.0",
   "scan": 6,
   "commands": [
    {
@@ -3012,7 +3017,7 @@
   ]
  },
  "gatherbuddyreborn": {
-  "version": "7.5.8.26",
+  "version": "7.5.8.35",
   "scan": 6,
   "commands": [
    {
@@ -3022,7 +3027,7 @@
   ]
  },
  "gatherchill": {
-  "version": "1.0.0.17",
+  "version": "1.0.0.21",
   "scan": 6,
   "commands": [
    {
@@ -3390,7 +3395,7 @@
   ]
  },
  "haseldebug": {
-  "version": "1.76.3.0",
+  "version": "1.76.5.0",
   "scan": 6,
   "commands": []
  },
@@ -3405,7 +3410,7 @@
   "commands": []
  },
  "henchman": {
-  "version": "4.0.0.12",
+  "version": "4.0.0.15",
   "scan": 6,
   "commands": [
    {
@@ -3446,7 +3451,7 @@
   "commands": []
  },
  "hitspark": {
-  "version": "0.9.0.0",
+  "version": "0.10.0.0",
   "scan": 6,
   "commands": [
    {
@@ -3583,12 +3588,12 @@
   ]
  },
  "huntbuddyreborn": {
-  "version": "7.5.8.4",
+  "version": "7.5.8.5",
   "scan": 6,
   "commands": [
    {
     "cmd": "/hbr",
-    "help": "Toggles UI\nArguments:\nreload - Reloads data\nlocal - Toggles the local hunt marks window\nmini - Toggles the compact hunt bills window\nnext - Flags the next hunt target to find\nnext tp - Flags the next hunt target and teleports if in another zone\nroute - Opens the optimal hunt route page\nlist - list all hunt targets by expansion\nmarks - Opens the Mark of the X achievements page\nmilestones - Opens the hunt kill milestones page\nmarks log - Refreshes and logs all Mark achievement progress and data entries\nsettings - Opens the General settings page"
+    "help": "Toggles UI\nArguments:\nreload - Reloads data\nlocal - Toggles the local hunt marks window\nmini - Toggles the compact hunt bills window\nnext - Flags the next hunt target to find\nnext tp - Flags the next hunt target and teleports if in another zone\nroute - Opens the optimal hunt route page\nlist - list all hunt targets by expansion\nmarks - Opens the Mark of the X achievements page\nmilestones - Opens the hunt kill milestones page\nmarks log - Refreshes and logs all Mark achievement progress and data entries\nsettings - Opens the General settings page\ncfg - Lists, reads and changes settings from chat"
    }
   ]
  },
@@ -3707,7 +3712,7 @@
   ]
  },
  "ice": {
-  "version": "1.0.0.8",
+  "version": "1.0.0.9",
   "scan": 6,
   "commands": [
    {
@@ -4051,9 +4056,18 @@
   ]
  },
  "knightshopper": {
-  "version": "1.1.0.7",
+  "version": "1.1.0.9",
   "scan": 6,
-  "commands": []
+  "commands": [
+   {
+    "cmd": "/knightshopper",
+    "help": null
+   },
+   {
+    "cmd": "/shopmore",
+    "help": null
+   }
+  ]
  },
  "ktisis": {
   "version": "0.4.1.2",
@@ -4071,7 +4085,7 @@
   ]
  },
  "lapcatcounter": {
-  "version": "1.1.2.0",
+  "version": "1.1.3.1",
   "scan": 6,
   "commands": [
    {
@@ -4182,16 +4196,16 @@
   ]
  },
  "lightwarden": {
-  "version": "1.208.8",
+  "version": "2.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/lightwarden",
-    "help": "Lightwarden: open settings. '/lightwarden on' or 'off' turns everything on or off."
+    "help": "Lightwarden: open settings. '/lightwarden on' or 'off' turns everything on or off, '/lightwarden toggle' switches between the two, '/lightwarden pt' switches path tracing on and off."
    },
    {
     "cmd": "/lw",
-    "help": "Lightwarden: open settings (the same as /lightwarden; '/lw on' or 'off' turns everything on or off)."
+    "help": "Lightwarden: open settings (the same as /lightwarden; '/lw on', 'off' or 'toggle' for everything)."
    }
   ]
  },
@@ -4231,7 +4245,7 @@
   "commands": []
  },
  "lootview": {
-  "version": "1.6.8.0",
+  "version": "1.6.9.0",
   "scan": 6,
   "commands": [
    {
@@ -4397,18 +4411,9 @@
   ]
  },
  "mappingtherealm": {
-  "version": "1.0.0.24",
+  "version": "2.0.0.5",
   "scan": 6,
-  "commands": [
-   {
-    "cmd": "/mappingtherealm",
-    "help": "Open MappingTheRealm."
-   },
-   {
-    "cmd": "/mtr",
-    "help": "/mtr — Open the main window.\n/mtr flag — Travel to the current map flag.\n/mtr address <number> — Travel to a saved address.\n/mtr <district> <ward> — Travel to a housing ward.\n/mtr <district> <ward> <plot> — Travel to a housing plot.\n/mtr <world> — Request a World Visit by full name or a unique prefix of at least four characters."
-   }
-  ]
+  "commands": []
  },
  "mappy": {
   "version": "3.2.0.0",
@@ -4609,7 +4614,7 @@
   ]
  },
  "mogmail": {
-  "version": "1.3.0.0",
+  "version": "1.3.1.0",
   "scan": 6,
   "commands": [
    {
@@ -4624,7 +4629,7 @@
   "commands": []
  },
  "mogvault": {
-  "version": "1.0.0.7",
+  "version": "1.0.0.10",
   "scan": 6,
   "commands": [
    {
@@ -4755,6 +4760,16 @@
    }
   ]
  },
+ "navreborn": {
+  "version": "7.5.8.4",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/navreborn",
+    "help": "Opens the NavReborn window.\r\n/navreborn moveto <X> <Y> <Z> → move to raw coordinates\r\n/navreborn movedir <X> <Y> <Z> → move this many units over (relative to player facing)\r\n/navreborn movetarget → move to target's position\r\n/navreborn moveflag → move to flag position\r\n/navreborn flyto <X> <Y> <Z> → fly to raw coordinates\r\n/navreborn flydir <X> <Y> <Z> → fly this many units over (relative to player facing)\r\n/navreborn flytarget → fly to target's position\r\n/navreborn flyflag → fly to flag position\r\n/navreborn stop → stop all movement\r\n/navreborn reload → reload current territory's navmesh from cache\r\n/navreborn rebuild → rebuild current territory's navmesh from scratch\r\n/navreborn aligncamera → toggle aligning camera to movement direction\r\n/navreborn aligncamera true|yes|enable → enable aligning camera to movement direction\r\n/navreborn aligncamera false|no|disable → disable aligning camera to movement direction\r\n/navreborn dtr → toggle dtr status\r\n/navreborn collider → toggle collision debug visualization\r\n/navreborn cfg → list, read and change settings from chat"
+   }
+  ]
+ },
  "neatnoter": {
   "version": "2.7.6.0",
   "scan": 6,
@@ -4813,6 +4828,16 @@
   "version": "2.0.0.0",
   "scan": 6,
   "commands": []
+ },
+ "nicetitle": {
+  "version": "1.0.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/nicetitle",
+    "help": "Open Nice Title configuration. \"/nicetitle debug\" toggles nameplate logging."
+   }
+  ]
  },
  "nicknamer": {
   "version": "1.0.0.3",
@@ -4888,12 +4913,12 @@
   ]
  },
  "nosillyreborn": {
-  "version": "7.5.8.4",
+  "version": "7.5.8.5",
   "scan": 6,
   "commands": [
    {
     "cmd": "/nosilly",
-    "help": "Open No Silly Reborn. Add on, off, toggle, hold, rules or activity to switch input guarding or jump to a page."
+    "help": "Open No Silly Reborn. Add on, off, toggle, hold, rules, activity or cfg to switch input guarding or jump to a page."
    },
    {
     "cmd": "/nsr",
@@ -4916,7 +4941,7 @@
   ]
  },
  "notankyou": {
-  "version": "7.4.4.7",
+  "version": "7.4.5.6",
   "scan": 6,
   "commands": [
    {
@@ -5101,12 +5126,12 @@
   ]
  },
  "pandorasbox": {
-  "version": "1.7.0.10",
+  "version": "1.7.0.11",
   "scan": 6,
   "commands": [
    {
     "cmd": "/pandora",
-    "help": "Opens the Pandora menu."
+    "help": null
    }
   ]
  },
@@ -5151,12 +5176,12 @@
   ]
  },
  "passportcheckerreborn": {
-  "version": "7.5.8.6",
+  "version": "7.5.8.8",
   "scan": 6,
   "commands": [
    {
     "cmd": "/pfchecker",
-    "help": "Open Passport Checker Reborn menu."
+    "help": "Open Passport Checker Reborn menu. Add cfg to read or change settings."
    },
    {
     "cmd": "/pcr",
@@ -5520,7 +5545,7 @@
   ]
  },
  "pvpstats": {
-  "version": "2.7.2.0",
+  "version": "2.8.0.0",
   "scan": 6,
   "commands": [
    {
@@ -5592,7 +5617,7 @@
   ]
  },
  "questionable": {
-  "version": "15.756.3.65",
+  "version": "16.1.0.6",
   "scan": 6,
   "commands": [
    {
@@ -5714,7 +5739,7 @@
   ]
  },
  "quicktransfer": {
-  "version": "2.2.0.0",
+  "version": "2.2.0.2",
   "scan": 6,
   "commands": [
    {
@@ -5754,7 +5779,7 @@
   ]
  },
  "raidsrewritten": {
-  "version": "1.2.3.0",
+  "version": "2.3.9.0",
   "scan": 6,
   "commands": [
    {
@@ -5871,8 +5896,18 @@
    }
   ]
  },
+ "relicroute": {
+  "version": "1.0.7.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/relicroute",
+    "help": "Open the RelicRoute window."
+   }
+  ]
+ },
  "relictracker": {
-  "version": "2.0.0.1",
+  "version": "3.1.0.3",
   "scan": 6,
   "commands": []
  },
@@ -5892,7 +5927,7 @@
   "commands": []
  },
  "repairdeez": {
-  "version": "20.0.0.7",
+  "version": "20.0.0.9",
   "scan": 6,
   "commands": [
    {
@@ -5902,7 +5937,7 @@
   ]
  },
  "repairme": {
-  "version": "2.1.0.0",
+  "version": "2.1.1.0",
   "scan": 6,
   "commands": [
    {
@@ -6058,7 +6093,7 @@
   ]
  },
  "rotationsolver": {
-  "version": "7.5.8.28",
+  "version": "7.5.8.35",
   "scan": 6,
   "commands": [
    {
@@ -6120,7 +6155,7 @@
   ]
  },
  "saucy": {
-  "version": "2.2.4.0",
+  "version": "2.3.0.1",
   "scan": 6,
   "commands": [
    {
@@ -6483,7 +6518,7 @@
   ]
  },
  "snowcloak": {
-  "version": "6.0.4.1",
+  "version": "6.1.0.2",
   "scan": 6,
   "commands": [
    {
@@ -6840,6 +6875,20 @@
    }
   ]
  },
+ "talktypewriter": {
+  "version": "0.1.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/talktypewriter",
+    "help": "Open TalkTypewriter settings, or set the speed with an argument: /talktypewriter 90"
+   },
+   {
+    "cmd": "/ttw",
+    "help": "Short form of /talktypewriter: /ttw 90, /ttw on, /ttw off, /ttw instant on"
+   }
+  ]
+ },
  "tallafell": {
   "version": "1.0.0.6",
   "scan": 6,
@@ -7046,7 +7095,7 @@
   ]
  },
  "tidychat": {
-  "version": "3.3.1.0",
+  "version": "3.3.2.0",
   "scan": 6,
   "commands": [
    {
@@ -7444,7 +7493,7 @@
   ]
  },
  "vanillaplus": {
-  "version": "1.4.5.13",
+  "version": "1.4.7.9",
   "scan": 6,
   "commands": [
    {
@@ -7585,9 +7634,13 @@
   ]
  },
  "viwi": {
-  "version": "0.0.0.62",
+  "version": "0.0.0.69",
   "scan": 6,
   "commands": [
+   {
+    "cmd": "/viwirestart",
+    "help": "Restarts the client using VIWI launch settings. Optional: /viwirestart NA|EU|OCE|JP"
+   },
    {
     "cmd": "/ws",
     "help": null
@@ -7645,10 +7698,6 @@
     "help": null
    },
    {
-    "cmd": "/viwirestart",
-    "help": "Restart the client using AutoLogin settings. Optional: /viwirestart NA|EU|OCE|JP"
-   },
-   {
     "cmd": "/viwi",
     "help": "Opens the VIWI dashboard."
    }
@@ -7679,7 +7728,7 @@
   ]
  },
  "vsatisfy": {
-  "version": "0.0.0.52",
+  "version": "0.0.0.53",
   "scan": 6,
   "commands": [
    {
@@ -7719,7 +7768,7 @@
   ]
  },
  "wahtools": {
-  "version": "20.0.0.100",
+  "version": "20.0.0.127",
   "scan": 6,
   "commands": [
    {
@@ -7793,12 +7842,12 @@
   ]
  },
  "weave": {
-  "version": "0.99.5.0",
+  "version": "0.99.6.2",
   "scan": 6,
   "commands": [
    {
     "cmd": "/weave",
-    "help": "Open Weave. Use /weave profiler to toggle the rendering profiler."
+    "help": "Open Weave. Use /weave settings or /weave profiler to open those windows."
    }
   ]
  },
@@ -8160,7 +8209,7 @@
   ]
  },
  "xivmediaplayer": {
-  "version": "0.1.7.4",
+  "version": "0.1.7.5",
   "scan": 6,
   "commands": [
    {
@@ -8212,7 +8261,7 @@
   ]
  },
  "xivvoices": {
-  "version": "1.6.0.8",
+  "version": "1.6.0.10",
   "scan": 6,
   "commands": [
    {
