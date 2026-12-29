@@ -790,6 +790,16 @@
   "scan": 6,
   "commands": []
  },
+ "battlelog": {
+  "version": "0.0.0.7",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/battlelog",
+    "help": "Opens main window"
+   }
+  ]
+ },
  "battlevest": {
   "version": "1.0.2.8",
   "scan": 6,
@@ -3998,6 +4008,24 @@
    }
   ]
  },
+ "kangastweaks": {
+  "version": "0.0.7.6",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/kweather",
+    "help": "Opens Weather Menu"
+   },
+   {
+    "cmd": "/ktracker",
+    "help": "Opens Weekly and Daily Tracker Menu"
+   },
+   {
+    "cmd": "/ktimer",
+    "help": "Timers Stuff Usage: /ktimer [minutes] (message)"
+   }
+  ]
+ },
  "karaoke": {
   "version": "0.0.8.0",
   "scan": 6,
@@ -4173,16 +4201,16 @@
   ]
  },
  "lightwarden": {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/lightwarden",
-    "help": "Lightwarden: open settings. '/lightwarden on' or 'off' turns everything on or off, '/lightwarden toggle' switches between the two, '/lightwarden pt' switches path tracing on and off."
+    "help": "Lightwarden: open settings. '/lightwarden on' or 'off' turns everything on or off, '/lightwarden toggle' switches between the two, '/lightwarden pt' switches path tracing on and off, '/lightwarden fg' frame generation."
    },
    {
     "cmd": "/lw",
-    "help": "Lightwarden: open settings (the same as /lightwarden; '/lw on', 'off' or 'toggle' for everything)."
+    "help": "Lightwarden: open settings (the same as /lightwarden; '/lw on', 'off' or 'toggle' for everything, '/lw pt' for path tracing, '/lw fg' for frame generation)."
    }
   ]
  },
@@ -5783,6 +5811,20 @@
    }
   ]
  },
+ "radarplugin": {
+  "version": "2.2.1.3",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/radar",
+    "help": "Opens configuration. Subcommands: /radar [ showall | showdebug | off | on | enable | disable | toggle ]"
+   },
+   {
+    "cmd": "/radarcfg",
+    "help": "Loads config manually. Subcommands: /radarcfg [ load ] { fileName }"
+   }
+  ]
+ },
  "raidsrewritten": {
   "version": "2.3.9.0",
   "scan": 6,
@@ -6021,12 +6063,12 @@
   ]
  },
  "retainerinventoryprice": {
-  "version": "1.2.2.0",
+  "version": "1.3.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/retainerprice",
-    "help": "Opens the Retainer Inventory Price window"
+    "help": "Show or hide the Retainer Inventory Price window."
    }
   ]
  },
@@ -6475,6 +6517,16 @@
    {
     "cmd": "/skintattoo",
     "help": null
+   }
+  ]
+ },
+ "skipcutscene": {
+  "version": "3.0.1.5",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/sc",
+    "help": "/sc: skip cutscene enable/disable."
    }
   ]
  },
@@ -7471,6 +7523,16 @@
    {
     "cmd": "/tchannel",
     "help": "Switch chat to the specified channel\nUsage: /tchannel streamer_username"
+   }
+  ]
+ },
+ "uiantiafkkick": {
+  "version": "3.2.6.7",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/antiafk",
+    "help": "Opens configuration for anti afk plugin"
    }
   ]
  },

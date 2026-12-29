@@ -583,5 +583,12 @@
     "site": "https://github.com/Kichiro42/SphereBag",
     "url": "https://raw.githubusercontent.com/Kichiro42/SphereBag/main/pluginmaster.json",
     "count": 1
+  },
+  {
+    "id": "kangasz",
+    "name": "KangasZ",
+    "site": "https://github.com/KangasZ/DalamudPluginRepository",
+    "url": "https://raw.githubusercontent.com/KangasZ/DalamudPluginRepository/main/plugin_repository.json",
+    "count": 5
   }
 ]
