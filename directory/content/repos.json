@@ -61,7 +61,6 @@
     { "id": "ohkannaduh", "name": "OhKannaDuh", "site": "https://github.com/OhKannaDuh/plugins", "url": "https://raw.githubusercontent.com/OhKannaDuh/plugins/refs/heads/master/manifest.json" },
     { "id": "anya-hichu", "name": "anya-hichu", "site": "https://github.com/anya-hichu/DalamudPluginRepo", "url": "https://raw.githubusercontent.com/anya-hichu/DalamudPluginRepo/main/custom.json" },
     { "id": "anomek", "name": "Anomek", "site": "https://github.com/anomek/MyDalamudPlugins", "url": "https://raw.githubusercontent.com/anomek/MyDalamudPlugins/master/pluginmaster.json" },
-    { "id": "seruthei", "name": "Seruthei", "site": "https://github.com/Seruthei/AetherPlugins", "url": "https://raw.githubusercontent.com/Seruthei/AetherPlugins/main/repo.json" },
     { "id": "chronofoil", "name": "Chronofoil", "site": "https://github.com/ProjectChronofoil/Chronofoil.Plugin", "url": "https://raw.githubusercontent.com/ProjectChronofoil/Chronofoil.Plugin/main/repo.json" },
     { "id": "tomestone", "name": "Tomestone.gg", "site": "https://github.com/TomestoneGG/Dalamud.Tomestone", "url": "https://raw.githubusercontent.com/TomestoneGG/Dalamud.Tomestone/master/repo.json" },
     { "id": "lightwarden", "name": "Lightwarden", "site": "https://github.com/hbyunjoe/FFXIV-Lightwarden", "url": "https://raw.githubusercontent.com/hbyunjoe/FFXIV-Lightwarden/main/repo.json" },
