@@ -476,7 +476,7 @@
   ]
  },
  "archipelagoxiv": {
-  "version": "0.32.1.0",
+  "version": "0.32.2.0",
   "scan": 6,
   "commands": [
    {
@@ -1775,7 +1775,7 @@
   "commands": []
  },
  "cwlslastseentool": {
-  "version": "2.0.2.0",
+  "version": "2.0.3.0",
   "scan": 6,
   "commands": [
    {
@@ -1785,7 +1785,7 @@
   ]
  },
  "dailyduty": {
-  "version": "6.1.2.9",
+  "version": "6.1.2.10",
   "scan": 6,
   "commands": [
    {
@@ -2538,12 +2538,12 @@
   "commands": []
  },
  "entwine": {
-  "version": "1.9.2.1",
+  "version": "1.10.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/entwine",
-    "help": "Opens or closes Entwine.\n\nCommands:\n    /entwine settings - Opens the settings\n    /entwine guide - Opens the guide\n    /entwine changelog - Shows what's new\n    /entwine on|off|toggle - Turns Entwine on or off\n    /entwine hide - Hides everything of Entwine, for pictures (again to show)\n    /entwine touch - Lets you pet and hold without a key (again to stop)\n    /entwine feet - Clicks use your hands, your feet, or whatever reaches, in turn\n    /entwine feel gentle|natural|firm - How your hands pet and stroke\n    /entwine stay - A hold stays when you let go (again to stop)\n    /entwine lift - Takes every hand and foot that stays off\n    /entwine keeps - A hand you moved to and fro on a penis strokes on by itself (18+)\n    /entwine part <name> - Turns one of your parts on or off\n    /entwine role give|receive|both|touch - What you do (18+)\n    /entwine wheel - Opens the companions' emote wheel\n    /entwine sync [name] - Puts their animation in step with yours\n    /entwine adjust [name] - Moves and turns one of you from where you both are, or lets go\n    /entwine adjust reset [name] - Back to where you both really are\n    /entwine lineup [name] - Puts one of you exactly on the other's spot, or lets go\n    /entwine toys stop - Stops every toy and turns the toy link off\n    /entwine intimate - Opens the intimate menu, or starts on your own (18+)\n    /entwine intimate off - Ends the round\n    /entwine climax|faster|slower|again - As in the intimate menu\n    /entwine cum - You cum now (18+, cum on)\n    /entwine cum push - Pushes out the cum that fills you\n    /entwine clean - Cleans the cum off you, on your pairs' screens too\n    /entwine clean all - Cleans all cum on your screen\nWithout a name, sync, adjust and lineup act on the one you're with, else the nearest within 3 m."
+    "help": "Opens or closes Entwine.\n\nCommands:\n    /entwine settings - Opens the settings\n    /entwine guide - Opens the guide\n    /entwine changelog - Shows what's new\n    /entwine on|off|toggle - Turns Entwine on or off\n    /entwine hide - Hides everything of Entwine, for pictures (again to show)\n    /entwine touch - Lets you pet and hold without a key (again to stop)\n    /entwine feet - Clicks use your hands, your feet, or whatever reaches, in turn\n    /entwine feel gentle|natural|firm - How your hands pet and stroke\n    /entwine stay - A hold stays when you let go (again to stop)\n    /entwine lift - Takes every hand and foot that stays off\n    /entwine keeps - A hand you moved to and fro on a penis strokes on by itself (18+)\n    /entwine part <name> - Turns one of your parts on or off\n    /entwine role give|receive|both|touch - What you do (18+)\n    /entwine shot - A good shot of the animation you're in (again for the usual camera)\n    /entwine wheel - Opens the companions' emote wheel\n    /entwine sync [name] - Puts their animation in step with yours\n    /entwine adjust [name] - Moves and turns one of you from where you both are, or lets go\n    /entwine adjust reset [name] - Back to where you both really are\n    /entwine lineup [name] - Puts one of you exactly on the other's spot, or lets go\n    /entwine toys stop - Stops every toy and turns the toy link off\n    /entwine intimate - Opens the intimate menu, or starts on your own (18+)\n    /entwine intimate off - Ends the round\n    /entwine climax|faster|slower|again - As in the intimate menu\n    /entwine cum - You cum now (18+, cum on)\n    /entwine cum push - Pushes out the cum that fills you\n    /entwine clean - Cleans the cum off you, on your pairs' screens too\n    /entwine clean all - Cleans all cum on your screen\nWithout a name, sync, adjust and lineup act on the one you're with, else the nearest within 3 m."
    }
   ]
  },
@@ -2630,7 +2630,7 @@
   ]
  },
  "expandedhotbars": {
-  "version": "1.0.1.2",
+  "version": "1.0.1.7",
   "scan": 6,
   "commands": [
    {
@@ -2944,12 +2944,12 @@
   ]
  },
  "foxyjumpscare": {
-  "version": "1.4.3.0",
+  "version": "1.5.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/foxy",
-    "help": "Opens the Foxy Jumpscare settings window"
+    "help": "Open the Foxy Jumpscare window."
    }
   ]
  },
@@ -3017,7 +3017,7 @@
   ]
  },
  "gatherbuddyreborn": {
-  "version": "7.5.8.35",
+  "version": "7.5.8.37",
   "scan": 6,
   "commands": [
    {
@@ -4085,7 +4085,7 @@
   ]
  },
  "lapcatcounter": {
-  "version": "1.1.3.1",
+  "version": "1.1.3.2",
   "scan": 6,
   "commands": [
    {
@@ -4411,7 +4411,7 @@
   ]
  },
  "mappingtherealm": {
-  "version": "2.0.0.5",
+  "version": "2.0.0.6",
   "scan": 6,
   "commands": []
  },
@@ -4614,12 +4614,12 @@
   ]
  },
  "mogmail": {
-  "version": "1.3.1.0",
+  "version": "1.4.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/mogmail",
-    "help": "Open settings. Subcommands: pop (use inventory items), stop (abort runs), archive (open archive viewer)."
+    "help": null
    }
   ]
  },
@@ -5126,7 +5126,7 @@
   ]
  },
  "pandorasbox": {
-  "version": "1.7.0.11",
+  "version": "1.7.0.12",
   "scan": 6,
   "commands": [
    {
@@ -5458,6 +5458,16 @@
    }
   ]
  },
+ "primechat": {
+  "version": "0.3.0.6",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/pchat",
+    "help": "Open or close Prime Chat. /pchat rp: toggle RP mode · /pchat settings (or config): the settings window · /pchat setup: style & icon setup wizard · /pchat focus: put the cursor in the input box · /pchat reply (or r): start a tell to whoever last sent you one · /pchat pad: controller mode on or off (Start leaves it) · /pchat popout (or window): the desktop window"
+   }
+  ]
+ },
  "prioritizer": {
   "version": "2.0.1.4",
   "scan": 6,
@@ -5545,7 +5555,7 @@
   ]
  },
  "pvpstats": {
-  "version": "2.8.0.0",
+  "version": "2.8.1.0",
   "scan": 6,
   "commands": [
    {
@@ -5617,7 +5627,7 @@
   ]
  },
  "questionable": {
-  "version": "16.1.0.6",
+  "version": "16.1.0.8",
   "scan": 6,
   "commands": [
    {
@@ -5897,7 +5907,7 @@
   ]
  },
  "relicroute": {
-  "version": "1.0.7.0",
+  "version": "1.0.8.0",
   "scan": 6,
   "commands": [
    {
@@ -5907,7 +5917,7 @@
   ]
  },
  "relictracker": {
-  "version": "3.1.0.3",
+  "version": "3.1.0.4",
   "scan": 6,
   "commands": []
  },
@@ -6689,6 +6699,16 @@
    {
     "cmd": "/spotifyhonorific",
     "help": "Use /spotifyhonorific to open the settings window, /spotifyhonorific nearby to see nearby players' titles, or /spotifyhonorific stats to view performance statistics."
+   }
+  ]
+ },
+ "sproutplus": {
+  "version": "0.9.2.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/sprout",
+    "help": "Show or hide the Sprout+ card. With a word after it: guide | settings | style | setup | extras | report | view | compact | expand | more | jobs | prof | retainers | gc | bags | next | done | skip | msq [on|off] | level | focus [name] | unpin | reload | path | duty [off]"
    }
   ]
  },
@@ -7768,7 +7788,7 @@
   ]
  },
  "wahtools": {
-  "version": "20.0.0.127",
+  "version": "20.0.0.129",
   "scan": 6,
   "commands": [
    {
