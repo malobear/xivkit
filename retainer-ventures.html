@@ -150,7 +150,9 @@ h3 .job-icon{margin:-3px 8px 0 0}
 input[type="text"]{font:14px var(--body);background:var(--surface);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:4px 8px;width:11em}
 .retainers{margin:6px 0 0}
 .rslim{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 0 10px;border-bottom:1px solid var(--rule)}
-.rslim[hidden]{display:none}
+.rslim[hidden],.rhead[hidden]{display:none}
+.rhead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0 4px}
+.chip.primary{background:var(--accent-solid);border-color:var(--accent-solid);color:#fff}
 .rpills{display:contents}
 .rpill{display:inline-flex;align-items:center;gap:7px;max-width:100%;font:14px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:999px;padding:4px 12px 4px 5px;cursor:pointer}
 .rpill:hover{border-color:var(--border-strong)}
@@ -262,11 +264,15 @@ footer li{margin:5px 0}
     <button type="button" class="chip" id="editRetainers" aria-expanded="false" aria-controls="retainerEditor">Edit retainers</button>
   </div>
   <div id="retainerEditor">
+    <div class="rhead" id="retainerHead" hidden>
+      <strong>Your retainers</strong>
+      <button type="button" class="chip primary done-editing">Done editing</button>
+    </div>
     <div class="retainers" id="retainerList" aria-label="Your retainers"></div>
     <div class="rbar">
       <button type="button" class="chip" id="addRetainer">Add retainer</button>
       <button type="button" class="chip" id="addSet" hidden>Add one of each type</button>
-      <button type="button" class="chip" id="doneRetainers" hidden>Done</button>
+      <button type="button" class="chip done-editing" id="doneRetainers" hidden>Done editing</button>
       <label class="ctl" title="How many ventures you send each retainer on per day. A retainer you only check a few times a day does not run 24.">Ventures per retainer per day
         <input type="number" id="runs" min="1" max="24" step="1" inputmode="numeric">
       </label>
@@ -609,7 +615,7 @@ function renderEditor(rows) {
   $("#retainerSlim").hidden = !shown || open;
   $("#addSet").hidden = has;
   $("#addRetainer").hidden = !has;
-  $("#doneRetainers").hidden = !has;
+  $("#doneRetainers").hidden = $("#retainerHead").hidden = !has;
   if (rows !== false) renderRetainerList();
   $("#retainerPills").innerHTML = state.profiles.map(r => `<button type="button" class="rpill" data-id="${r.id}" title="Edit ${escapeHtml(r.name || "Retainer")}">${jobIcon(r.job)}<b>${escapeHtml(r.name || "Retainer")}</b>${isReady(r)
     ? `<span>Lv ${escapeHtml(r.level)} &middot; ${gil(num(r.stat))}</span>` : `<span class="todo">needs ${missingFor(r)}</span>`}</button>`).join("");
@@ -1200,7 +1206,11 @@ function startDraft(hit) {
 
 $("#editRetainers").addEventListener("click", () => openEditor());
 $("#retainerPills").addEventListener("click", e => { const b = e.target.closest(".rpill"); if (b) openEditor(b.dataset.id); });
-$("#doneRetainers").addEventListener("click", () => { editorOpen = editorAuto = false; renderEditor(); $("#editRetainers").focus(); });
+document.querySelectorAll(".done-editing").forEach(b => b.addEventListener("click", () => {
+  editorOpen = editorAuto = false;
+  renderEditor();
+  $("#editRetainers").focus();   // also scrolls back up when the bottom button was used on a long list
+}));
 // First use of the controls below folds a first-visit editor, without moving what was just clicked.
 const foldOnUse = () => {
   if (!editorAuto) return;
