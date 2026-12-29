@@ -17,7 +17,7 @@ eleventyComputed:
   {% for a in authors %}
   <li><a href="/plugins/author/{{ a.slug }}/">
     {% if a.avatar %}<img class="author-mini" src="https://github.com/{{ a.avatar }}.png?size=80" alt="" width="40" height="40" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false">{% endif %}<span class="author-mini plug-icon-blank" aria-hidden="true"{% if a.avatar %} hidden{% endif %}>{{ a.name | first | upper }}</span>
-    <span class="author-body"><span class="author-name">{{ a.name }}</span><span class="author-stats">{{ a.count }} plugins · {{ a.installs | compact }} installs</span></span>
+    <span class="author-body"><span class="author-name">{{ a.name }}</span><span class="author-stats">{{ a.count }} plugins{% if a.installs %} · {{ a.installs | compact }} installs{% endif %}</span></span>
   </a></li>
   {% endfor %}
 </ul>

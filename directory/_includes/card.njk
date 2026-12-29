@@ -9,7 +9,7 @@
       <span class="plug-desc">{{ p.punchline | trunc(120) }}</span>
       <span class="plug-meta">
         <span class="chip-static">{{ cats | categoryName(p.category) }}</span>
-        <span>{{ p.downloads | compact }} installs</span>
+        {% if p.downloads %}<span>{{ p.downloads | compact }} installs</span>{% endif %}
         {% if p.lastUpdate %}<span>Updated {{ p.lastUpdate | isoDate }}</span>{% endif %}
       </span>
     </span>

@@ -28,7 +28,7 @@ eleventyComputed:
     <p class="lede">{{ plugin.punchline }}</p>
     <ul class="meta">
       <li>{{ icon("user") }}<span>by {% set credits = pluginAuthors[plugin.slug] %}{% if credits.length %}{% for c in credits %}<strong>{% if c.slug %}<a href="/plugins/author/{{ c.slug }}/">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</strong>{{ ", " if not loop.last }}{% endfor %}{% else %}<strong>{{ plugin.author or "Unknown" }}</strong>{% endif %}</span></li>
-      <li title="{{ plugin.downloads | num }} installs">{{ icon("download") }}<span><strong>{{ plugin.downloads | compact }}</strong> installs</span></li>
+      {% if plugin.downloads %}<li title="{{ plugin.downloads | num }} installs">{{ icon("download") }}<span><strong>{{ plugin.downloads | compact }}</strong> installs</span></li>{% endif %}
       {% if plugin.lastUpdate %}<li>{{ icon("clock") }}<span>Updated <time datetime="{{ plugin.lastUpdate | isoDate }}"><strong>{{ plugin.lastUpdate | niceDate }}</strong></time></span></li>{% endif %}
     </ul>
   </div>

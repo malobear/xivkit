@@ -26,7 +26,7 @@ eleventyComputed:
     <p class="lede">{{ author.count }} Dalamud plugins in the directory{% if ps[0] %}, best known for {{ ps[0].name }}{% endif %}.</p>
     <ul class="meta">
       <li>{{ icon("grid") }}<span><strong>{{ author.count }}</strong> plugins</span></li>
-      <li title="{{ author.installs | num }} installs">{{ icon("download") }}<span><strong>{{ author.installs | compact }}</strong> installs in total</span></li>
+      {% if author.installs %}<li title="{{ author.installs | num }} installs">{{ icon("download") }}<span><strong>{{ author.installs | compact }}</strong> installs in total</span></li>{% endif %}
       {% if author.lastUpdate %}<li>{{ icon("clock") }}<span>Last update <time datetime="{{ author.lastUpdate | isoDate }}"><strong>{{ author.lastUpdate | niceDate }}</strong></time></span></li>{% endif %}
       {% if author.github %}<li>{{ icon("code") }}<span>Plugins on GitHub: <a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer">{{ author.github }}</a></span></li>{% endif %}
     </ul>
