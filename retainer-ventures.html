@@ -128,6 +128,10 @@ input[type="number"]{width:5.5em}
 .main h3.with-icon{display:flex;align-items:center;gap:10px}
 .item-icon{width:32px;height:32px;border-radius:5px;flex:none;background:var(--surface);border:1px solid var(--rule)}
 .assign li{display:flex;align-items:center;gap:8px}
+.job-icon{flex:none;vertical-align:middle}
+h3 .job-icon{margin:-3px 8px 0 0}
+.mrow .job-icon{margin:-2px 5px 0 0}
+#jobChips .chip{display:inline-flex;align-items:center;gap:6px}
 .assign .item-icon{width:24px;height:24px;border-radius:4px}
 .main h3 a:hover{text-decoration:underline}
 .meta{font-size:14px;color:var(--muted);margin:2px 0 6px}
@@ -379,12 +383,14 @@ const STORE_KEY = "xivkit-venture";
 const WORLDS_KEY = "xivkit-worlds";
 
 const JOBS = [
-  { id: "BTN", label: "Botanist", stat: "Gathering" },
-  { id: "MIN", label: "Miner", stat: "Gathering" },
-  { id: "FSH", label: "Fisher", stat: "Gathering" },
-  { id: "COMBAT", label: "Combat", stat: "Item level" }
+  { id: "BTN", label: "Botanist", stat: "Gathering", icon: "062000/062117" },
+  { id: "MIN", label: "Miner", stat: "Gathering", icon: "062000/062116" },
+  { id: "FSH", label: "Fisher", stat: "Gathering", icon: "062000/062118" },
+  { id: "COMBAT", label: "Combat", stat: "Item level", icon: "062000/062583" }
 ];
 const jobMeta = id => JOBS.find(j => j.id === id) || JOBS[0];
+// The game icon for a retainer type. Combat covers every fighting class, so it uses the sword role icon.
+const jobIcon = (id, size = 24) => `<img class="job-icon" src="https://beta.xivapi.com/api/1/asset?path=ui/icon/${jobMeta(id).icon}.tex&format=png" alt="" width="${size}" height="${size}" loading="lazy" onerror="this.style.visibility='hidden'">`;
 
 const DEFAULTS = { job: "BTN", level: 100, stat: "", world: "", sort: "hour", minVel: 1, maxDays: 3, runs: 4, share: 50, profiles: [], selected: "", view: "" };
 const state = Object.assign({}, DEFAULTS, loadSaved(), { shown: PAGE_SIZE });
@@ -523,7 +529,7 @@ function planRowHtml(r, plan) {
   const meta = `${jobMeta(r.job).label}, level ${escapeHtml(r.level)}`;
   if (!plan.list.length) {
     return `<li class="item plan"><div class="cost">&ndash;<small>gil per day</small></div>
-      <div class="main"><h3>${name}</h3><div class="meta">${meta}</div>
+      <div class="main"><h3>${jobIcon(r.job, 28)}${name}</h3><div class="meta">${meta}</div>
       <p class="take">${num(r.stat) == null ? `Add this retainer's ${jobMeta(r.job).stat.toLowerCase()} to plan it.` : "Nothing sellable matches this retainer on your world right now."}</p></div></li>`;
   }
   const lines = plan.list.map(x => `<li>${iconImg(x.v)}<span><strong>${x.runs}&times;</strong> <a href="${UNI(x.v.i)}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.v.n)}</a> <span class="muted">(${x.qty} each, ${gil(x.perRun)} per run)</span></span></li>`).join("");
@@ -531,7 +537,7 @@ function planRowHtml(r, plan) {
   return `<li class="item plan">
     <div class="cost">${gil(plan.day)}<small>gil per day</small></div>
     <div class="main">
-      <h3>${name}</h3>
+      <h3>${jobIcon(r.job, 28)}${name}</h3>
       <div class="meta">${meta}</div>
       <ul class="assign">${lines}</ul>
       ${idle}
@@ -558,6 +564,7 @@ function priceJobPending() {
 function renderRetainerList() {
   $("#retainerList").innerHTML = state.profiles.map(r => `
     <div class="rrow" data-id="${r.id}">
+      ${jobIcon(r.job, 28)}
       <input type="text" class="r-name" value="${escapeHtml(r.name)}" aria-label="Retainer name" maxlength="30">
       <select class="r-job" aria-label="Class">${JOBS.map(j => `<option value="${j.id}"${j.id === r.job ? " selected" : ""}>${j.label}</option>`).join("")}</select>
       <label class="ctl">Lv <input type="number" class="r-level" min="1" max="100" value="${escapeHtml(r.level)}" inputmode="numeric"></label>
@@ -655,7 +662,7 @@ function guideCard(g) {
   const levels = GUIDE_LEVELS.filter(L => mine.some(v => v.l <= L)).map(L => ({ L, d: dayAt(L, baseStat) }));
   const top = levels[levels.length - 1];
   if (!top || top.d <= 0) {
-    return `<section class="gcard"><h3>${g.name}</h3><p class="stat-note">Nothing sellable matches this class on ${escapeHtml(state.world)} right now.</p></section>`;
+    return `<section class="gcard"><h3>${jobIcon(g.job, 32)}${g.name}</h3><p class="stat-note">Nothing sellable matches this class on ${escapeHtml(state.world)} right now.</p></section>`;
   }
   const knee = levels.find(x => x.d >= top.d * 0.9);
 
@@ -687,7 +694,7 @@ function guideCard(g) {
     ? ` Gear above ${gil(baseStat)} ${g.yieldStat.toLowerCase()} can add up to ${gil(best.d - top.d)} gil a day (${Math.round((best.d / top.d - 1) * 100)}%).`
     : "";
   return `<section class="gcard">
-    <h3>${g.name}</h3>
+    <h3>${jobIcon(g.job, 32)}${g.name}</h3>
     <p class="stat-note">${g.note}</p>
     <p class="takeaway">${levelLine}${gearLine}</p>
     <div class="gcols">
@@ -880,7 +887,7 @@ function pickHtml(r, pick, income) {
   const name = escapeHtml(r.name || "Retainer"), stat = jobMeta(r.job).stat.toLowerCase();
   const meta = `${jobMeta(r.job).label}, level ${escapeHtml(r.level)}`;
   if (!pick) {
-    return `<li class="item plan"><div class="cost">&ndash;<small>chance a run</small></div><div class="main"><h3>${name}</h3><div class="meta">${meta}</div>
+    return `<li class="item plan"><div class="cost">&ndash;<small>chance a run</small></div><div class="main"><h3>${jobIcon(r.job, 28)}${name}</h3><div class="meta">${meta}</div>
       <p class="take">Nothing this retainer can run drops a minion you are chasing. Keep it on gil ventures.</p></div></li>`;
   }
   const finds = pick.finds.slice().sort((a, b) => b.rate - a.rate).map(f =>
@@ -892,7 +899,7 @@ function pickHtml(r, pick, income) {
   return `<li class="item plan">
     <div class="cost">${oneIn(pick.rate)}<small>chance a run</small></div>
     <div class="main">
-      <h3>${name}: ${escapeHtml(pick.t.n)}</h3>
+      <h3>${jobIcon(r.job, 28)}${name}: ${escapeHtml(pick.t.n)}</h3>
       <div class="meta">${meta} &middot; 18 hours &middot; ${pick.t.c} venture tokens &middot; ${pct(1 - Math.pow(1 - pick.rate, 30))} within 30 runs${need}</div>
       <ul class="assign">${finds}</ul>
       ${cost}
@@ -904,6 +911,7 @@ function minionRowHtml(row, picked) {
   const { m, have, synced, cheap, price, drops } = row;
   const reach = d => d.t.j === "ANY" || state.profiles.some(r => canRun(r, d.t));
   const best = drops.find(reach) || drops[0];
+  const typeIcon = d => d.t.j === "ANY" ? "" : jobIcon(d.t.j, 18);
   const who = d => d.t.j === "ANY" ? "any retainer" : `${jobMeta(d.t.j).label.toLowerCase()}, level ${d.t.l}`;
   const tag = have ? ["v-quick", "Have it"] : cheap ? ["v-steady", "Just buy it"] : picked.has(m.id) ? ["v-quick", "Chasing"]
     : state.profiles.length && !drops.some(reach) ? ["v-slow", "Out of reach"] : ["v-none", "Not on a pick"];
@@ -912,8 +920,8 @@ function minionRowHtml(row, picked) {
     <input type="checkbox" aria-label="I have ${escapeHtml(m.n)}"${have ? " checked" : ""}${synced ? ' disabled title="From your Lodestone character"' : ""}>
     ${minionIcon(m)}
     <div class="mname"><strong>${escapeHtml(m.n)}</strong> <span class="tag ${tag[0]}">${tag[1]}</span>
-      <details><summary>${escapeHtml(best.t.n)} <span class="muted">(${who(best)}, about ${oneIn(best.rate)})</span></summary>
-        <table class="gtable"><thead><tr><th>Venture</th><th>About</th><th>Drops seen</th></tr></thead><tbody>${drops.map(d => `<tr><td>${escapeHtml(d.t.n)} <span class="muted">${who(d)}</span></td><td>${oneIn(d.rate)}</td><td>${gil(d.hits)} in ${gil(d.t.runs)}</td></tr>`).join("")}</tbody></table>
+      <details><summary>${typeIcon(best)}${escapeHtml(best.t.n)} <span class="muted">(${who(best)}, about ${oneIn(best.rate)})</span></summary>
+        <table class="gtable"><thead><tr><th>Venture</th><th>About</th><th>Drops seen</th></tr></thead><tbody>${drops.map(d => `<tr><td>${typeIcon(d)}${escapeHtml(d.t.n)} <span class="muted">${who(d)}</span></td><td>${oneIn(d.rate)}</td><td>${gil(d.hits)} in ${gil(d.t.runs)}</td></tr>`).join("")}</tbody></table>
         ${m.o.length ? `<p class="muted">Also from: ${m.o.map(escapeHtml).join("; ")}</p>` : ""}
       </details>
     </div>
@@ -1177,7 +1185,7 @@ $("#retainerList").addEventListener("click", e => {
 });
 
 // ---- Explore view
-$("#jobChips").innerHTML = JOBS.map(j => `<button type="button" class="chip" data-job="${j.id}" aria-pressed="false">${j.label}</button>`).join("");
+$("#jobChips").innerHTML = JOBS.map(j => `<button type="button" class="chip" data-job="${j.id}" aria-pressed="false">${jobIcon(j.id, 20)}${j.label}</button>`).join("");
 $("#jobChips").addEventListener("click", e => {
   const b = e.target.closest(".chip");
   if (!b) return;
