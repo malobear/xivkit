@@ -75,7 +75,7 @@
     { "id": "playersync", "name": "PlayerSync", "site": "https://playersync.io/", "url": "https://playersync.io/download/plugin/repo.json" },
     { "id": "loporrit", "name": "Loporrit Sync", "site": "https://github.com/loporrit/LoporritSync", "url": "https://plugin.lop-sync.com/repo.json" },
     { "id": "laci", "name": "Laci Synchroni", "site": "https://github.com/LaciSynchroni/repo", "url": "https://raw.githubusercontent.com/LaciSynchroni/repo/main/plogonmaster.json" },
-    { "id": "sphene", "name": "Sphene", "site": "https://github.com/SpheneDev/repo", "url": "https://raw.githubusercontent.com/SpheneDev/repo/main/plogonmaster.json" },
+    { "id": "sphene", "name": "Sphene", "site": "https://github.com/SpheneDev/repo", "url": "https://raw.githubusercontent.com/SpheneDev/repo/main/plogonmaster.json", "exclude": ["VenuePlus"] },
     { "id": "snowcloak", "name": "Snowcloak", "site": "https://git.snowcloak-sync.com/Eauldane/SnowcloakClient", "url": "https://git.snowcloak-sync.com/Eauldane/SnowcloakClient/raw/branch/main/repo.json" },
     { "id": "mingi", "name": "Mingi Synchronos", "site": "https://github.com/ghosy27/Mingi-Synchronos-repo", "url": "https://raw.githubusercontent.com/ghosy27/Mingi-Synchronos-repo/main/plogonmaster.json" },
     { "id": "kyuwu-mountify", "name": "Choco (Mountify)", "site": "https://github.com/Kyuwu/Mountify", "url": "https://raw.githubusercontent.com/Kyuwu/Mountify/main/repo.json" },
