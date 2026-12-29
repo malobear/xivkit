@@ -1,5 +1,5 @@
 // Writes the "Updated for patch X · date" line into each guide, and keeps dateModified in the
-// page's top-level JSON-LD in step. The data lives in guide-meta.json:
+// page's top-level JSON-LD in step. The data lives in data/guide-meta.json:
 //
 //   { "<page slug>": { "patch": "7.57" | null, "updated": "YYYY-MM-DD", "ended": true? } }
 //
@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url";
 const root = (p) => fileURLToPath(new URL("../" + p, import.meta.url));
 const START = "<!-- guide-updated:start -->";
 const END = "<!-- guide-updated:end -->";
-const CSS = '<link rel="stylesheet" href="guide-updated.css">';
+const CSS = '<link rel="stylesheet" href="css/guide-updated.css">';
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 // Insert after the first line matching this, on first run (the lede under each page's H1).
@@ -36,7 +36,7 @@ const AFTER = {
   "inventory-decluttering": /^<p>Staring at a full bag\?.*<\/p>$/m,
 };
 
-const meta = JSON.parse(await readFile(root("guide-meta.json"), "utf8"));
+const meta = JSON.parse(await readFile(root("data/guide-meta.json"), "utf8"));
 let changed = 0;
 for (const [slug, m] of Object.entries(meta)) {
   const file = `${slug}.html`;

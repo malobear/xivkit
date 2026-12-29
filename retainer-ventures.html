@@ -24,7 +24,7 @@
 <meta property="og:title" content="FFXIV Retainer Ventures: Best Ones for Gil | XIVKit">
 <meta property="og:description" content="Rank every retainer venture by what it earns on the market board for your retainer's class, level, and stats, using live prices and sales speed.">
 <meta property="og:url" content="https://xivkit.com/retainer-ventures.html">
-<meta property="og:image" content="https://xivkit.com/og-retainer-ventures.png">
+<meta property="og:image" content="https://xivkit.com/img/og/og-retainer-ventures.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Retainer Ventures: What to Send Them For">
@@ -32,7 +32,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="FFXIV Retainer Ventures: Best Ones for Gil | XIVKit">
 <meta name="twitter:description" content="Rank every retainer venture by what it earns on the market board for your retainer's class, level, and stats, using live prices and sales speed.">
-<meta name="twitter:image" content="https://xivkit.com/og-retainer-ventures.png">
+<meta name="twitter:image" content="https://xivkit.com/img/og/og-retainer-ventures.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -178,10 +178,10 @@ footer li{margin:5px 0}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-<link rel="stylesheet" href="brand.css">
-<link rel="stylesheet" href="brand-guide-vars.css">
-<link rel="stylesheet" href="related-guides.css">
-<link rel="stylesheet" href="guide-updated.css">
+<link rel="stylesheet" href="css/brand.css">
+<link rel="stylesheet" href="css/brand-guide-vars.css">
+<link rel="stylesheet" href="css/related-guides.css">
+<link rel="stylesheet" href="css/guide-updated.css">
 </head>
 <body>
 <div class="wrap">
@@ -853,11 +853,11 @@ $("#refreshPrices").addEventListener("click", async () => {
 
 loadWorlds();
 // Example prices for the guide tab. Optional: without them the tab waits for the visitor's own world.
-const snapshotLoad = fetch("guide-snapshot.json")
+const snapshotLoad = fetch("data/guide-snapshot.json")
   .then(r => r.ok ? r.json() : null)
   .then(d => { if (d && d.p) snapshot = { world: d.world, generated: d.generated, p: new Map(Object.entries(d.p).map(([id, x]) => [Number(id), { price: x[0], perDay: x[1] }])) }; })
   .catch(() => {});
-fetch("ventures.json")
+fetch("data/ventures.json")
   .then(r => { if (!r.ok) throw new Error("ventures"); return r.json(); })
   .then(async d => { ventures = d.ventures; await snapshotLoad; render(); loadPrices(); })
   .catch(() => setNotice("Could not load the venture list. Reload the page to try again.", true));
@@ -872,7 +872,7 @@ render();
   "name": "FFXIV Retainer Ventures: Best Ones for Gil",
   "description": "Rank every FFXIV retainer venture by what it earns on the market board for your retainer's class, level, and stats, using live Universalis prices and sales speed.",
   "url": "https://xivkit.com/retainer-ventures.html",
-  "image": "https://xivkit.com/og-retainer-ventures.png",
+  "image": "https://xivkit.com/img/og/og-retainer-ventures.png",
   "inLanguage": "en",
   "isPartOf": {
     "@type": "WebSite",

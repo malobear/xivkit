@@ -66,7 +66,7 @@ The list pages and redirects:
 
 Guides are standalone pages hosted on the site and listed under "Curated Guides" on
 the home page: `jump-puzzle-macros.html`, `second-hunt-for-astronomy.html`, `hunt-for-astronomy.html`, `keybound-brawler.html`, `fanfest-bingo.html`, `trade-in-mounts.html`,
-`inventory-decluttering.html`, `retainer-ventures.html`, `ffxiv-mods.html` (English only for now), and `treasure-maps.html`. `treasure-maps.html` keeps its map list (item ids, levels, grades, portals) in `MAPS` at the top of its script and fetches prices live from Universalis; when a new party map comes out, add it there and to `ICON_PATHS`, and add its level to `LEVELS` if it is a new one. `msq-tracker.html` and `crafted-gear.html` are hosted tools listed in the same place. `crafted-gear.html` reads `crafted-gear.json`, written by `pnpm crafted-gear` (`scripts/crafted-gear.mjs`); it covers the combat set (Courtly Lover) and the crafter and gatherer set (Crested armor, Gold Thumb's tools). When a new crafted set comes out, update its entry in `SETS` at the top of that script (English name prefixes, item level, and the set name in each language), re-run it, then run `pnpm i18n`.
+`inventory-decluttering.html`, `retainer-ventures.html`, `ffxiv-mods.html` (English only for now), and `treasure-maps.html`. `treasure-maps.html` keeps its map list (item ids, levels, grades, portals) in `MAPS` at the top of its script and fetches prices live from Universalis; when a new party map comes out, add it there and to `ICON_PATHS`, and add its level to `LEVELS` if it is a new one. `msq-tracker.html` and `crafted-gear.html` are hosted tools listed in the same place. `crafted-gear.html` reads `data/crafted-gear.json`, written by `pnpm crafted-gear` (`scripts/crafted-gear.mjs`); it covers the combat set (Courtly Lover) and the crafter and gatherer set (Crested armor, Gold Thumb's tools). When a new crafted set comes out, update its entry in `SETS` at the top of that script (English name prefixes, item level, and the set name in each language), re-run it, then run `pnpm i18n`.
 
 All pages share the branding: titles read `Page name | XIVKit` (the home page is
 `FFXIV Tools, Calculators & Guides | XIVKit`), `og:site_name` is `XIVKit`, and URLs use
@@ -104,7 +104,7 @@ sync with what's on the page, and you never need to touch it by hand.
 
 ### Translations
 
-The site is localized into English, Japanese, German, and French via `i18n.js` and
+The site is localized into English, Japanese, German, and French via `js/i18n.js` and
 the `i18n/*.json` files. Item **names** stay in English/original form in every
 language (they're mostly brand names); only descriptions, tags, and UI chrome are
 translated. When you add a new `<li>`, also add its description under a unique slug
@@ -118,7 +118,7 @@ so the site never breaks, it just shows English for that one entry until transla
 Pages that are fully translated also get a pre-rendered copy per language, so search
 engines can index them (see `docs/adr/0001-indexable-translations.md`). Each copy has the
 translated text in its static HTML, its own `lang`, canonical, title, and description,
-and hreflang links tying the languages together. `i18n.js` still runs on top for the
+and hreflang links tying the languages together. `js/i18n.js` still runs on top for the
 parts pages build at runtime, and the language bar switches between the copies.
 
 ```
@@ -132,7 +132,7 @@ pnpm i18n:check   # fail if any of that is out of date (also runs in CI on push)
   and the tag filter pills into the page HTML so the list doesn't jump down after load
   (layout shift). Run it after changing an item's tags too. If you forget, the page
   script still adds missing pills, it just shifts a little. On phones the tag pills fold
-  behind a "Tags" toggle. The same script stamps `i18n.js?v=<hash>` on every
+  behind a "Tags" toggle. The same script stamps `js/i18n.js?v=<hash>` on every
   page, and the translations load with that version, so a cached old script or JSON is
   never mixed with a newer page after a deploy.
 - **To opt a page in,** add it to `PAGES` at the top of `scripts/i18n-build.mjs` and add
@@ -250,12 +250,12 @@ branch = `main`, folder = `/ (root)`. Save, then the site will start working. Cu
 ## Look and feel
 
 The brand is a wordmark, `XIV` in ink and `KIT` in red, set in Cinzel, with two themes:
-Noir (dark, the default) and Silk (light, via `prefers-color-scheme`). `brand.css` holds the shared palette, fonts and wordmark and loads after each page's own
+Noir (dark, the default) and Silk (light, via `prefers-color-scheme`). `css/brand.css` holds the shared palette, fonts and wordmark and loads after each page's own
 inline styles. The two directory pages (home, jump puzzle
-macros) also load `brand-directory.css` (section labels, cards, pills, nav), and the
-inventory decluttering guide loads `brand-guide.css`. To change a colour or font, edit
-`brand.css`. The two hunt for astronomy guides and the trade-in mounts guide keep their own variable
-names and load `brand-guide-vars.css`, which maps them onto the brand palette. Fonts come from Google Fonts: Cinzel (wordmark only), Instrument Sans
+macros) also load `css/brand-directory.css` (section labels, cards, pills, nav), and the
+inventory decluttering guide loads `css/brand-guide.css`. To change a colour or font, edit
+`css/brand.css`. The two hunt for astronomy guides and the trade-in mounts guide keep their own variable
+names and load `css/brand-guide-vars.css`, which maps them onto the brand palette. Fonts come from Google Fonts: Cinzel (wordmark only), Instrument Sans
 and JetBrains Mono. `favicon.svg` is the XIV letters with a red rule, converted to
 outlines, so it needs no font.
 
@@ -266,20 +266,20 @@ outlines, so it needs no font.
 - Every page carries the same Google tag (gtag.js) snippet near the top of `<head>`.
   To change the analytics property, replace the `G-...` ID in all pages.
 - The Organization JSON-LD on the home page points at `logo.png` (512x512 render of `favicon.svg`).
-- Each page's link preview is a 1200x630 `og-*.png` in the repo root (dark card with
+- Each page's link preview is a 1200x630 `og-*.png` in `img/og/` (dark card with
   the XIVKIT wordmark, page title, short description, tags, and `xivkit.com`). They are
   generated by `scripts/og.mjs` (fonts are embedded from `scripts/fonts/`, all SIL Open Font License): edit the `CARDS` list there, then run
   `pnpm install`, `pnpm exec playwright install chromium` (first time only), and
   `pnpm og` (all cards) or `pnpm og plugins` (just one). Commit the updated PNGs.
 - The region setting is stored in `localStorage` as `xivkit-region` (older keys are
-  migrated automatically by `market-region.js`).
+  migrated automatically by `js/market-region.js`).
 
 ### Retainer ventures data
 
 `retainer-ventures.html` reads two generated files. After a patch that adds ventures, run
-`pnpm ventures` to rebuild `ventures.json` (venture list, yields, stat breakpoints, and item
+`pnpm ventures` to rebuild `data/ventures.json` (venture list, yields, stat breakpoints, and item
 icon paths, all from XIVAPI). The "Leveling and gear" tab shows example prices from
-`guide-snapshot.json` until the visitor's own world has loaded, then swaps to live prices.
+`data/guide-snapshot.json` until the visitor's own world has loaded, then swaps to live prices.
 Refresh the snapshot now and then with `pnpm snapshot` (Excalibur) or
 `pnpm snapshot <world>`, and commit it: the file carries its own date, which the page shows.
 
@@ -304,14 +304,14 @@ The dates come from a 2014 forum guide, so spot-check a few in character creatio
 
 ### MSQ tracker data
 
-`msq-tracker.html` reads `msq.json`. After a patch that adds Main Scenario Quests, run
-`pnpm msq` to rebuild it from XIVAPI, then bump the page's entry in `guide-meta.json` and run
+`msq-tracker.html` reads `data/msq.json`. After a patch that adds Main Scenario Quests, run
+`pnpm msq` to rebuild it from XIVAPI, then bump the page's entry in `data/guide-meta.json` and run
 `pnpm updated`. The script pulls the Main Scenario Quest journal categories, orders them by
 prerequisite, keeps the three starting cities' opening quests apart (a `c` bitmask on each
 quest), and collapses true alternatives (the per-Grand-Company quests) into one entry. Quest
 banners come from the game's own journal icons (`i`) on XIVAPI. A player's place lives in the
 page link as `#/<expansion>/<quest>`, so renaming a quest slug breaks old links; the script
-fails rather than writing a duplicate slug. See `msq-tracker-plan.md` for how it was built.
-`msq-core.js` is the shared layer (saved progress, routes, link format, search) used by both
+fails rather than writing a duplicate slug. See `docs/msq-tracker-plan.md` for how it was built.
+`js/msq-core.js` is the shared layer (saved progress, routes, link format, search) used by both
 `msq-tracker.html` and the MSQ planner in `get-ready-for-evercold.html`; change the link or save
 format there, not in either page.

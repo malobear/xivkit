@@ -1,4 +1,4 @@
-// Regenerates crafted-gear.json, the item list behind crafted-gear.html.
+// Regenerates data/crafted-gear.json, the item list behind crafted-gear.html.
 //
 //   pnpm crafted-gear
 //
@@ -37,7 +37,7 @@ const SETS = {
   },
 };
 
-const OUT = fileURLToPath(new URL("../crafted-gear.json", import.meta.url));
+const OUT = fileURLToPath(new URL("../data/crafted-gear.json", import.meta.url));
 const API = "https://v2.xivapi.com/api";
 const NAME_FIELDS = ["Name", "Name@lang(ja)", "Name@lang(de)", "Name@lang(fr)"];
 const namesOf = f => NAME_FIELDS.map(k => f[k] || f.Name || "");
@@ -124,4 +124,4 @@ for (const job of jobs) {
 
 const sets = Object.fromEntries(Object.entries(SETS).map(([k, s]) => [k, { name: s.names, ilvl: s.ilvl }]));
 await writeFile(OUT, JSON.stringify({ generated: new Date().toISOString().slice(0, 10), sets, jobs, items }));
-console.log(`Wrote ${items.length} items for ${jobs.length} jobs to crafted-gear.json`);
+console.log(`Wrote ${items.length} items for ${jobs.length} jobs to data/crafted-gear.json`);

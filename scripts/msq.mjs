@@ -1,4 +1,4 @@
-// Regenerates msq.json, the Main Scenario Quest order behind the MSQ tracker.
+// Regenerates data/msq.json, the Main Scenario Quest order behind the MSQ tracker.
 //
 //   pnpm msq
 //
@@ -20,7 +20,7 @@
 import { writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
-const OUT = fileURLToPath(new URL("../msq.json", import.meta.url));
+const OUT = fileURLToPath(new URL("../data/msq.json", import.meta.url));
 const BASE = "https://beta.xivapi.com/api/1/sheet";
 const PAGE = 500;
 
@@ -199,7 +199,7 @@ await writeFile(
 );
 
 const perCity = [0, 1, 2].map((c) => out.filter((q) => ((q.c ?? 7) >> c) & 1).length);
-console.log(`Wrote ${out.length} quests to msq.json (per city: ${perCity.join(", ")}).`);
+console.log(`Wrote ${out.length} quests to data/msq.json (per city: ${perCity.join(", ")}).`);
 SEGMENTS.forEach(([, id], i) => {
   console.log(id.padEnd(16), out.filter((q) => q.g === i && q.c === undefined).length);
 });

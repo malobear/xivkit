@@ -1,4 +1,4 @@
-// Regenerates ventures.json, the retainer venture table behind retainer-ventures.html.
+// Regenerates data/ventures.json, the retainer venture table behind retainer-ventures.html.
 //
 //   pnpm ventures
 //
@@ -10,7 +10,7 @@
 import { writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
-const OUT = fileURLToPath(new URL("../ventures.json", import.meta.url));
+const OUT = fileURLToPath(new URL("../data/ventures.json", import.meta.url));
 const BASE = "https://v2.xivapi.com/api/sheet/RetainerTask";
 const PAGE = 200;
 
@@ -68,4 +68,4 @@ for (const r of rows) {
 
 ventures.sort((a, b) => a.j.localeCompare(b.j) || a.l - b.l || a.i - b.i);
 await writeFile(OUT, JSON.stringify({ generated: new Date().toISOString().slice(0, 10), ventures }));
-console.log(`Wrote ${ventures.length} ventures to ventures.json`);
+console.log(`Wrote ${ventures.length} ventures to data/ventures.json`);

@@ -21,7 +21,7 @@ comma, colon, or parentheses instead, whatever reads most naturally for the sent
 
 ## Translations
 
-The site is localized into English, Japanese, German, and French (see `i18n.js` and
+The site is localized into English, Japanese, German, and French (see `js/i18n.js` and
 `i18n/*.json`, and the "Translations" section of README.md for the mechanics). When
 adding a new tool `<li>` to `index.html` or `plugins.html`, add its
 description to `i18n/en.json`'s `items` object under a unique slug and set

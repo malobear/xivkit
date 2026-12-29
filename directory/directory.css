@@ -1,4 +1,4 @@
-/* Plugin directory styles. Uses the shared tokens from /brand.css (Noir and Silk). */
+/* Plugin directory styles. Uses the shared tokens from /css/brand.css (Noir and Silk). */
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;font-size:17px;line-height:1.55}

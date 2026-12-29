@@ -56,16 +56,16 @@ function tagBar(html) {
 // run old script or translations against new HTML (duplicate language buttons, raw tag keys).
 // Pages load i18n.js?v=<hash of both>, and i18n.js passes the same version to the JSON.
 const VERSION = crypto.createHash("sha1")
-  .update(fs.readFileSync(path.join(ROOT, "i18n.js")))
+  .update(fs.readFileSync(path.join(ROOT, "js/i18n.js")))
   .update(fs.readdirSync(path.join(ROOT, "i18n")).sort().map((f) => fs.readFileSync(path.join(ROOT, "i18n", f), "utf8")).join("\n"))
   .digest("hex").slice(0, 8);
-const stampVersion = (html) => html.replace(/src="i18n\.js(?:\?v=[^"]*)?"/g, `src="i18n.js?v=${VERSION}"`);
+const stampVersion = (html) => html.replace(/src="js\/i18n\.js(?:\?v=[^"]*)?"/g, `src="js/i18n.js?v=${VERSION}"`);
 
 const stale = [];
 for (const file of fs.readdirSync(ROOT).filter((f) => f.endsWith(".html"))) {
   const full = path.join(ROOT, file);
   const before = fs.readFileSync(full, "utf8");
-  if (!before.includes('<div id="lang-bar">') && !before.includes('<div id="tag-bar">') && !before.includes('src="i18n.js')) continue;
+  if (!before.includes('<div id="lang-bar">') && !before.includes('<div id="tag-bar">') && !before.includes('src="js/i18n.js')) continue;
   const after = stampVersion(tagBar(langBar(before)));
   if (after === before) continue;
   stale.push(file);

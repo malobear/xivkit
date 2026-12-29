@@ -33,7 +33,7 @@
 <meta property="og:description" content="Wähle einen Job und sieh den günstigsten HQ-Preis am Marktbrett für jedes Teil seiner hergestellten Ausrüstung, live von Universalis: das Hofliebhaber-Set (Gegenstandsstufe 770) für Kampfjobs, Pfauen-Ausrüstung und Goldhand-Werkzeuge für Handwerker und Sammler, angeordnet wie das Charakterfenster im Spiel.">
 <meta property="og:url" content="https://xivkit.com/de/crafted-gear.html">
 <meta content="de_DE" property="og:locale">
-<meta property="og:image" content="https://xivkit.com/og-crafted-gear.png">
+<meta property="og:image" content="https://xivkit.com/img/og/og-crafted-gear.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Crafted gear shopping list: the cheapest price for each slot">
@@ -41,7 +41,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="FFXIV hergestellte Ausrüstung: Preise für das Hofliebhaber-Set nach Job | XIVKit">
 <meta name="twitter:description" content="Wähle einen Job und sieh den günstigsten HQ-Preis am Marktbrett für jedes Teil seiner hergestellten Ausrüstung, live von Universalis: das Hofliebhaber-Set (Gegenstandsstufe 770) für Kampfjobs, Pfauen-Ausrüstung und Goldhand-Werkzeuge für Handwerker und Sammler, angeordnet wie das Charakterfenster im Spiel.">
-<meta name="twitter:image" content="https://xivkit.com/og-crafted-gear.png">
+<meta name="twitter:image" content="https://xivkit.com/img/og/og-crafted-gear.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
@@ -161,8 +161,8 @@ footer li{margin:5px 0}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-<link rel="stylesheet" href="brand.css">
-<link rel="stylesheet" href="guide-updated.css">
+<link rel="stylesheet" href="css/brand.css">
+<link rel="stylesheet" href="css/guide-updated.css">
 </head>
 <body>
 <div class="wrap">
@@ -234,11 +234,11 @@ footer li{margin:5px 0}
 </footer>
 </div>
 
-<script src="market-region.js"></script>
+<script src="js/market-region.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/i18next@26.4.0/dist/umd/i18next.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/i18next-http-backend@4.0.1/i18nextHttpBackend.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/i18next-browser-languagedetector@8.2.1/dist/umd/i18nextBrowserLanguageDetector.min.js"></script>
-<script src="i18n.js?v=9bb60842"></script>
+<script src="js/i18n.js?v=9bb60842"></script>
 <script>
 (function () {
 const $ = s => document.querySelector(s);
@@ -505,7 +505,7 @@ if ($("#region").value !== state.region) { state.region = "North-America"; $("#r
 async function start() {
   if (!data) {
     try {
-      data = await (await fetch("crafted-gear.json")).json();
+      data = await (await fetch("data/crafted-gear.json")).json();
     } catch (e) {
       $("#status").className = "status err";
       $("#status").textContent = t("cg.dataFail");
@@ -532,7 +532,7 @@ i18next.on("languageChanged", () => { if (data) render(); });
   "name": "FFXIV Crafted Gear Prices: Courtly Lover Set by Job",
   "description": "Pick a job and see the cheapest HQ market board price for every piece of its crafted gear, live from Universalis: the item level 770 Courtly Lover set for combat jobs, and Crested gear with Gold Thumb's tools for crafters and gatherers, laid out like the in-game Character window.",
   "url": "https://xivkit.com/crafted-gear.html",
-  "image": "https://xivkit.com/og-crafted-gear.png",
+  "image": "https://xivkit.com/img/og/og-crafted-gear.png",
   "applicationCategory": "GameApplication",
   "operatingSystem": "Any",
   "inLanguage": "de",

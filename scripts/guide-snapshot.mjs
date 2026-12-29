@@ -1,4 +1,4 @@
-// Regenerates guide-snapshot.json, the example prices behind the "Leveling and gear" tab on
+// Regenerates data/guide-snapshot.json, the example prices behind the "Leveling and gear" tab on
 // retainer-ventures.html. The tab shows these straight away and swaps in live prices once the
 // visitor's own world has loaded.
 //
@@ -12,8 +12,8 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
 const world = process.argv[2] || "Excalibur";
-const SRC = fileURLToPath(new URL("../ventures.json", import.meta.url));
-const OUT = fileURLToPath(new URL("../guide-snapshot.json", import.meta.url));
+const SRC = fileURLToPath(new URL("../data/ventures.json", import.meta.url));
+const OUT = fileURLToPath(new URL("../data/guide-snapshot.json", import.meta.url));
 const { ventures } = JSON.parse(await readFile(SRC, "utf8"));
 const ids = [...new Set(ventures.map((v) => v.i))];
 
@@ -39,4 +39,4 @@ for (let i = 0; i < ids.length; i += 100) {
   }
 }
 await writeFile(OUT, JSON.stringify({ world, generated: new Date().toISOString().slice(0, 10), p }));
-console.log(`Wrote ${Object.keys(p).length} of ${ids.length} prices for ${world} to guide-snapshot.json`);
+console.log(`Wrote ${Object.keys(p).length} of ${ids.length} prices for ${world} to data/guide-snapshot.json`);

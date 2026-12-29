@@ -1,4 +1,4 @@
-// Regenerates the 1200x630 link-preview cards (og-*.png) in the repo root.
+// Regenerates the 1200x630 link-preview cards (img/og/og-*.png).
 //
 //   pnpm install
 //   pnpm exec playwright install chromium   (first time only)
@@ -12,7 +12,7 @@ import { chromium } from "playwright";
 import { fileURLToPath } from "node:url";
 import { readFileSync } from "node:fs";
 
-const OUT_DIR = fileURLToPath(new URL("..", import.meta.url));
+const OUT_DIR = fileURLToPath(new URL("../img/og/", import.meta.url));
 const DOMAIN = "xivkit.com";
 
 // name -> og-<name>.png. The "XIVKit" title on the home card is set as the big wordmark; other cards carry a small one top left.

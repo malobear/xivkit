@@ -101,7 +101,7 @@
   var dataPromise = null;
   function loadData(url) {
     if (!dataPromise) {
-      dataPromise = fetch(url || "msq.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+      dataPromise = fetch(url || "data/msq.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
       dataPromise.catch(function () { dataPromise = null; });
     }
     return dataPromise;
