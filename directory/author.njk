@@ -6,8 +6,8 @@ pagination:
   alias: author
 permalink: "/author/{{ author.slug }}/index.html"
 eleventyComputed:
-  pageTitle: "{{ author.name }}: {{ author.count }} FFXIV Dalamud plugins | XIVKit"
-  pageDescription: "{{ author.count }} Dalamud plugins by {{ author.name }}{% set ps = plugins | bySlugs(author.plugins) %}: {% for p in ps | slice2(3) %}{{ p.name }}{{ ', ' if not loop.last }}{% endfor %}{% if author.count > 3 %} and more{% endif %}. Install steps, install counts and chat commands for each."
+  pageTitle: "{{ author.name | safe }}: {{ author.count }} FFXIV Dalamud plugins | XIVKit"
+  pageDescription: "{{ author.count }} Dalamud plugins by {{ author.name | safe }}{% set ps = plugins | bySlugs(author.plugins) %}: {% for p in ps | slice2(3) %}{{ p.name | safe }}{{ ', ' if not loop.last }}{% endfor %}{% if author.count > 3 %} and more{% endif %}. Install steps, install counts and chat commands for each."
   canonicalPath: "author/{{ author.slug }}/"
   isIndex: false
 ---
