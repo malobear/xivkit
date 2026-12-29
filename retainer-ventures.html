@@ -149,6 +149,16 @@ h3 .job-icon{margin:-3px 8px 0 0}
 .controls.inner{position:static;border-bottom:none;padding:14px 0 6px}
 input[type="text"]{font:14px var(--body);background:var(--surface);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:4px 8px;width:11em}
 .retainers{margin:6px 0 0}
+.rslim{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 0 10px;border-bottom:1px solid var(--rule)}
+.rslim[hidden]{display:none}
+.rpills{display:contents}
+.rpill{display:inline-flex;align-items:center;gap:7px;max-width:100%;font:14px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:999px;padding:4px 12px 4px 5px;cursor:pointer}
+.rpill:hover{border-color:var(--border-strong)}
+.rpill b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rpill span{color:var(--muted);font-size:13px;white-space:nowrap}
+.rpill .todo{color:var(--rose)}
+#editRetainers{margin-left:auto}
+@media (max-width:520px){.rpill span:not(.todo){display:none}}
 .rrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 0;border-bottom:1px solid var(--rule)}
 .link-btn{font:13px var(--body);background:none;border:none;color:var(--cyan);padding:2px 0;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .link-btn.r-del{color:var(--rose)}
@@ -247,11 +257,16 @@ footer li{margin:5px 0}
   <p class="price-progress" id="priceProgress" role="status" aria-live="polite" hidden></p>
   <p class="notice" id="notice" role="status" hidden></p>
 
+  <div class="rslim" id="retainerSlim" role="group" aria-label="Your retainers" hidden>
+    <div class="rpills" id="retainerPills"></div>
+    <button type="button" class="chip" id="editRetainers" aria-expanded="false" aria-controls="retainerEditor">Edit retainers</button>
+  </div>
   <div id="retainerEditor">
     <div class="retainers" id="retainerList" aria-label="Your retainers"></div>
     <div class="rbar">
       <button type="button" class="chip" id="addRetainer">Add retainer</button>
       <button type="button" class="chip" id="addSet" hidden>Add one of each type</button>
+      <button type="button" class="chip" id="doneRetainers" hidden>Done</button>
       <label class="ctl" title="How many ventures you send each retainer on per day. A retainer you only check a few times a day does not run 24.">Ventures per retainer per day
         <input type="number" id="runs" min="1" max="24" step="1" inputmode="numeric">
       </label>
@@ -396,7 +411,7 @@ const DEFAULTS = { job: "BTN", level: 100, stat: "", world: "", sort: "hour", mi
 const state = Object.assign({}, DEFAULTS, loadSaved(), { shown: PAGE_SIZE });
 if (!Array.isArray(state.profiles)) state.profiles = [];
 if (location.hash === "#minions") state.view = "minions";   // so other pages can link straight to the tab
-if (!["plan", "minions", "explore", "guide"].includes(state.view)) state.view = state.profiles.length ? "plan" : "explore";
+if (!["plan", "minions", "explore", "guide"].includes(state.view)) state.view = "plan";
 
 let ventures = null;
 const prices = new Map();   // "world:itemId" -> { price, avg, listing, perDay } | { none: true }
@@ -418,6 +433,15 @@ const escapeHtml = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<":
 const gil = n => Math.round(n).toLocaleString("en-US");
 const num = v => { const n = parseFloat(v); return Number.isFinite(n) ? n : null; };
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+
+// The retainer editor folds down to one pill per retainer. It starts open until one is filled in.
+const isReady = r => num(r.level) != null && num(r.stat) != null;
+const missingFor = r => [num(r.level) == null && "level", num(r.stat) == null && jobMeta(r.job).stat.toLowerCase()].filter(Boolean).join(" and ");
+let editorOpen = !state.profiles.some(isReady);
+let editorAuto = editorOpen;   // open by itself, so it can fold by itself once the tool is in use
+function foldEditor() {
+  if (editorOpen && state.profiles.length && state.profiles.every(isReady)) editorOpen = editorAuto = false;
+}
 
 // The retainer the Explore view edits: a saved one if picked, else the scratch settings.
 function cur() {
@@ -530,7 +554,7 @@ function planRowHtml(r, plan) {
   if (!plan.list.length) {
     return `<li class="item plan"><div class="cost">&ndash;<small>gil per day</small></div>
       <div class="main"><h3>${jobIcon(r.job, 28)}${name}</h3><div class="meta">${meta}</div>
-      <p class="take">${num(r.stat) == null ? `Add this retainer's ${jobMeta(r.job).stat.toLowerCase()} to plan it.` : "Nothing sellable matches this retainer on your world right now."}</p></div></li>`;
+      <p class="take">${!isReady(r) ? `Add this retainer's ${missingFor(r)} to plan it.` : "Nothing sellable matches this retainer on your world right now."}</p></div></li>`;
   }
   const lines = plan.list.map(x => `<li>${iconImg(x.v)}<span><strong>${x.runs}&times;</strong> <a href="${UNI(x.v.i)}" target="_blank" rel="noopener noreferrer">${escapeHtml(x.v.n)}</a> <span class="muted">(${x.qty} each, ${gil(x.perRun)} per run)</span></span></li>`).join("");
   const idle = plan.idle > 0 ? `<p class="take idle">${plan.idle} of this retainer's runs have nothing left that the market can take. Raise the market share, or give it a higher stat or level.</p>` : "";
@@ -562,18 +586,39 @@ function priceJobPending() {
 }
 
 function renderRetainerList() {
-  $("#retainerList").innerHTML = state.profiles.map(r => `
+  // With no retainers yet, one blank row shows how it works. It becomes a retainer once something is typed.
+  const rows = state.profiles.length ? state.profiles : [{ id: "draft", name: "", job: "BTN", level: "", stat: "" }];
+  $("#retainerList").innerHTML = rows.map(r => `
     <div class="rrow" data-id="${r.id}">
       ${jobIcon(r.job, 28)}
-      <input type="text" class="r-name" value="${escapeHtml(r.name)}" aria-label="Retainer name" maxlength="30">
+      <input type="text" class="r-name" value="${escapeHtml(r.name)}" aria-label="Retainer name" placeholder="Retainer name" maxlength="30">
       <select class="r-job" aria-label="Class">${JOBS.map(j => `<option value="${j.id}"${j.id === r.job ? " selected" : ""}>${j.label}</option>`).join("")}</select>
-      <label class="ctl">Lv <input type="number" class="r-level" min="1" max="100" value="${escapeHtml(r.level)}" inputmode="numeric"></label>
+      <label class="ctl">Lv <input type="number" class="r-level" min="1" max="100" placeholder="1-100" value="${escapeHtml(r.level)}" inputmode="numeric"></label>
       <label class="ctl">${jobMeta(r.job).stat} <input type="number" class="r-stat" min="0" value="${escapeHtml(r.stat)}" inputmode="numeric"></label>
-      <button type="button" class="link-btn r-same" title="Copy this retainer's level and stat to every retainer of the same class">Same for all ${jobMeta(r.job).label}s</button>
+      ${r.id === "draft" ? "" : `<button type="button" class="link-btn r-same" title="Copy this retainer's level and stat to every retainer of the same class">Same for all ${jobMeta(r.job).label}s</button>
       <button type="button" class="link-btn r-open" title="Open in Explore to see every venture for this retainer">Explore</button>
       <button type="button" class="link-btn r-dup">Duplicate</button>
-      <button type="button" class="link-btn r-del" aria-label="Remove ${escapeHtml(r.name)}">Remove</button>
+      <button type="button" class="link-btn r-del" aria-label="Remove ${escapeHtml(r.name)}">Remove</button>`}
     </div>`).join("");
+}
+
+function renderEditor(rows) {
+  const has = state.profiles.length > 0, shown = state.view === "plan" || state.view === "minions";
+  const open = editorOpen || !has;
+  $("#retainerEditor").hidden = !shown || !open;
+  $("#retainerSlim").hidden = !shown || open;
+  $("#addSet").hidden = has;
+  $("#addRetainer").hidden = !has;
+  $("#doneRetainers").hidden = !has;
+  if (rows !== false) renderRetainerList();
+  $("#retainerPills").innerHTML = state.profiles.map(r => `<button type="button" class="rpill" data-id="${r.id}" title="Edit ${escapeHtml(r.name || "Retainer")}">${jobIcon(r.job)}<b>${escapeHtml(r.name || "Retainer")}</b>${isReady(r)
+    ? `<span>Lv ${escapeHtml(r.level)} &middot; ${gil(num(r.stat))}</span>` : `<span class="todo">needs ${missingFor(r)}</span>`}</button>`).join("");
+}
+function openEditor(id) {
+  editorOpen = true; editorAuto = false;
+  renderEditor();
+  const row = [...document.querySelectorAll("#retainerList .rrow")].find(x => x.dataset.id === id);
+  (row ? row.querySelector(".r-level") : $("#retainerList .r-name")).focus();
 }
 
 function renderPlan() {
@@ -581,7 +626,7 @@ function renderPlan() {
   const total = $("#planTotal");
   list.innerHTML = ""; total.hidden = true;
   if (!state.profiles.length) {
-    list.innerHTML = `<li class="empty">Add your retainers above and this page will give each one a venture, spread out so they do not undercut each other.</li>`;
+    list.innerHTML = `<li class="empty">Fill in your first retainer above and this page will give each one a venture, spread out so they do not undercut each other.</li>`;
     return;
   }
   if (!state.world) { setNotice("Pick your world to price the ventures."); return; }
@@ -623,14 +668,12 @@ function render(withEditor) {
   document.querySelectorAll(".view-tab").forEach(b => b.setAttribute("aria-selected", b.dataset.view === state.view));
   $("#planView").hidden = state.view !== "plan";
   $("#minionsView").hidden = state.view !== "minions";
-  $("#retainerEditor").hidden = state.view !== "plan" && state.view !== "minions";
   $("#resultsSub").hidden = state.view === "minions";
-  $("#addSet").hidden = state.profiles.length > 0;
+  renderEditor(withEditor);
   $("#exploreView").hidden = state.view !== "explore";
   $("#guideView").hidden = state.view !== "guide";
   $("#maxDaysCtl").hidden = state.view !== "explore";
   if (state.view === "plan" || state.view === "minions") {
-    if (withEditor !== false) renderRetainerList();
     if (state.view === "plan") renderPlan(); else renderMinions();
   } else if (state.view === "guide") {
     renderGuide();
@@ -888,7 +931,7 @@ function pickHtml(r, pick, income) {
   const meta = `${jobMeta(r.job).label}, level ${escapeHtml(r.level)}`;
   if (!pick) {
     return `<li class="item plan"><div class="cost">&ndash;<small>chance a run</small></div><div class="main"><h3>${jobIcon(r.job, 28)}${name}</h3><div class="meta">${meta}</div>
-      <p class="take">Nothing this retainer can run drops a minion you are chasing. Keep it on gil ventures.</p></div></li>`;
+      <p class="take">${num(r.level) == null ? `Add this retainer's ${missingFor(r)} to get a pick.` : "Nothing this retainer can run drops a minion you are chasing. Keep it on gil ventures."}</p></div></li>`;
   }
   const finds = pick.finds.slice().sort((a, b) => b.rate - a.rate).map(f =>
     `<li>${minionIcon(f.row.m)}<span>${escapeHtml(f.row.m.n)} <span class="muted">(${oneIn(f.rate)}${f.row.price && f.row.price.price ? `, sells for ${gil(f.row.price.price)}` : ""})</span></span></li>`).join("");
@@ -954,7 +997,7 @@ function renderMinions() {
     sum.innerHTML = `<strong>${pct(1 - none(7))}</strong> chance of a minion you need within a week, <strong>${pct(1 - none(30))}</strong> within a month <span class="muted">(${active.length} retainer${active.length > 1 ? "s" : ""}, one run a day each)</span>` +
       (known.length && buy > 0 ? `<br><span class="muted">Chasing them gives up about ${gil(lost)} gil a day. Buying the ${chase.length} you are chasing costs ${gil(buy)} in all${lost > 0 ? `, about ${gil(Math.max(1, Math.ceil(buy / lost)))} day${Math.ceil(buy / lost) > 1 ? "s" : ""} of that income` : ""}.</span>` : "");
   }
-  list.innerHTML = !state.profiles.length ? `<li class="empty">Add your retainers above and each one gets an exploration to run.</li>`
+  list.innerHTML = !state.profiles.length ? `<li class="empty">Fill in your first retainer above and each one gets an exploration to run.</li>`
     : !missing.length ? `<li class="empty">You have every minion that ventures can drop.</li>`
     : !chase.length ? `<li class="empty">Everything you are missing is cheap enough to buy. Lower the "just buy" price to chase it anyway.</li>`
     : state.profiles.map((r, i) => pickHtml(r, picks[i], income[i])).join("");
@@ -1146,8 +1189,30 @@ const rowOf = e => {
   return row && { row, r: state.profiles.find(p => p.id === row.dataset.id) };
 };
 
+// Turns the blank first row into a saved retainer, in place so the field keeps its focus.
+function startDraft(hit) {
+  if (hit && hit.row.dataset.id === "draft") {
+    hit.r = addRetainer({ job: "BTN", level: "", stat: "" });
+    hit.row.dataset.id = hit.r.id;
+  }
+  return hit;
+}
+
+$("#editRetainers").addEventListener("click", () => openEditor());
+$("#retainerPills").addEventListener("click", e => { const b = e.target.closest(".rpill"); if (b) openEditor(b.dataset.id); });
+$("#doneRetainers").addEventListener("click", () => { editorOpen = editorAuto = false; renderEditor(); $("#editRetainers").focus(); });
+// First use of the controls below folds a first-visit editor, without moving what was just clicked.
+const foldOnUse = () => {
+  if (!editorAuto) return;
+  const view = $("#minionsView"), top = view.getBoundingClientRect().top;
+  foldEditor();
+  if (!editorOpen) { renderEditor(); window.scrollBy(0, view.getBoundingClientRect().top - top); }
+};
+$("#minionsView").addEventListener("change", foldOnUse);
+$("#minionsView").addEventListener("click", e => { if (e.target.closest("button, summary")) foldOnUse(); });
+
 $("#retainerList").addEventListener("input", e => {
-  const hit = rowOf(e);
+  const hit = startDraft(rowOf(e));
   if (!hit || !hit.r) return;
   const { r } = hit;
   if (e.target.classList.contains("r-name")) r.name = e.target.value;
@@ -1159,8 +1224,9 @@ $("#retainerList").addEventListener("input", e => {
 });
 
 $("#retainerList").addEventListener("change", e => {
-  const hit = rowOf(e);
-  if (!hit || !hit.r || !e.target.classList.contains("r-job")) return;
+  if (!e.target.classList.contains("r-job")) return;
+  const hit = startDraft(rowOf(e));
+  if (!hit || !hit.r) return;
   hit.r.job = e.target.value;
   save(); render(); loadPrices();
 });
@@ -1173,6 +1239,7 @@ $("#retainerList").addEventListener("click", e => {
   if (btn.classList.contains("r-del")) {
     state.profiles = state.profiles.filter(p => p !== r);
     if (state.selected === r.id) state.selected = "";
+    if (!state.profiles.length) editorOpen = editorAuto = true;
   } else if (btn.classList.contains("r-dup")) {
     const copy = { ...r, id: uid(), name: `${r.name} copy` };
     state.profiles.splice(state.profiles.indexOf(r) + 1, 0, copy);
@@ -1215,6 +1282,7 @@ $("#viewTabs").addEventListener("click", e => {
   const b = e.target.closest(".view-tab");
   if (!b) return;
   state.view = b.dataset.view;
+  foldEditor();
   save(); render(); loadPrices();
 });
 
