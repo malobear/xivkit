@@ -7,9 +7,8 @@ A curated, hand-picked list of FFXIV tools I actually use. Kept small on purpose
 ## What's on the site
 
 - [Tools](https://xivkit.com/): market board data, crafting trackers, theorycrafting calculators, progress checklists, glamour and mod sources, and other reference sites. Each one is badged "I use this" or "Not tried yet", and a filter shows either group.
-- [Plugins](https://xivkit.com/plugins.html): Dalamud plugins I actually use, with a note on which ones need a custom repo.
 - Guides: [Jump Puzzle Macros](https://xivkit.com/jump-puzzle-macros.html), [Second Hunt for Astronomy](https://xivkit.com/second-hunt-for-astronomy.html), [Hunt for Astronomy](https://xivkit.com/hunt-for-astronomy.html), [Keybound Brawler](https://xivkit.com/keybound-brawler.html), [Fan Fest Bingo Maker](https://xivkit.com/fanfest-bingo.html), [Trade-In Mounts](https://xivkit.com/trade-in-mounts.html), [Inventory & Retainer Decluttering](https://xivkit.com/inventory-decluttering.html), [Retainer Ventures](https://xivkit.com/retainer-ventures.html), and [Maps Night Shopping List](https://xivkit.com/treasure-maps.html), with live market prices where it helps.
-- Tools: [MSQ Tracker](https://xivkit.com/msq-tracker.html), a Main Scenario Quest tracker whose link carries your current quest, with a PNG progress card to share, and [Crafted Gear Shopping List](https://xivkit.com/crafted-gear.html), the cheapest HQ market board price for each piece of the current crafted gear for any combat, crafting, or gathering job.
+- Tools: [MSQ Tracker](https://xivkit.com/msq-tracker.html), a Main Scenario Quest tracker whose link carries your current quest, with a PNG progress card to share, and [Crafted Gear Shopping List](https://xivkit.com/crafted-gear.html), the cheapest HQ market board price for each piece of the current crafted gear for any combat, crafting, or gathering job, and [FF14 Birthday Converter](https://xivkit.com/birthday-converter.html), which turns a real date into an Eorzean nameday and back.
 
 ## Suggest a tool
 
@@ -19,7 +18,7 @@ FINAL FANTASY XIV is a registered trademark of Square Enix Holdings Co., Ltd. Th
 
 ## Pages
 
-Two list pages share the same structure, styling, and search/tag script:
+The list pages and redirects:
 
 - `index.html`: every tool, in one list. Each `<li>` carries `data-status="use"` (I use
   it myself) or `data-status="untried"` (heard about it or seen others use it, not a
@@ -27,18 +26,20 @@ Two list pages share the same structure, styling, and search/tag script:
   sidebar's All / I use this / Not tried yet buttons filter on it (also `?show=use` or
   `?show=untried`). Once a not-tried tool earns regular use, change its status to `use`
   and its badge. Sections without a badge (Curated Guides, Past Event Guides) are our own pages.
+- `archive.html`: tools retired from the list, each with why it left and what to use instead. Linked
+  from the home page footer, `noindex`, and not in the sitemap. To retire a tool, move its entry here
+  from `index.html`, keep its `items.<slug>` description, and add the reason under `pages.archive` in
+  all four `i18n/*.json` files.
 - `watchlist.html` (and `ja/`, `de/`, `fr/`): a redirect stub to `?show=untried` on the
-  home page. The watchlist used to be its own page; keep the stubs so old links work.
+  home page. The watchlist used to be its own page; keep the stubs so old links work. The language
+  copies of redirect stubs come from `REDIRECTS` in `scripts/i18n-build.mjs`.
 - `housing-for-beginners.html`: the housing guide, in its own dark "Nocturne" look. Styles live in `housing-guide/housing-guide.css`, and the icons are a trimmed copy of Phosphor Icons (MIT) in `housing-guide/phosphor/` (`icons.css` lists only the icons the page uses; add a rule there when you use a new one). The size picker, step checklist, demolition timeline and utility filters are small scripts at the bottom of the page. All the text is plain HTML, so search engines and the translated copies see everything.
-- `plugins.html`: Dalamud plugins I actually use. Kept separate since these are
-  third-party client mods, not sanctioned tools like the others, and the page carries
-  a note about that. Tag any plugin that isn't in Dalamud's default plugin directory
-  (i.e. needs a custom repo added under Dalamud Settings → Experimental) with
-  `experimental`.
+- `plugins.html` (and `ja/`, `de/`, `fr/`): a redirect stub to the plugin directory. It used to be a
+  hand-picked plugin list; the mod sites and setup guides from it are now in `directory/index.njk`.
 
 Guides are standalone pages hosted on the site and listed under "Curated Guides" on
 the home page: `jump-puzzle-macros.html`, `second-hunt-for-astronomy.html`, `hunt-for-astronomy.html`, `keybound-brawler.html`, `fanfest-bingo.html`, `trade-in-mounts.html`,
-`inventory-decluttering.html`, `retainer-ventures.html`, and `treasure-maps.html`. `treasure-maps.html` keeps its map list (item ids, levels, grades, portals) in `MAPS` at the top of its script and fetches prices live from Universalis; when a new party map comes out, add it there and to `ICON_PATHS`, and add its level to `LEVELS` if it is a new one. `msq-tracker.html` and `crafted-gear.html` are hosted tools listed in the same place. `crafted-gear.html` reads `crafted-gear.json`, written by `pnpm crafted-gear` (`scripts/crafted-gear.mjs`); it covers the combat set (Courtly Lover) and the crafter and gatherer set (Crested armor, Gold Thumb's tools). When a new crafted set comes out, update its entry in `SETS` at the top of that script (English name prefixes, item level, and the set name in each language), re-run it, then run `pnpm i18n`.
+`inventory-decluttering.html`, `retainer-ventures.html`, `ffxiv-mods.html` (English only for now), and `treasure-maps.html`. `treasure-maps.html` keeps its map list (item ids, levels, grades, portals) in `MAPS` at the top of its script and fetches prices live from Universalis; when a new party map comes out, add it there and to `ICON_PATHS`, and add its level to `LEVELS` if it is a new one. `msq-tracker.html` and `crafted-gear.html` are hosted tools listed in the same place. `crafted-gear.html` reads `crafted-gear.json`, written by `pnpm crafted-gear` (`scripts/crafted-gear.mjs`); it covers the combat set (Courtly Lover) and the crafter and gatherer set (Crested armor, Gold Thumb's tools). When a new crafted set comes out, update its entry in `SETS` at the top of that script (English name prefixes, item level, and the set name in each language), re-run it, then run `pnpm i18n`.
 
 All pages share the branding: titles read `Page name | XIVKit` (the home page is
 `FFXIV Tools, Calculators & Guides | XIVKit`), `og:site_name` is `XIVKit`, and URLs use
@@ -81,8 +82,7 @@ the `i18n/*.json` files. Item **names** stay in English/original form in every
 language (they're mostly brand names); only descriptions, tags, and UI chrome are
 translated. When you add a new `<li>`, also add its description under a unique slug
 in `i18n/en.json`'s `items` object (e.g. `"myslug": "Short description"`), then set
-`data-i18n="items.myslug"` on the `<span class="desc">` in each of the three HTML
-files where it's needed. Adding the same key to `i18n/ja.json`, `de.json`, and
+`data-i18n="items.myslug"` on the `<span class="desc">` in the page. Adding the same key to `i18n/ja.json`, `de.json`, and
 `fr.json` is optional: a missing key falls back to the English text automatically,
 so the site never breaks, it just shows English for that one entry until translated.
 
@@ -112,8 +112,8 @@ pnpm i18n:check   # fail if any of that is out of date (also runs in CI on push)
   its translated `seo.<key>.title` and `seo.<key>.description` to all four JSON files.
   Only do this once the page's body copy is translated, not just its nav and footer. The
   build skips any language where a key the page uses is missing, and prints which ones.
-- Opted-in pages: `index.html`, `plugins.html`,
-  `hunt-for-astronomy.html`, `second-hunt-for-astronomy.html`, `msq-tracker.html`, `currency-planner.html`, `crafted-gear.html`, `housing-for-beginners.html`. Every other page stays English-only
+- Opted-in pages: `index.html`,
+  `hunt-for-astronomy.html`, `second-hunt-for-astronomy.html`, `msq-tracker.html`, `currency-planner.html`, `crafted-gear.html`, `birthday-converter.html`, `housing-for-beginners.html`. Every other page stays English-only
   and translates in the browser as before.
 - Old `?lang=xx` links, and a language the visitor picked earlier, forward to the
   matching copy when one exists.
@@ -171,6 +171,14 @@ round badge on their icon and title, a "Third-party" filter (on by default; turn
 install step with a copy button for the repository address. Add a repo by adding one line there
 and running `pnpm plugins`.
 
+Plugins with sexual or other adult content are marked 18+ in `directory/content/adult.json` (by
+slug, or by repo id for a whole repository). The fetch script also marks any plugin whose name,
+punchline or tags say NSFW, 18+ or lewd, and prints the full 18+ list on every run so it can be
+checked. They are hidden from every list until a visitor turns on the 18+ filter (off by default)
+and confirms their age in a dialog, and their own pages stay hidden behind the same dialog, where
+"No" goes back to the directory. A "yes" is remembered for the browser session. 18+ pages get
+`noindex`, are left out of the sitemap, and never show up as a similar plugin on other pages.
+
 Some plugin pages get a "Commands and tips" section, for popular plugins whose own docs don't
 list their chat commands. It has two parts:
 
@@ -215,7 +223,7 @@ branch = `main`, folder = `/ (root)`. Save, then the site will start working. Cu
 
 The brand is a wordmark, `XIV` in ink and `KIT` in red, set in Cinzel, with two themes:
 Noir (dark, the default) and Silk (light, via `prefers-color-scheme`). `brand.css` holds the shared palette, fonts and wordmark and loads after each page's own
-inline styles. The three directory pages (home, plugins, jump puzzle
+inline styles. The two directory pages (home, jump puzzle
 macros) also load `brand-directory.css` (section labels, cards, pills, nav), and the
 inventory decluttering guide loads `brand-guide.css`. To change a colour or font, edit
 `brand.css`. The two hunt for astronomy guides and the trade-in mounts guide keep their own variable
@@ -259,6 +267,12 @@ languages, icons, tradeability and categories come from XIVAPI. To add a currenc
 (`VERDICT` in the page) and any note under `cp.notes` in the four `i18n/*.json` files. The
 verdicts are a judgment call based on past expansions: revisit them when the 8.0 patch notes
 are out.
+
+### Birthday converter data
+
+`birthday-converter.html` needs no data file. `TWICE` in its script lists the real dates the game
+maps to two suns (every moon has 32), and the static table on the page comes from the same rule.
+The dates come from a 2014 forum guide, so spot-check a few in character creation if the game ever changes it.
 
 ### MSQ tracker data
 

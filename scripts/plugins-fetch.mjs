@@ -15,6 +15,7 @@ const DATA = fileURLToPath(new URL("../directory/_data/", import.meta.url));
 const PICKS = fileURLToPath(new URL("../directory/content/picks.json", import.meta.url));
 const OVERRIDES = fileURLToPath(new URL("../directory/content/categories.json", import.meta.url));
 const REPOS = fileURLToPath(new URL("../directory/content/repos.json", import.meta.url));
+const ADULT = fileURLToPath(new URL("../directory/content/adult.json", import.meta.url));
 const MASTER = "https://kamori.goats.dev/Plugin/PluginMaster";
 const BANNED = "https://raw.githubusercontent.com/goatcorp/DalamudAssets/master/UIRes/bannedplugin.json";
 const RELEASE = "https://kamori.goats.dev/Dalamud/Release/VersionInfo?track=release";
@@ -53,7 +54,7 @@ async function getJson(url) {
   return res.json();
 }
 
-const [rawMaster, banned, picks, overrides, release, repoList, previous] = await Promise.all([
+const [rawMaster, banned, picks, overrides, release, repoList, previous, adultList] = await Promise.all([
   getJson(MASTER),
   getJson(BANNED).catch(() => []),
   readFile(PICKS, "utf8").then(JSON.parse).catch(() => ({})),
@@ -61,14 +62,17 @@ const [rawMaster, banned, picks, overrides, release, repoList, previous] = await
   getJson(RELEASE).catch(() => null),
   readFile(REPOS, "utf8").then(JSON.parse).then((o) => o.repos ?? []),
   readFile(DATA + "plugins.json", "utf8").then(JSON.parse).catch(() => []),
+  readFile(ADULT, "utf8").then(JSON.parse),
 ]);
 
 // Third-party repos write numbers and booleans as strings ("15", "True"), so normalise
-// every manifest the same way before using it.
+// every manifest the same way before using it. A missing DalamudApiLevel stays null:
+// Dalamud defaults it to the current API level (PluginManifest.cs), so availability()
+// does the same rather than reading it as 0.
 const num = (v) => Number(v) || 0;
 const bool = (v) => v === true || String(v).toLowerCase() === "true";
 function norm(p) {
-  return { ...p, DalamudApiLevel: num(p.DalamudApiLevel), TestingDalamudApiLevel: num(p.TestingDalamudApiLevel),
+  return { ...p, DalamudApiLevel: p.DalamudApiLevel == null || p.DalamudApiLevel === "" ? null : num(p.DalamudApiLevel), TestingDalamudApiLevel: num(p.TestingDalamudApiLevel),
     DownloadCount: num(p.DownloadCount), LastUpdate: num(p.LastUpdate), IsHide: bool(p.IsHide),
     IsTestingExclusive: bool(p.IsTestingExclusive), Tags: Array.isArray(p.Tags) ? p.Tags : [], ImageUrls: Array.isArray(p.ImageUrls) ? p.ImageUrls : [] };
 }
@@ -105,7 +109,7 @@ const d17Files = new Set(tree.tree.map((e) => e.path));
 const API = Number(String(release?.assemblyVersion ?? "").split(".")[0])
   || Math.max(...master.map((p) => p.DalamudApiLevel || 0));
 function availability(p) {
-  const stable = p.DalamudApiLevel || 0, testing = p.TestingDalamudApiLevel || 0;
+  const stable = p.DalamudApiLevel ?? API, testing = p.TestingDalamudApiLevel || 0;
   const best = Math.max(stable, testing);
   // Dalamud forces IsHide off for the official repo but honours it for custom repos, where
   // a hidden plugin doesn't show in the installer at all.
@@ -247,6 +251,18 @@ for (const p of carried) {
   plugins.push({ ...p, iconCandidates: p.iconUrl ? [p.iconUrl] : [], shotSets: [p.images] });
 }
 plugins.sort((a, b) => b.downloads - a.downloads);
+
+// 18+ plugins (directory/content/adult.json, plus anything whose name, punchline or tags
+// say so). The pages hide them behind an age check and keep them out of search engines.
+const ADULT_RE = /(^|[^\w])(nsfw|18\+|lewd)(?!\w)/i;
+const adultSlugs = new Set(adultList.plugins ?? []), adultRepos = new Set(adultList.repos ?? []);
+for (const pl of plugins) {
+  if (adultSlugs.has(pl.slug) || adultRepos.has(pl.source) || ADULT_RE.test([pl.name, pl.punchline, ...(pl.tags ?? [])].join(" "))) pl.adult = true;
+  else delete pl.adult;
+}
+const unknownAdult = [...adultSlugs].filter((slug) => !plugins.some((pl) => pl.slug === slug));
+if (unknownAdult.length) console.warn(`adult.json: no plugin with slug ${unknownAdult.join(", ")} (removed or renamed?)`);
+console.log(`18+: ${plugins.filter((pl) => pl.adult).map((pl) => pl.slug).join(", ") || "none"}`);
 
 await pool(plugins, 8, async (pl) => {
   for (const url of pl.iconCandidates) if (await loads(url)) { pl.iconUrl = url; break; }

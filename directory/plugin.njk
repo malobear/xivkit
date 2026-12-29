@@ -10,7 +10,8 @@ eleventyComputed:
   pageDescription: "{% if usage[plugin.slug] %}{{ usage[plugin.slug].description }}{% else %}{{ plugin.punchline | trunc(150) }} {{ plugin.name }} by {{ plugin.author }}: {{ plugin.downloads | num }} installs, updated {{ plugin.lastUpdate | isoDate }}.{% endif %}"
   canonicalPath: "{{ plugin.slug }}/"
   isIndex: false
-  noindex: "{{ 'true' if plugin.status == 'unavailable' else 'false' }}"
+  noindex: "{{ 'true' if plugin.status == 'unavailable' or plugin.adult else 'false' }}"
+  adultPage: "{{ 'true' if plugin.adult else 'false' }}"
 ---
 {% from "card.njk" import card, srcBadge %}
 {% from "icons.njk" import icon %}
@@ -23,7 +24,7 @@ eleventyComputed:
 <header class="plugin-head">
   {% if plugin.iconUrl %}<img class="plugin-icon" src="{{ plugin.iconUrl }}" alt="" width="72" height="72" onerror="this.hidden=true;this.nextElementSibling.hidden=false">{% endif %}<span class="plugin-icon plug-icon-blank plugin-icon-blank" aria-hidden="true"{% if plugin.iconUrl %} hidden{% endif %}>{{ plugin.name | first | upper }}</span>
   <div>
-    <h1>{{ plugin.name }}{% if plugin.source != "official" %} {{ srcBadge("src-badge-title") }}{% endif %}{% if plugin.status == "outdated" %} <span class="badge badge-off">Outdated</span>{% elif plugin.status == "unavailable" %} <span class="badge badge-off">Not in installer</span>{% elif plugin.needsTesting %} <span class="badge badge-test">Testing builds</span>{% endif %}</h1>
+    <h1>{{ plugin.name }}{% if plugin.source != "official" %} {{ srcBadge("src-badge-title") }}{% endif %}{% if plugin.adult %} <span class="badge badge-adult">18+</span>{% endif %}{% if plugin.status == "outdated" %} <span class="badge badge-off">Outdated</span>{% elif plugin.status == "unavailable" %} <span class="badge badge-off">Not in installer</span>{% elif plugin.needsTesting %} <span class="badge badge-test">Testing builds</span>{% endif %}</h1>
     <p class="lede">{{ plugin.punchline }}</p>
     <ul class="meta">
       <li>{{ icon("user") }}<span>by {% set credits = pluginAuthors[plugin.slug] %}{% if credits.length %}{% for c in credits %}<strong>{% if c.slug %}<a href="/plugins/author/{{ c.slug }}/">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</strong>{{ ", " if not loop.last }}{% endfor %}{% else %}<strong>{{ plugin.author or "Unknown" }}</strong>{% endif %}</span></li>

@@ -1,0 +1,5 @@
+{
+  "_about": "Plugins marked 18+. They are hidden from every list until a visitor turns on the 18+ filter and confirms their age, their pages ask for the same confirmation, and they are left out of search engines (noindex, not in the sitemap). 'plugins' lists slugs; 'repos' lists repo ids from repos.json whose every plugin counts as adult. scripts/plugins-fetch.mjs also marks any plugin whose name, punchline or tags say NSFW, 18+ or lewd, and prints the full list so it can be checked.",
+  "plugins": ["entwine"],
+  "repos": []
+}

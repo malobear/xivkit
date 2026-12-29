@@ -50,12 +50,22 @@
   ]
  },
  "acrylicxiv": {
-  "version": "0.1.0.0",
+  "version": "0.1.2.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/acrylic",
     "help": null
+   }
+  ]
+ },
+ "actioneffectrange": {
+  "version": "2.0.1.6",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/actioneffectrange",
+    "help": "Toggle the Configuration Window of ActionEffectRange"
    }
   ]
  },
@@ -74,6 +84,16 @@
    {
     "cmd": "/atr",
     "help": "Opens the ActionTimeline Rotation Settings window."
+   }
+  ]
+ },
+ "actiontimelinereborn": {
+  "version": "7.5.8.6",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/atr",
+    "help": "Opens the settings. Add cfg to list, read and change settings from chat."
    }
   ]
  },
@@ -193,6 +213,20 @@
    }
   ]
  },
+ "aetherduty": {
+  "version": "0.9.42.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/aetherduty",
+    "help": "Open AetherDuty. '/aetherduty start' starts or resumes, '/aetherduty pause' pauses or resumes, '/aetherduty stop' stops right away, '/aetherduty finish' stops after the current run, '/aetherduty report' reports a problem, '/aetherduty help' lists the rest."
+   },
+   {
+    "cmd": "/aed",
+    "help": null
+   }
+  ]
+ },
  "aethergon": {
   "version": "1.2.0.2",
   "scan": 6,
@@ -200,6 +234,20 @@
    {
     "cmd": "/agon",
     "help": "Opens the AetherGon game window."
+   }
+  ]
+ },
+ "aethergotchi": {
+  "version": "0.1.0.8",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/gotchi",
+    "help": "Toggle all Gotchis. /gotchi start: create one. /gotchi revive: revive dead Gotchis. /gotchi settings: open settings. /gotchi new: same as start."
+   },
+   {
+    "cmd": "/aethergotchi",
+    "help": "Alias for /gotchi. Use the same start, revive, new, and settings options."
    }
   ]
  },
@@ -236,12 +284,54 @@
   ]
  },
  "aetherloveplugin": {
-  "version": "2.8.0.0",
+  "version": "2.9.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/aetheros",
     "help": "Open AetherOS. Subcommands: \"resetscreen\" (recenter the window), \"debug\" (diagnostics), \"clearcache\" (wipe local caches and restart the phone), \"resetassets\" (delete the downloaded phone files and download them again)."
+   }
+  ]
+ },
+ "aethermarket": {
+  "version": "0.2.1.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/aethermarket",
+    "help": "Open AetherMarket (also /am). 'run' starts at the bell, 'sell' runs and lists from your sell list, 'ventures' does only ventures, 'history' only reads each retainer's sale history, 'read' only reads what's listed, 'undercuts' shows undercut items, 'maps' opens map gathering, 'stop' stops, 'pause' pauses, 'autopilot' turns autopilot on or off, 'look' prints what a run would sell, 'report' reports a problem,'mbstatus' prints what's going on."
+   },
+   {
+    "cmd": "/am",
+    "help": null
+   }
+  ]
+ },
+ "aetherment": {
+  "version": "0.8.10.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/aetherment",
+    "help": "Open Aetherment menu"
+   },
+   {
+    "cmd": "/texfinder",
+    "help": "Open the Texture Finder tool"
+   }
+  ]
+ },
+ "aetherphone": {
+  "version": "1.5.1.2",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/phone",
+    "help": null
+   },
+   {
+    "cmd": "/aetherphone",
+    "help": null
    }
   ]
  },
@@ -254,6 +344,11 @@
     "help": "Opens the AetherPool game window."
    }
   ]
+ },
+ "aethertweaks": {
+  "version": "0.29.0.0",
+  "scan": 6,
+  "commands": []
  },
  "afkmute": {
   "version": "1.0.0.8",
@@ -325,12 +420,26 @@
   ]
  },
  "altoholic": {
-  "version": "1.17.1.0",
+  "version": "1.18.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/altoholic",
     "help": "/altoholic help for more options"
+   }
+  ]
+ },
+ "anomech": {
+  "version": "0.5.3.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/anomech",
+    "help": "Open AnoMech. Subcommands: config, mp, start, reset, leave"
+   },
+   {
+    "cmd": "/ano",
+    "help": "Alias for /anomech"
    }
   ]
  },
@@ -341,6 +450,28 @@
    {
     "cmd": "/aak",
     "help": null
+   }
+  ]
+ },
+ "aquestreborn": {
+  "version": "0.3.0.4",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/questreborn",
+    "help": "Opens settings."
+   },
+   {
+    "cmd": "/questchat",
+    "help": "For chat objectives"
+   },
+   {
+    "cmd": "/npcchat",
+    "help": "Chat with a custom NPC"
+   },
+   {
+    "cmd": "/npcsummon",
+    "help": "Summon or dismiss a custom NPC"
    }
   ]
  },
@@ -418,7 +549,7 @@
   ]
  },
  "arealmrepopulated": {
-  "version": "0.1.16.0",
+  "version": "0.1.19.0",
   "scan": 6,
   "commands": [
    {
@@ -428,7 +559,7 @@
   ]
  },
  "artisan": {
-  "version": "5.0.1.0",
+  "version": "5.0.5.0",
   "scan": 6,
   "commands": [
    {
@@ -473,6 +604,16 @@
    }
   ]
  },
+ "auracite": {
+  "version": "1.8.1.3",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/auracite",
+    "help": "Start the archival process."
+   }
+  ]
+ },
  "autobgm": {
   "version": "1.5.1.1",
   "scan": 6,
@@ -484,7 +625,7 @@
   ]
  },
  "autoduty": {
-  "version": "0.0.0.403",
+  "version": "0.0.0.409",
   "scan": 6,
   "commands": [
    {
@@ -498,12 +639,26 @@
   ]
  },
  "autohook": {
-  "version": "6.1.1.4",
+  "version": "6.1.1.7",
   "scan": 6,
   "commands": []
  },
+ "autologin": {
+  "version": "1.3.1.6",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/autologin",
+    "help": "Open config window"
+   },
+   {
+    "cmd": "/swapcharacter",
+    "help": "Swap character\nUsage: /swapcharacter WorldName CharacterIndex"
+   }
+  ]
+ },
  "automaton": {
-  "version": "69.240",
+  "version": "69.242",
   "scan": 6,
   "commands": [
    {
@@ -527,13 +682,23 @@
   "scan": 6,
   "commands": []
  },
+ "autopillion": {
+  "version": "1.0.0.6",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/autopillion (or /ap)",
+    "help": "Opens the Auto Pillion config menu"
+   }
+  ]
+ },
  "autoretainer": {
-  "version": "4.6.2.31",
+  "version": "4.6.2.43",
   "scan": 6,
   "commands": [
    {
     "cmd": "/autoretainer",
-    "help": "Open plugin interface\r\n/ays - alias for /autoretainer\r\n/autoretainer e|enable → Enable plugin\r\n/autoretainer d|disable - Disable plugin\r\n/autoretainer t|toggle - toggle plugin\r\n/autoretainer m|multi - toggle MultiMode\r\n/autoretainer relog Character Name@WorldName - relog to the targeted character if configured\r\n/autoretainer b|browser - open venture browser\r\n/autoretainer debug - toggle debug menu and verbose output\r\n/autoretainer shutdown <hours> [minutes] [seconds] - schedule a game shutdown in this amount of time\r\n/autoretainer itemsell - begin selling items to NPC or retainer if possible\r\n/autoretainer het - enter nearby own house or apartment if possible\r\n/autoretainer reset - reset all pending tasks\r\n/autoretainer deliver - deliver expert delivery items\r\n/autoretainer armoire - deliver all eligible items into armoire\r\n/autoretainer dresser - deliver all eligible items into glamour dresser (requires Glamour Log plugin)"
+    "help": "Open plugin interface\r\n/ays - alias for /autoretainer\r\n/autoretainer e|enable → Enable plugin\r\n/autoretainer d|disable - Disable plugin\r\n/autoretainer t|toggle - toggle plugin\r\n/autoretainer m|multi - toggle MultiMode\r\n/autoretainer relog Character Name@WorldName - relog to the targeted character if configured\r\n/autoretainer b|browser - open venture browser\r\n/autoretainer debug - toggle debug menu and verbose output\r\n/autoretainer shutdown <hours> [minutes] [seconds] - schedule a game shutdown in this amount of time\r\n/autoretainer itemsell - begin selling items to NPC or retainer if possible\r\n/autoretainer entrust <plan name> - entrust to assigned retainers\r\n/autoretainer entrustall <plan name> - entrust to all available retainers\r\n/autoretainer withdraw <plan name> - withdraw items at a nearby bell\r\n/autoretainer het - enter nearby own house or apartment if possible\r\n/autoretainer reset - reset all pending tasks\r\n/autoretainer deliver - deliver expert delivery items\r\n/autoretainer armoire - deliver all eligible items into armoire\r\n/autoretainer dresser - deliver all eligible items into glamour dresser (requires Glamour Log plugin)"
    },
    {
     "cmd": "/ays",
@@ -569,8 +734,13 @@
    }
   ]
  },
+ "autotravel": {
+  "version": "0.0.8.1",
+  "scan": 6,
+  "commands": []
+ },
  "avantgarde": {
-  "version": "1.3.0.0",
+  "version": "1.3.2.0",
   "scan": 6,
   "commands": []
  },
@@ -612,6 +782,16 @@
    }
   ]
  },
+ "barkeep": {
+  "version": "0.1.1.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/barkeep",
+    "help": "Open Barkeep. Use \"/barkeep settings\" for settings."
+   }
+  ]
+ },
  "bartender": {
   "version": "1.1.8.4",
   "scan": 6,
@@ -644,7 +824,7 @@
   "commands": []
  },
  "battlevest": {
-  "version": "1.0.2.3",
+  "version": "1.0.2.8",
   "scan": 6,
   "commands": [
    {
@@ -679,7 +859,7 @@
   "commands": []
  },
  "betterdeaths": {
-  "version": "1.0.0.85",
+  "version": "1.0.0.86",
   "scan": 6,
   "commands": [
    {
@@ -721,12 +901,22 @@
   ]
  },
  "betterdiscordrichpresence": {
-  "version": "1.1.0.0",
+  "version": "1.2.1.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/drp",
-    "help": "Open Discord Rich Presence configuration"
+    "help": "Open Discord Rich Presence configuration. /drp on, off or toggle shows or pauses rich presence, /drp refresh sends it again."
+   }
+  ]
+ },
+ "betterfatelist": {
+  "version": "1.2.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/fatelist",
+    "help": "Toggle the FATE list window"
    }
   ]
  },
@@ -779,7 +969,7 @@
   ]
  },
  "betterpartyfinder": {
-  "version": "1.7.0.0",
+  "version": "1.7.0.1",
   "scan": 6,
   "commands": []
  },
@@ -824,6 +1014,16 @@
   "scan": 6,
   "commands": []
  },
+ "bigmac": {
+  "version": "1.2.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/bigmac",
+    "help": "Open the BigMac macro editor. Use '/bigmac help' to open the scripting reference."
+   }
+  ]
+ },
  "bignaelquotes": {
   "version": "0.0.9.0",
   "scan": 6,
@@ -845,12 +1045,12 @@
   ]
  },
  "bilingualtooltips": {
-  "version": "1.7.6.0",
+  "version": "1.11.0.1",
   "scan": 6,
   "commands": [
    {
     "cmd": "/btt",
-    "help": "main command entry:\n└ /btt → open the main window.\n└ /btt c|config → open the configuration window.\n└ /btt ml|history → open the lookup history window.\n└ /btt dialogue → toggle the NPC dialogue translation window."
+    "help": "main command entry:\n└ /btt or /btt help → open the guide.\n└ /btt changelog → open the changelog.\n└ /btt c|config → toggle the configuration window.\n└ /btt ml|history → toggle the lookup history window.\n└ /btt search → toggle the search window.\n└ /btt dialogue → toggle the NPC dialogue overlay."
    }
   ]
  },
@@ -860,7 +1060,7 @@
   "commands": []
  },
  "blackjackbuttler": {
-  "version": "2.0.0.6",
+  "version": "2.0.2.0",
   "scan": 6,
   "commands": [
    {
@@ -879,15 +1079,34 @@
    }
   ]
  },
+ "bocchi": {
+  "version": "5.1.0.2",
+  "scan": 6,
+  "commands": []
+ },
  "borderless-fix": {
   "version": "0.0.0.9",
   "scan": 6,
   "commands": []
  },
  "bossmod": {
-  "version": "7.5.8.19",
+  "version": "7.5.8.30",
   "scan": 6,
   "commands": []
+ },
+ "bossmodreborn": {
+  "version": "7.5.8.39",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/bmr",
+    "help": "Show boss mod settings UI"
+   },
+   {
+    "cmd": "/bmrai",
+    "help": "Toggle AI mode"
+   }
+  ]
  },
  "bozjabuddy": {
   "version": "1.1.6.9",
@@ -928,7 +1147,7 @@
   ]
  },
  "bsthelper": {
-  "version": "0.1.7.0",
+  "version": "20.0.0.2",
   "scan": 6,
   "commands": [
    {
@@ -971,6 +1190,11 @@
    }
   ]
  },
+ "cammy": {
+  "version": "2.1.1.2",
+  "scan": 6,
+  "commands": []
+ },
  "cashflow": {
   "version": "1.0.2.12",
   "scan": 6,
@@ -986,7 +1210,7 @@
   ]
  },
  "cattweaks": {
-  "version": "1.4.2.0",
+  "version": "1.6.1.0",
   "scan": 6,
   "commands": []
  },
@@ -997,6 +1221,16 @@
    {
     "cmd": "/panon",
     "help": "Open Config"
+   }
+  ]
+ },
+ "chaperone": {
+  "version": "1.0.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/chaperone",
+    "help": "Toggle Chaperone. Subcommands: add First Last@World, remove First Last@World, target, list, config"
    }
   ]
  },
@@ -1054,6 +1288,16 @@
    }
   ]
  },
+ "chatdeathroll": {
+  "version": "0.0.6.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/chatdeathroll",
+    "help": "Available subcommands for /chatdeathroll are config, enable and disable"
+   }
+  ]
+ },
  "chatproximity": {
   "version": "1.5.0.0",
   "scan": 6,
@@ -1074,6 +1318,16 @@
    }
   ]
  },
+ "chatterbox": {
+  "version": "1.3.1.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/chatterbox",
+    "help": "Open the Chatterbox window."
+   }
+  ]
+ },
  "chattershade": {
   "version": "0.1.0.0",
   "scan": 6,
@@ -1085,7 +1339,7 @@
   ]
  },
  "chattranslated": {
-  "version": "3.6.1.4",
+  "version": "3.6.2.0",
   "scan": 6,
   "commands": [
    {
@@ -1136,6 +1390,16 @@
    }
   ]
  },
+ "chibi-omega": {
+  "version": "1.0.1.7",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/chibiomega",
+    "help": "Open Chibi Omega configuration"
+   }
+  ]
+ },
  "chibichaos": {
   "version": "0.1.17.7",
   "scan": 6,
@@ -1147,7 +1411,7 @@
   ]
  },
  "chilledleves": {
-  "version": "1.0.2.6",
+  "version": "1.0.2.9",
   "scan": 6,
   "commands": [
    {
@@ -1212,8 +1476,18 @@
    }
   ]
  },
+ "chronofoil-plugin": {
+  "version": "1.0.4.21",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/chronofoil",
+    "help": "Open the Chronofoil UI."
+   }
+  ]
+ },
  "cl-showpos": {
-  "version": "1.1.6.7",
+  "version": "1.2.6.7",
   "scan": 6,
   "commands": [
    {
@@ -1421,6 +1695,16 @@
    }
   ]
  },
+ "crowdfix": {
+  "version": "0.1.7.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/crowdfix",
+    "help": "Open the CrowdFix settings."
+   }
+  ]
+ },
  "crystalradio": {
   "version": "1.0.0.0",
   "scan": 6,
@@ -1428,6 +1712,16 @@
    {
     "cmd": "/cradio",
     "help": "Open CrystalRadio. Use /cradio or /cradio config."
+   }
+  ]
+ },
+ "culprit": {
+  "version": "1.2.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/culprit",
+    "help": "Open Culprit. \"/culprit pause\" and \"/culprit resume\" toggle detection, \"/culprit reset\" clears counters, \"/culprit report\" saves a text report you can share."
    }
   ]
  },
@@ -1491,13 +1785,9 @@
   ]
  },
  "dailyduty": {
-  "version": "6.0.5.3",
+  "version": "6.1.2.9",
   "scan": 6,
   "commands": [
-   {
-    "cmd": "/dd",
-    "help": null
-   },
    {
     "cmd": "/dailyduty",
     "help": null
@@ -1563,6 +1853,16 @@
    }
   ]
  },
+ "dalamud-tomestone": {
+  "version": "0.4.0.14",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/ptomestone",
+    "help": "A useful message to display in /xlhelp"
+   }
+  ]
+ },
  "dalamudminesweeper": {
   "version": "1.6.0.0",
   "scan": 6,
@@ -1608,7 +1908,7 @@
   ]
  },
  "deepdungeondex": {
-  "version": "2.15.0.0",
+  "version": "2.15.1.0",
   "scan": 6,
   "commands": []
  },
@@ -1655,6 +1955,16 @@
    }
   ]
  },
+ "deterministicpose": {
+  "version": "0.0.5.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/ifinthatposition",
+    "help": "Command usage: "
+   }
+  ]
+ },
  "devicechangefix": {
   "version": "3.1.1.1",
   "scan": 6,
@@ -1680,6 +1990,16 @@
    }
   ]
  },
+ "discordactivityhonorific": {
+  "version": "0.0.5.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/discordactivityhonorific",
+    "help": "Available subcommands for /discordactivityhonorific are config, enable and disable"
+   }
+  ]
+ },
  "discordbotffxiv": {
   "version": "1.1.2.5",
   "scan": 6,
@@ -1690,6 +2010,16 @@
    }
   ]
  },
+ "discordchatwebhook": {
+  "version": "1.4.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/dcw",
+    "help": "Show or hide the Discord Chat Webhook settings."
+   }
+  ]
+ },
  "dispeller": {
   "version": "1.5.2.0",
   "scan": 6,
@@ -1697,6 +2027,16 @@
    {
     "cmd": "/dispeller",
     "help": "Open Dispeller - Find shared models in your glamour dresser! Use \"/dispeller config\" for settings."
+   }
+  ]
+ },
+ "displaceplugin": {
+  "version": "7.5.1.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/displace",
+    "help": "load config window."
    }
   ]
  },
@@ -1769,6 +2109,16 @@
    }
   ]
  },
+ "draganddroptexturing": {
+  "version": "0.1.1.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/ddt",
+    "help": "Opens the config window. Subcommands: /ddt export, re-export all textures, /ddt clear, clear virtual cache."
+   }
+  ]
+ },
  "dragoonmaycry": {
   "version": "1.4.0.4",
   "scan": 6,
@@ -1816,6 +2166,16 @@
    {
     "cmd": "/dummy",
     "help": "opens Dummy settings"
+   }
+  ]
+ },
+ "dupefinder": {
+  "version": "1.1.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/dupes",
+    "help": "Show or hide the Dupe Finder window."
    }
   ]
  },
@@ -1914,13 +2274,42 @@
    }
   ]
  },
+ "easyfullscreen": {
+  "version": "1.5.0.0",
+  "scan": 6,
+  "commands": []
+ },
  "easytranslate-dalamudplugin": {
   "version": "7.0.1.0",
   "scan": 6,
   "commands": []
  },
+ "easyzoomreborn": {
+  "version": "7.5.0.3",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/ez",
+    "help": "Opens the EasyZoomReborn configuration window."
+   }
+  ]
+ },
+ "echoglam-plugin": {
+  "version": "2.0.7",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/echoglam",
+    "help": "Opens EchoGlam."
+   },
+   {
+    "cmd": "/eg",
+    "help": "Opens EchoGlam."
+   }
+  ]
+ },
  "echoglossian": {
-  "version": "4.2601.1128.2348",
+  "version": "4.2601.1221.6",
   "scan": 6,
   "commands": [
    {
@@ -1933,7 +2322,141 @@
    },
    {
     "cmd": "/eglotranslatordebugger",
-    "help": "Opens the Translator Debugger and Metrics window."
+    "help": null
+   }
+  ]
+ },
+ "echokraut": {
+  "version": "0.20.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/ekt",
+    "help": "Toggles Echokraut"
+   },
+   {
+    "cmd": "/ekttalk",
+    "help": "Toggles dialogue voicing"
+   },
+   {
+    "cmd": "/ektbtalk",
+    "help": "Toggles battle dialogue voicing"
+   },
+   {
+    "cmd": "/ektbubble",
+    "help": "Toggles bubble voicing"
+   },
+   {
+    "cmd": "/ektchat",
+    "help": "Toggles chat voicing"
+   },
+   {
+    "cmd": "/ektcutschoice",
+    "help": "Toggles cutscene choice voicing"
+   },
+   {
+    "cmd": "/ektchoice",
+    "help": "Toggles choice voicing"
+   },
+   {
+    "cmd": "/ek",
+    "help": "Opens the Voice Clip Manager"
+   },
+   {
+    "cmd": "/echokraut",
+    "help": "Opens the Voice Clip Manager (same as /ek)"
+   },
+   {
+    "cmd": "/ekconfig",
+    "help": "Opens the configuration window"
+   },
+   {
+    "cmd": "/ekfirst",
+    "help": "Opens the first-time setup window"
+   },
+   {
+    "cmd": "/ekdata",
+    "help": "Opens the Game Data Tools window"
+   },
+   {
+    "cmd": "/ektest",
+    "help": "Runs the self-test and writes a report (\"/ektest all\" includes the interactive steps)"
+   }
+  ]
+ },
+ "echomix-plugin": {
+  "version": "2.0.2",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/echomix",
+    "help": "Opens the EchoMix window."
+   },
+   {
+    "cmd": "/el",
+    "help": "Jumps straight to the EchoMix Listener view."
+   },
+   {
+    "cmd": "/emix",
+    "help": "Jumps straight to the EchoMix DJ Deck view."
+   }
+  ]
+ },
+ "echonav-plugin": {
+  "version": "1.0.0.5",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/echonav",
+    "help": "Opens EchoNav."
+   }
+  ]
+ },
+ "echorama": {
+  "version": "0.1.0.2",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/er",
+    "help": "Creates a 360 panorama picture of your current location. /er"
+   }
+  ]
+ },
+ "echoroleplay-plugin": {
+  "version": "1.0.0.5",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/echorp",
+    "help": "Opens EchoRoleplay."
+   },
+   {
+    "cmd": "/erp",
+    "help": "Opens EchoRoleplay. Short for /echorp."
+   }
+  ]
+ },
+ "echosim-plugin": {
+  "version": "2.0.0.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/echosim",
+    "help": "Open the EchoSim rotation simulator. Also /es."
+   },
+   {
+    "cmd": "/es",
+    "help": "Open the EchoSim rotation simulator."
+   }
+  ]
+ },
+ "echosync": {
+  "version": "1.0.0.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/es",
+    "help": null
    }
   ]
  },
@@ -1966,12 +2489,22 @@
   ]
  },
  "emotelog": {
-  "version": "1.1.7.1",
+  "version": "1.1.8.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/elog",
     "help": "Opens the Emote Log window, \"/elog config\" to open settings and \"/elog clear\" to clear the log"
+   }
+  ]
+ },
+ "emotereactor": {
+  "version": "0.1.1.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/emotereactor",
+    "help": "Open the EmoteReactor configuration window."
    }
   ]
  },
@@ -2003,6 +2536,16 @@
   "version": "2.0.1.9",
   "scan": 6,
   "commands": []
+ },
+ "entwine": {
+  "version": "1.9.2.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/entwine",
+    "help": "Opens or closes Entwine.\n\nCommands:\n    /entwine settings - Opens the settings\n    /entwine guide - Opens the guide\n    /entwine changelog - Shows what's new\n    /entwine on|off|toggle - Turns Entwine on or off\n    /entwine hide - Hides everything of Entwine, for pictures (again to show)\n    /entwine touch - Lets you pet and hold without a key (again to stop)\n    /entwine feet - Clicks use your hands, your feet, or whatever reaches, in turn\n    /entwine feel gentle|natural|firm - How your hands pet and stroke\n    /entwine stay - A hold stays when you let go (again to stop)\n    /entwine lift - Takes every hand and foot that stays off\n    /entwine keeps - A hand you moved to and fro on a penis strokes on by itself (18+)\n    /entwine part <name> - Turns one of your parts on or off\n    /entwine role give|receive|both|touch - What you do (18+)\n    /entwine wheel - Opens the companions' emote wheel\n    /entwine sync [name] - Puts their animation in step with yours\n    /entwine adjust [name] - Moves and turns one of you from where you both are, or lets go\n    /entwine adjust reset [name] - Back to where you both really are\n    /entwine lineup [name] - Puts one of you exactly on the other's spot, or lets go\n    /entwine toys stop - Stops every toy and turns the toy link off\n    /entwine intimate - Opens the intimate menu, or starts on your own (18+)\n    /entwine intimate off - Ends the round\n    /entwine climax|faster|slower|again - As in the intimate menu\n    /entwine cum - You cum now (18+, cum on)\n    /entwine cum push - Pushes out the cum that fills you\n    /entwine clean - Cleans the cum off you, on your pairs' screens too\n    /entwine clean all - Cleans all cum on your screen\nWithout a name, sync, adjust and lineup act on the one you're with, else the nearest within 3 m."
+   }
+  ]
  },
  "eurekahelper": {
   "version": "2.0.4.0",
@@ -2134,7 +2677,7 @@
   "commands": []
  },
  "facade": {
-  "version": "1.0.0.4",
+  "version": "1.0.0.5",
   "scan": 6,
   "commands": [
    {
@@ -2210,7 +2753,7 @@
   ]
  },
  "fatelimit": {
-  "version": "0.3.0.0",
+  "version": "0.3.1.0",
   "scan": 6,
   "commands": [
    {
@@ -2229,12 +2772,12 @@
   "commands": []
  },
  "fcch": {
-  "version": "2.6.0.0",
+  "version": "2.9.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/fcch",
-    "help": "Opens settings.\n- Deposit: da (All) | da1-da5 (Tabs) | ds (Custom) | dd (Dupes) | dc (Crystals)\n- Withdraw: wa (All) | wa1-wa5 (Tabs) | ws (Custom) | wp (Workshop) | wc (Crystals)\n- Gil: gd (Deposit) | gw (Withdraw) - e.g. 5k, 1m, 50%, all"
+    "help": null
    }
   ]
  },
@@ -2249,7 +2792,7 @@
   ]
  },
  "fctracker": {
-  "version": "0.0.0.43",
+  "version": "0.0.0.45",
   "scan": 6,
   "commands": [
    {
@@ -2259,6 +2802,20 @@
    {
     "cmd": "/fctrack",
     "help": null
+   }
+  ]
+ },
+ "fflogsviewer": {
+  "version": "2.5.3.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/fflogs",
+    "help": "Toggle the main window.\n         If given \"party\" or \"p\" as argument, open the party view and refresh the party state.\n         If given anything else, open the single view and search for a character name.\n         Support all player character placeholders (<t>, <1>, <mo>, etc.)."
+   },
+   {
+    "cmd": "/fflogsconfig",
+    "help": "Toggle the config window."
    }
   ]
  },
@@ -2386,6 +2943,16 @@
    }
   ]
  },
+ "foxyjumpscare": {
+  "version": "1.4.3.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/foxy",
+    "help": "Opens the Foxy Jumpscare settings window"
+   }
+  ]
+ },
  "fpsplugin": {
   "version": "1.7.1.1",
   "scan": 6,
@@ -2449,13 +3016,23 @@
    }
   ]
  },
+ "gatherbuddyreborn": {
+  "version": "7.5.8.35",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/vcollect",
+    "help": "Use to open the GatherBuddy interface."
+   }
+  ]
+ },
  "gatherchill": {
-  "version": "1.0.0.11",
+  "version": "1.0.0.21",
   "scan": 6,
   "commands": [
    {
     "cmd": "/gatherchill",
-    "help": "Open plugin interface\r\n/gatherchill start - Starts running list\r\n/gatherchill stop - Stops plugin\r\n/gatherchill overlay - opens the overlay\r\n/forager - other option\r\n/chill - other OTHER option"
+    "help": "Open plugin interface\n/gatherchill start - Starts running list\n/gatherchill stop - Stops plugin\n/gatherchill overlay - opens the overlay\n/forager - other option\n/chill - other OTHER option"
    },
    {
     "cmd": "/forager",
@@ -2586,6 +3163,16 @@
    }
   ]
  },
+ "glance": {
+  "version": "1.0.2.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/glance",
+    "help": "Open Glance. /glance on | off | toggle"
+   }
+  ]
+ },
  "globetrotter": {
   "version": "1.2.17",
   "scan": 6,
@@ -2642,7 +3229,7 @@
   ]
  },
  "gratis": {
-  "version": "0.1.3.0",
+  "version": "0.1.4.3",
   "scan": 6,
   "commands": [
    {
@@ -2671,10 +3258,6 @@
    },
    {
     "cmd": "/msq",
-    "help": null
-   },
-   {
-    "cmd": "/travel",
     "help": null
    },
    {
@@ -2771,6 +3354,16 @@
    }
   ]
  },
+ "greetygreeter": {
+  "version": "1.0.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/gg",
+    "help": "/gg - Open Greety Greeter panel. /gg settings - Open settings."
+   }
+  ]
+ },
  "gubal": {
   "version": "0.5.1.0",
   "scan": 6,
@@ -2801,13 +3394,23 @@
    }
   ]
  },
+ "haseldebug": {
+  "version": "1.76.5.0",
+  "scan": 6,
+  "commands": []
+ },
+ "haseltweaks": {
+  "version": "50.0.6.0",
+  "scan": 6,
+  "commands": []
+ },
  "heliosphere-plugin": {
   "version": "4.10.7.0",
   "scan": 6,
   "commands": []
  },
  "henchman": {
-  "version": "4.0.0.10",
+  "version": "4.0.0.15",
   "scan": 6,
   "commands": [
    {
@@ -2848,7 +3451,7 @@
   "commands": []
  },
  "hitspark": {
-  "version": "0.6.3.0",
+  "version": "0.10.0.0",
   "scan": 6,
   "commands": [
    {
@@ -2862,7 +3465,7 @@
   ]
  },
  "honorific": {
-  "version": "1.7.5.1",
+  "version": "1.7.5.2",
   "scan": 6,
   "commands": [
    {
@@ -2870,6 +3473,11 @@
     "help": "Open the Honorific config window."
    }
   ]
+ },
+ "hooky": {
+  "version": "1.7.0.0",
+  "scan": 6,
+  "commands": []
  },
  "hotbarbackup": {
   "version": "1.0.0.5",
@@ -2960,7 +3568,7 @@
   ]
  },
  "huntalerts": {
-  "version": "1.4.1.13",
+  "version": "1.4.1.16",
   "scan": 6,
   "commands": [
    {
@@ -2976,6 +3584,16 @@
    {
     "cmd": "/phb",
     "help": "Toggles UI\nArguments:\nreload - Reloads data\nlocal - Toggles the local hunt marks window\nnext - Flags the next hunt target to find\nlist - list all hunt targets by expansion"
+   }
+  ]
+ },
+ "huntbuddyreborn": {
+  "version": "7.5.8.5",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/hbr",
+    "help": "Toggles UI\nArguments:\nreload - Reloads data\nlocal - Toggles the local hunt marks window\nmini - Toggles the compact hunt bills window\nnext - Flags the next hunt target to find\nnext tp - Flags the next hunt target and teleports if in another zone\nroute - Opens the optimal hunt route page\nlist - list all hunt targets by expansion\nmarks - Opens the Mark of the X achievements page\nmilestones - Opens the hunt kill milestones page\nmarks log - Refreshes and logs all Mark achievement progress and data entries\nsettings - Opens the General settings page\ncfg - Lists, reads and changes settings from chat"
    }
   ]
  },
@@ -3094,7 +3712,7 @@
   ]
  },
  "ice": {
-  "version": "1.0.0.7",
+  "version": "1.0.0.9",
   "scan": 6,
   "commands": [
    {
@@ -3115,6 +3733,20 @@
   "version": "15.750.0.0",
   "scan": 6,
   "commands": []
+ },
+ "iinact": {
+  "version": "2.10.4.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/iinact",
+    "help": "Displays the IINACT main window"
+   },
+   {
+    "cmd": "/endenc",
+    "help": "Ends the current encounter IINACT is parsing"
+   }
+  ]
  },
  "imagenation": {
   "version": "1.0.0.11",
@@ -3289,12 +3921,12 @@
   ]
  },
  "itemvendorlocation": {
-  "version": "2.14.0.1",
+  "version": "3.0.1.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/pvendor",
-    "help": "Displays the Item Vendor Location config window"
+    "help": "Opens the item search window.\n/pvendor settings → Opens the settings window.\n/pvendor <item name> → Finds vendors for matching items."
    }
   ]
  },
@@ -3424,7 +4056,7 @@
   ]
  },
  "knightshopper": {
-  "version": "1.1.0.4",
+  "version": "1.1.0.9",
   "scan": 6,
   "commands": [
    {
@@ -3442,8 +4074,18 @@
   "scan": 6,
   "commands": []
  },
+ "lacisynchroni": {
+  "version": "2.0.20.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/laci",
+    "help": null
+   }
+  ]
+ },
  "lapcatcounter": {
-  "version": "1.1.1.1",
+  "version": "1.1.3.1",
   "scan": 6,
   "commands": [
    {
@@ -3479,7 +4121,7 @@
   ]
  },
  "lazyloot": {
-  "version": "5.3.3.3",
+  "version": "5.4.0.0",
   "scan": 6,
   "commands": [
    {
@@ -3496,8 +4138,33 @@
    }
   ]
  },
+ "ledger": {
+  "version": "2.0.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/ledger",
+    "help": "Open Ledger."
+   }
+  ]
+ },
+ "lemegeton": {
+  "version": "1.0.8.7",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/lemmy",
+    "help": null
+   }
+  ]
+ },
+ "levehelper": {
+  "version": "2.6.0.0",
+  "scan": 6,
+  "commands": []
+ },
  "lifestream": {
-  "version": "2.6.1.5",
+  "version": "2.6.1.10",
   "scan": 6,
   "commands": [
    {
@@ -3507,6 +4174,38 @@
    {
     "cmd": "/li",
     "help": "Return to home world. Type /lifestream and switch to \"Help\" tab for a list of built-in shortcuts."
+   },
+   {
+    "cmd": "/litest",
+    "help": null
+   }
+  ]
+ },
+ "lightlesssync": {
+  "version": "3.3.3.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/lightless",
+    "help": "↑;"
+   },
+   {
+    "cmd": "/light",
+    "help": null
+   }
+  ]
+ },
+ "lightwarden": {
+  "version": "2.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/lightwarden",
+    "help": "Lightwarden: open settings. '/lightwarden on' or 'off' turns everything on or off, '/lightwarden toggle' switches between the two, '/lightwarden pt' switches path tracing on and off."
+   },
+   {
+    "cmd": "/lw",
+    "help": "Lightwarden: open settings (the same as /lightwarden; '/lw on', 'off' or 'toggle' for everything)."
    }
   ]
  },
@@ -3525,6 +4224,16 @@
    }
   ]
  },
+ "lmeter": {
+  "version": "0.4.4.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/lm",
+    "help": "Opens the LMeter configuration window.\n/lm end → Ends current Act Encounter.\n/lm clear → Clears all Act encounter log data.\n/lm ct [number] → Toggles clickthrough status for the given profile.\n/lm toggle [number] → Toggles visibility for the given profile."
+   }
+  ]
+ },
  "logogramhelper": {
   "version": "0.0.3.8",
   "scan": 6,
@@ -3536,12 +4245,38 @@
   "commands": []
  },
  "lootview": {
-  "version": "1.6.6.0",
+  "version": "1.6.9.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/lv",
     "help": "Toggle LootView window\n→ /lv config - Open settings\n→ /lv currencies - Show or hide the currencies"
+   }
+  ]
+ },
+ "loporritsync": {
+  "version": "1.15.3.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/lop",
+    "help": "Opens the Loporrit UI"
+   },
+   {
+    "cmd": "/loporrit",
+    "help": "Opens the Loporrit UI"
+   },
+   {
+    "cmd": "/ss1",
+    "help": null
+   },
+   {
+    "cmd": "/ss",
+    "help": null
+   },
+   {
+    "cmd": "/lss",
+    "help": null
    }
   ]
  },
@@ -3556,6 +4291,20 @@
    {
     "cmd": "/runmacro",
     "help": "Execute a macro (Not usable inside macros). - /runmacro ## [individual|shared]."
+   }
+  ]
+ },
+ "macrochainredux": {
+  "version": "2.1.1.6",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/nextmacro",
+    "help": "Executes the next macro."
+   },
+   {
+    "cmd": "/runmacro",
+    "help": "Execute a macro. Usage: /runmacro ## [individual|shared]."
    }
   ]
  },
@@ -3662,21 +4411,17 @@
   ]
  },
  "mappingtherealm": {
-  "version": "1.0.0.22",
+  "version": "2.0.0.5",
   "scan": 6,
-  "commands": [
-   {
-    "cmd": "/mappingtherealm",
-    "help": "Open MappingTheRealm."
-   },
-   {
-    "cmd": "/mtr",
-    "help": "/mtr — Open the main window.\n/mtr flag — Travel to the current map flag.\n/mtr address <number> — Travel to a saved address.\n/mtr <district> <ward> — Travel to a housing ward.\n/mtr <district> <ward> <plot> — Travel to a housing plot.\n/mtr <world> — Request a World Visit."
-   }
-  ]
+  "commands": []
  },
  "mappy": {
   "version": "3.2.0.0",
+  "scan": 6,
+  "commands": []
+ },
+ "maresempiterne": {
+  "version": "1.15.6.4",
   "scan": 6,
   "commands": []
  },
@@ -3710,6 +4455,16 @@
    }
   ]
  },
+ "meddle-plugin": {
+  "version": "0.1.58.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/meddle",
+    "help": "Open the menu"
+   }
+  ]
+ },
  "memorymarker": {
   "version": "2.2.4.0",
   "scan": 6,
@@ -3729,6 +4484,20 @@
    }
   ]
  },
+ "midibard2": {
+  "version": "3.2.5.6",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/midibard",
+    "help": "Toggle MidiBard window"
+   },
+   {
+    "cmd": "/mbard",
+    "help": "Toggle MidiBard window"
+   }
+  ]
+ },
  "mimicryhelper": {
   "version": "1.0.1.9",
   "scan": 6,
@@ -3736,6 +4505,16 @@
    {
     "cmd": "/mimic",
     "help": "Bring up the main menu with buttons for Tank, Healer, and DPS roles. You can specify the first letter of the role as an argument (e.g. /mimic t)."
+   }
+  ]
+ },
+ "mingisynchronos": {
+  "version": "1.0.4.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/mingi",
+    "help": null
    }
   ]
  },
@@ -3755,7 +4534,7 @@
   "commands": []
  },
  "minigamesemporium": {
-  "version": "0.0.16.4",
+  "version": "0.0.16.5",
   "scan": 6,
   "commands": [
    {
@@ -3796,6 +4575,16 @@
    }
   ]
  },
+ "mitrecap": {
+  "version": "1.2.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/mitrecap",
+    "help": "Open the Mit Recap window."
+   }
+  ]
+ },
  "moaction": {
   "version": "4.10.1.0",
   "scan": 6,
@@ -3814,8 +4603,18 @@
    }
   ]
  },
+ "modsettingcommands": {
+  "version": "0.0.6.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/ifmodset",
+    "help": "Usage: "
+   }
+  ]
+ },
  "mogmail": {
-  "version": "1.3.0.0",
+  "version": "1.3.1.0",
   "scan": 6,
   "commands": [
    {
@@ -3830,7 +4629,7 @@
   "commands": []
  },
  "mogvault": {
-  "version": "1.0.0.4",
+  "version": "1.0.0.10",
   "scan": 6,
   "commands": [
    {
@@ -3840,7 +4639,7 @@
   ]
  },
  "monsterloothunter": {
-  "version": "1.6.24.7",
+  "version": "1.6.25.7",
   "scan": 6,
   "commands": [
    {
@@ -3874,6 +4673,20 @@
    {
     "cmd": "/moonbaseomega",
     "help": "Open the config window"
+   }
+  ]
+ },
+ "mountify": {
+  "version": "1.0.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/mountify",
+    "help": "Toggle the Mountify window. Subcommands: next, prev, pause, play, toggle, vol <0-100>, track, enable, disable, help."
+   },
+   {
+    "cmd": "/mf",
+    "help": "Alias for /mountify."
    }
   ]
  },
@@ -3947,6 +4760,16 @@
    }
   ]
  },
+ "navreborn": {
+  "version": "7.5.8.4",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/navreborn",
+    "help": "Opens the NavReborn window.\r\n/navreborn moveto <X> <Y> <Z> → move to raw coordinates\r\n/navreborn movedir <X> <Y> <Z> → move this many units over (relative to player facing)\r\n/navreborn movetarget → move to target's position\r\n/navreborn moveflag → move to flag position\r\n/navreborn flyto <X> <Y> <Z> → fly to raw coordinates\r\n/navreborn flydir <X> <Y> <Z> → fly this many units over (relative to player facing)\r\n/navreborn flytarget → fly to target's position\r\n/navreborn flyflag → fly to flag position\r\n/navreborn stop → stop all movement\r\n/navreborn reload → reload current territory's navmesh from cache\r\n/navreborn rebuild → rebuild current territory's navmesh from scratch\r\n/navreborn aligncamera → toggle aligning camera to movement direction\r\n/navreborn aligncamera true|yes|enable → enable aligning camera to movement direction\r\n/navreborn aligncamera false|no|disable → disable aligning camera to movement direction\r\n/navreborn dtr → toggle dtr status\r\n/navreborn collider → toggle collision debug visualization\r\n/navreborn cfg → list, read and change settings from chat"
+   }
+  ]
+ },
  "neatnoter": {
   "version": "2.7.6.0",
   "scan": 6,
@@ -4006,6 +4829,16 @@
   "scan": 6,
   "commands": []
  },
+ "nicetitle": {
+  "version": "1.0.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/nicetitle",
+    "help": "Open Nice Title configuration. \"/nicetitle debug\" toggles nameplate logging."
+   }
+  ]
+ },
  "nicknamer": {
   "version": "1.0.0.3",
   "scan": 6,
@@ -4017,6 +4850,16 @@
    {
     "cmd": "/nicknameconfig (or /nnconfig, /nnc)",
     "help": "Shows the config menu"
+   }
+  ]
+ },
+ "noclippy": {
+  "version": "0.5.0.24",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/noclippy",
+    "help": "/noclippy [on|off|toggle|dry|help] - Toggles the config window if no option is specified."
    }
   ]
  },
@@ -4069,6 +4912,20 @@
    }
   ]
  },
+ "nosillyreborn": {
+  "version": "7.5.8.5",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/nosilly",
+    "help": "Open No Silly Reborn. Add on, off, toggle, hold, rules, activity or cfg to switch input guarding or jump to a page."
+   },
+   {
+    "cmd": "/nsr",
+    "help": "Same as /nosilly."
+   }
+  ]
+ },
  "nosoliciting": {
   "version": "3.2.10.0",
   "scan": 6,
@@ -4084,7 +4941,7 @@
   ]
  },
  "notankyou": {
-  "version": "7.4.4.7",
+  "version": "7.4.5.6",
   "scan": 6,
   "commands": [
    {
@@ -4249,7 +5106,7 @@
   ]
  },
  "paissawah": {
-  "version": "1.0.0.7",
+  "version": "20.0.0.2",
   "scan": 6,
   "commands": [
    {
@@ -4269,12 +5126,12 @@
   ]
  },
  "pandorasbox": {
-  "version": "1.7.0.5",
+  "version": "1.7.0.11",
   "scan": 6,
   "commands": [
    {
     "cmd": "/pandora",
-    "help": "Opens the Pandora menu."
+    "help": null
    }
   ]
  },
@@ -4318,6 +5175,24 @@
    }
   ]
  },
+ "passportcheckerreborn": {
+  "version": "7.5.8.8",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/pfchecker",
+    "help": "Open Passport Checker Reborn menu. Add cfg to read or change settings."
+   },
+   {
+    "cmd": "/pcr",
+    "help": "Open Passport Checker Reborn menu."
+   },
+   {
+    "cmd": "/pcrparty",
+    "help": "Toggle the Party List Overlay on or off."
+   }
+  ]
+ },
  "pathfinder": {
   "version": "0.1.7.1",
   "scan": 6,
@@ -4334,6 +5209,16 @@
    {
     "cmd": "/patcount",
     "help": "Toggle counter UI"
+   }
+  ]
+ },
+ "patmehonorific": {
+  "version": "0.0.7.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/patmehonorific",
+    "help": "Available subcommands for /patmehonorific are info, config, enable and disable"
    }
   ]
  },
@@ -4459,6 +5344,16 @@
    }
   ]
  },
+ "platepeek": {
+  "version": "1.4.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/platepeek",
+    "help": "Open PlatePeek settings. \"/platepeek show\" toggles the inspector. \"/platepeek selftest\" runs diagnostics."
+   }
+  ]
+ },
  "playertags": {
   "version": "1.12.5.0",
   "scan": 6,
@@ -4484,7 +5379,7 @@
   ]
  },
  "pluginpresetmanager": {
-  "version": "1.0.7.0",
+  "version": "20.0.0.4",
   "scan": 6,
   "commands": [
    {
@@ -4494,6 +5389,20 @@
    {
     "cmd": "/ppm",
     "help": "Apply a preset by name or 'alwayson' to disable all except always-on. Usage: /ppm <preset name|alwayson>"
+   }
+  ]
+ },
+ "portraitfixer": {
+  "version": "1.0.1.7",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/pfixsave",
+    "help": "Updates the portrait for the currently selected gearset/equipment"
+   },
+   {
+    "cmd": "/pfixconfig",
+    "help": "Show the Portrait Fixer settings"
    }
   ]
  },
@@ -4554,6 +5463,30 @@
   "scan": 6,
   "commands": []
  },
+ "provokecounter": {
+  "version": "1.3.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/provokecounter",
+    "help": "Open provoke counter stats. Use 'reset' to clear current zone counts."
+   }
+  ]
+ },
+ "proximityvoicechat": {
+  "version": "0.5.16.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/proximityvoicechat",
+    "help": "Open the ProximityVoiceChat window"
+   },
+   {
+    "cmd": "/pvc",
+    "help": "Open the ProximityVoiceChat window"
+   }
+  ]
+ },
  "proxyplayer": {
   "version": "1.2.0.1",
   "scan": 6,
@@ -4612,7 +5545,7 @@
   ]
  },
  "pvpstats": {
-  "version": "2.7.1.1",
+  "version": "2.8.0.0",
   "scan": 6,
   "commands": [
    {
@@ -4663,6 +5596,16 @@
    }
   ]
  },
+ "quack": {
+  "version": "0.1.5.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/quack",
+    "help": "Available subcommands for /quack are main, config, eval, exec and cancel"
+   }
+  ]
+ },
  "questaway": {
   "version": "2.0.1.0",
   "scan": 6,
@@ -4674,7 +5617,7 @@
   ]
  },
  "questionable": {
-  "version": "15.756.3.64",
+  "version": "16.1.0.6",
   "scan": 6,
   "commands": [
    {
@@ -4796,12 +5739,12 @@
   ]
  },
  "quicktransfer": {
-  "version": "2.0.0.2",
+  "version": "2.2.0.2",
   "scan": 6,
   "commands": [
    {
     "cmd": "/qt",
-    "help": "Open QuickTransfer settings"
+    "help": null
    }
   ]
  },
@@ -4815,6 +5758,16 @@
    }
   ]
  },
+ "racefilter": {
+  "version": "1.3.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/racefilter",
+    "help": "Open RaceFilter config. \"/racefilter toggle\" flips the master switch."
+   }
+  ]
+ },
  "racingway": {
   "version": "0.1.1.9",
   "scan": 6,
@@ -4822,6 +5775,20 @@
    {
     "cmd": "/race",
     "help": "Open the main UI\n/race quit → Quit current race"
+   }
+  ]
+ },
+ "raidsrewritten": {
+  "version": "2.3.9.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/raidsrewritten",
+    "help": "Open the RaidsRewritten window"
+   },
+   {
+    "cmd": "/rr",
+    "help": "Open the RaidsRewritten window"
    }
   ]
  },
@@ -4849,6 +5816,11 @@
    }
   ]
  },
+ "reaction": {
+  "version": "1.3.5.1",
+  "scan": 6,
+  "commands": []
+ },
  "reactionex": {
   "version": "1.0.1.2",
   "scan": 6,
@@ -4869,6 +5841,16 @@
   "scan": 6,
   "commands": []
  },
+ "reborntoolbox": {
+  "version": "7.5.0.0",
+  "scan": 6,
+  "commands": []
+ },
+ "rebound": {
+  "version": "1.7.0.3",
+  "scan": 6,
+  "commands": []
+ },
  "rec-cue": {
   "version": "0.0.3.0",
   "scan": 6,
@@ -4878,6 +5860,11 @@
     "help": "Show/hide the indicator or open the configuration window. Options: show, hide"
    }
   ]
+ },
+ "recruitmentrefresher": {
+  "version": "0.0.5.0",
+  "scan": 6,
+  "commands": []
  },
  "redirect": {
   "version": "1.2.7.1",
@@ -4889,8 +5876,43 @@
    }
   ]
  },
+ "refitter": {
+  "version": "1.7.0.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/refitter",
+    "help": "Display the Refitter config window."
+   }
+  ]
+ },
+ "reggiex": {
+  "version": "0.0.3.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/reggiex",
+    "help": "Available subcommands for /reggiex are config, enable and disable"
+   }
+  ]
+ },
+ "relicroute": {
+  "version": "1.0.7.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/relicroute",
+    "help": "Open the RelicRoute window."
+   }
+  ]
+ },
  "relictracker": {
-  "version": "2.0.0.1",
+  "version": "3.1.0.3",
+  "scan": 6,
+  "commands": []
+ },
+ "remakeplaceplugin": {
+  "version": "7.5.2.0",
   "scan": 6,
   "commands": []
  },
@@ -4899,8 +5921,13 @@
   "scan": 6,
   "commands": []
  },
+ "removeduplicatepf": {
+  "version": "1.2.3.0",
+  "scan": 6,
+  "commands": []
+ },
  "repairdeez": {
-  "version": "20.0.0.6",
+  "version": "20.0.0.9",
   "scan": 6,
   "commands": [
    {
@@ -4910,12 +5937,22 @@
   ]
  },
  "repairme": {
-  "version": "1.0.1.22",
+  "version": "2.1.1.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/repairme",
-    "help": "RepairMe plugin configuration"
+    "help": "RepairMe plugin configuration. Usage: /repairme [condition|spiritbond|missing] [bar|percent|alert]"
+   }
+  ]
+ },
+ "reporthelper": {
+  "version": "1.0.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/reporthelper",
+    "help": "Open the Report Helper window."
    }
   ]
  },
@@ -4978,6 +6015,16 @@
    }
   ]
  },
+ "retainerinventoryprice": {
+  "version": "1.2.2.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/retainerprice",
+    "help": "Opens the Retainer Inventory Price window"
+   }
+  ]
+ },
  "retainersales": {
   "version": "1.4.0.0",
   "scan": 6,
@@ -5003,6 +6050,28 @@
    }
   ]
  },
+ "roleplayingvoicedalamud": {
+  "version": "0.6.1.8",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/rpvoice",
+    "help": "OpenConfig"
+   },
+   {
+    "cmd": "/ark",
+    "help": "OpenConfig"
+   },
+   {
+    "cmd": "/artemis",
+    "help": "OpenConfig"
+   },
+   {
+    "cmd": "/cc",
+    "help": "Chat With Custom NPC"
+   }
+  ]
+ },
  "roleplayprofiles": {
   "version": "1.2.0.5",
   "scan": 6,
@@ -5010,6 +6079,30 @@
    {
     "cmd": "/rpp",
     "help": "Controls the Roleplay Profiles plugin."
+   }
+  ]
+ },
+ "rollcall": {
+  "version": "1.2.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/rollcall",
+    "help": "Show or hide the RollCall window."
+   }
+  ]
+ },
+ "rotationsolver": {
+  "version": "7.5.8.35",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/rotation",
+    "help": null
+   },
+   {
+    "cmd": "/rsr",
+    "help": null
    }
   ]
  },
@@ -5062,7 +6155,7 @@
   ]
  },
  "saucy": {
-  "version": "2.2.0.1",
+  "version": "2.3.0.1",
   "scan": 6,
   "commands": [
    {
@@ -5076,8 +6169,18 @@
   "scan": 6,
   "commands": []
  },
+ "scripter": {
+  "version": "1.4.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/scripter",
+    "help": "Display the Scripter window."
+   }
+  ]
+ },
  "scrollabletabs": {
-  "version": "1.3.1.0",
+  "version": "1.5.0.0",
   "scan": 6,
   "commands": [
    {
@@ -5149,6 +6252,16 @@
    }
   ]
  },
+ "shoutrunner": {
+  "version": "3.1.0.2",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/sr",
+    "help": "Open ShoutRunner or use /sr run [preset name], /sr stop."
+   }
+  ]
+ },
  "shrinkage": {
   "version": "0.1.1.0",
   "scan": 6,
@@ -5214,6 +6327,16 @@
   "scan": 6,
   "commands": []
  },
+ "simpleglamourswitcher": {
+  "version": "1.4.1.3",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/sgs",
+    "help": "Open the Simple Glamour Switcher window."
+   }
+  ]
+ },
  "simpleheels": {
   "version": "0.11.1.14",
   "scan": 6,
@@ -5235,12 +6358,12 @@
   ]
  },
  "simplemarketboard": {
-  "version": "1.12.0.0",
+  "version": "1.13.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/smb",
-    "help": "main command entry:\n└ /smb → open the main window (market data table).\n└ /smb c|config → open the configuration window."
+    "help": null
    },
    {
     "cmd": "/mb",
@@ -5340,13 +6463,47 @@
    }
   ]
  },
+ "skintattoo": {
+  "version": "0.3.2.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/skintattoo",
+    "help": null
+   }
+  ]
+ },
  "skippy": {
-  "version": "2.3.0.0",
+  "version": "2.3.2.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/skippy",
     "help": "/skippy [on/off/log/user]: Toggle the plugin state, export debug logs, print your UserID, or open the settings window."
+   }
+  ]
+ },
+ "smartexpertdelivery": {
+  "version": "1.5.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/sed",
+    "help": "Open the Smart Expert Delivery settings."
+   }
+  ]
+ },
+ "smartpings": {
+  "version": "0.3.15.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/smartpings",
+    "help": "Open the SmartPings window"
+   },
+   {
+    "cmd": "/sp",
+    "help": "Open the SmartPings window"
    }
   ]
  },
@@ -5360,38 +6517,68 @@
    }
   ]
  },
+ "snowcloak": {
+  "version": "6.1.0.2",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/snow",
+    "help": "Opens the Snowcloak UI. Aliases include /snowcloak and /sync."
+   },
+   {
+    "cmd": "/snowcloak",
+    "help": null
+   },
+   {
+    "cmd": "/sync",
+    "help": null
+   },
+   {
+    "cmd": "/animsync",
+    "help": "Resets animation state of yourself, your target, and party members so that they all line up. Local only, does not affect unsynced players."
+   },
+   {
+    "cmd": "/venue",
+    "help": "Manage your venues or ads. Use /venue ad to manage advertisements."
+   },
+   {
+    "cmd": "/snowvenueplot",
+    "help": null
+   }
+  ]
+ },
  "somethingneeddoing": {
   "version": "15.20",
   "scan": 6,
   "commands": []
  },
  "sonarplugin": {
-  "version": "15.757.0.0",
+  "version": "15.758.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/sonar",
-    "help": "Open/close Sonar's main window"
+    "help": "CmdSonarHelp"
    },
    {
     "cmd": "/sonarconfig (or /sonarcfg)",
-    "help": "Open/close Sonar's configuration"
+    "help": "CmdSonarConfigHelp"
    },
    {
     "cmd": "/sonarsupport",
-    "help": "Contact Sonar Support"
+    "help": "CmdSonarSupportHelp"
    },
    {
     "cmd": "/sonaron (or /sonarenable)",
-    "help": "Turn Global Contribute on"
+    "help": "CmdSonarOnHelp"
    },
    {
     "cmd": "/sonaroff (or /sonardisable)",
-    "help": "Turn Global Contribute off"
+    "help": "CmdSonarOffHelp"
    },
    {
     "cmd": "/sonartoggle",
-    "help": "Toggle Global Contribute on/off"
+    "help": "CmdSonarToggleHelp"
    }
   ]
  },
@@ -5467,8 +6654,18 @@
    }
   ]
  },
+ "sphene": {
+  "version": "1.1.16.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/sphene",
+    "help": null
+   }
+  ]
+ },
  "splatoon": {
-  "version": "3.9.2.33",
+  "version": "3.9.2.34",
   "scan": 6,
   "commands": [
    {
@@ -5482,6 +6679,16 @@
    {
     "cmd": "/loadsplatoon",
     "help": "Manually load Splatoon"
+   }
+  ]
+ },
+ "spotifyhonorific": {
+  "version": "1.22.1.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/spotifyhonorific",
+    "help": "Use /spotifyhonorific to open the settings window, /spotifyhonorific nearby to see nearby players' titles, or /spotifyhonorific stats to view performance statistics."
    }
   ]
  },
@@ -5542,12 +6749,12 @@
   "commands": []
  },
  "statustimers": {
-  "version": "1.0.4.1",
+  "version": "1.0.4.2",
   "scan": 6,
   "commands": [
    {
     "cmd": "/statustimers",
-    "help": "Open the main window"
+    "help": "Open settings. Use setup for a new profile or toggleall to show or hide overlays."
    }
   ]
  },
@@ -5668,6 +6875,25 @@
    }
   ]
  },
+ "talktypewriter": {
+  "version": "0.1.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/talktypewriter",
+    "help": "Open TalkTypewriter settings, or set the speed with an argument: /talktypewriter 90"
+   },
+   {
+    "cmd": "/ttw",
+    "help": "Short form of /talktypewriter: /ttw 90, /ttw on, /ttw off, /ttw instant on"
+   }
+  ]
+ },
+ "tallafell": {
+  "version": "1.0.0.6",
+  "scan": 6,
+  "commands": []
+ },
  "targetdebuffs": {
   "version": "2.0.0.6",
   "scan": 6,
@@ -5725,6 +6951,16 @@
    }
   ]
  },
+ "telesto": {
+  "version": "1.0.1.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/telesto",
+    "help": "Open Telesto configuration"
+   }
+  ]
+ },
  "termfilter2": {
   "version": "1.0.0.2",
   "scan": 6,
@@ -5764,7 +7000,7 @@
   ]
  },
  "texttotalk": {
-  "version": "1.40.10.0",
+  "version": "1.41.0.0",
   "scan": 6,
   "commands": [
    {
@@ -5839,7 +7075,7 @@
   ]
  },
  "throwcrapout": {
-  "version": "0.6.0.4",
+  "version": "0.6.0.7",
   "scan": 6,
   "commands": [
    {
@@ -5859,7 +7095,7 @@
   ]
  },
  "tidychat": {
-  "version": "3.2.0.1",
+  "version": "3.3.2.0",
   "scan": 6,
   "commands": [
    {
@@ -5879,6 +7115,88 @@
    {
     "cmd": "/tilted",
     "help": "opens the configuration window"
+   }
+  ]
+ },
+ "tinycmds": {
+  "version": "8.10.4",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/all",
+    "help": null
+   },
+   {
+    "cmd": "/clearflag",
+    "help": null
+   },
+   {
+    "cmd": "/tinyhelp",
+    "help": null
+   },
+   {
+    "cmd": "/echoerr",
+    "help": null
+   },
+   {
+    "cmd": "/emotetext",
+    "help": null
+   },
+   {
+    "cmd": "/execute",
+    "help": null
+   },
+   {
+    "cmd": "/tinycmds",
+    "help": null
+   },
+   {
+    "cmd": "/findfate",
+    "help": null
+   },
+   {
+    "cmd": "/whereis",
+    "help": null
+   },
+   {
+    "cmd": "/popup",
+    "help": null
+   },
+   {
+    "cmd": "/noop",
+    "help": null
+   },
+   {
+    "cmd": "/playsound",
+    "help": null
+   },
+   {
+    "cmd": "/timer",
+    "help": null
+   },
+   {
+    "cmd": "/useitem",
+    "help": null
+   },
+   {
+    "cmd": "/ifjob",
+    "help": null
+   },
+   {
+    "cmd": "/ifcmd",
+    "help": null
+   },
+   {
+    "cmd": "/ifgp",
+    "help": null
+   },
+   {
+    "cmd": "/ifzone",
+    "help": null
+   },
+   {
+    "cmd": "/ifmount",
+    "help": null
    }
   ]
  },
@@ -5905,7 +7223,7 @@
   ]
  },
  "titleedit": {
-  "version": "3.0.7.0",
+  "version": "3.1.1.1",
   "scan": 6,
   "commands": [
    {
@@ -5933,12 +7251,36 @@
   ]
  },
  "toastingwayplugin": {
-  "version": "1.4.0.1",
+  "version": "2.0.0.0",
   "scan": 6,
   "commands": [
    {
     "cmd": "/tw",
-    "help": "Open configuration"
+    "help": "Open configuration (/tw anchor, /tw test, /tw resetanchor)"
+   }
+  ]
+ },
+ "tomestoneviewer": {
+  "version": "0.3.0.3",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/tsconfig",
+    "help": "Toggle the config window."
+   },
+   {
+    "cmd": "/ts",
+    "help": "Toggle the main window.\n         If given \"party\" or \"p\" as argument, open the party view and refresh the party state.\n         If given anything else, open the single view and search for a character name.\n         Support all player character placeholders (<t>, <1>, <mo>, etc.)."
+   }
+  ]
+ },
+ "tomfoolery": {
+  "version": "1.0.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/tomfoolery",
+    "help": "Open TomFoolery. /tomfoolery on|off switches targeting."
    }
   ]
  },
@@ -6012,7 +7354,7 @@
   ]
  },
  "trackytrack": {
-  "version": "1.7.5.2",
+  "version": "1.7.5.4",
   "scan": 6,
   "commands": [
    {
@@ -6120,6 +7462,16 @@
    }
   ]
  },
+ "understudy": {
+  "version": "1.0.0.8",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/understudy",
+    "help": "Open the Understudy main window."
+   }
+  ]
+ },
  "unloaderrorfuckoff": {
   "version": "1.0.0.10",
   "scan": 6,
@@ -6141,7 +7493,7 @@
   ]
  },
  "vanillaplus": {
-  "version": "1.4.5.13",
+  "version": "1.4.7.9",
   "scan": 6,
   "commands": [
    {
@@ -6282,9 +7634,13 @@
   ]
  },
  "viwi": {
-  "version": "0.0.0.62",
+  "version": "0.0.0.69",
   "scan": 6,
   "commands": [
+   {
+    "cmd": "/viwirestart",
+    "help": "Restarts the client using VIWI launch settings. Optional: /viwirestart NA|EU|OCE|JP"
+   },
    {
     "cmd": "/ws",
     "help": null
@@ -6342,10 +7698,6 @@
     "help": null
    },
    {
-    "cmd": "/viwirestart",
-    "help": "Restart the client using AutoLogin settings. Optional: /viwirestart NA|EU|OCE|JP"
-   },
-   {
     "cmd": "/viwi",
     "help": "Opens the VIWI dashboard."
    }
@@ -6376,7 +7728,7 @@
   ]
  },
  "vsatisfy": {
-  "version": "0.0.0.51",
+  "version": "0.0.0.53",
   "scan": 6,
   "commands": [
    {
@@ -6396,7 +7748,7 @@
   ]
  },
  "wahbuttons": {
-  "version": "20.0.0.4",
+  "version": "20.0.0.6",
   "scan": 6,
   "commands": [
    {
@@ -6406,7 +7758,7 @@
   ]
  },
  "wahjumps": {
-  "version": "20.0.0.2",
+  "version": "20.0.0.3",
   "scan": 6,
   "commands": [
    {
@@ -6416,7 +7768,7 @@
   ]
  },
  "wahtools": {
-  "version": "20.0.0.91",
+  "version": "20.0.0.127",
   "scan": 6,
   "commands": [
    {
@@ -6430,12 +7782,12 @@
   ]
  },
  "wahventory": {
-  "version": "20.0.0.11",
+  "version": "20.0.0.12",
   "scan": 6,
   "commands": [
    {
     "cmd": "/wahventory",
-    "help": "Open the wahventory window\n/wahventory auto - Execute auto-discard for configured items"
+    "help": "Open the Wahventory window\n/wahventory auto - Discard what is on your auto-discard list"
    }
   ]
  },
@@ -6480,12 +7832,22 @@
   ]
  },
  "weatherman": {
-  "version": "2.5.0.6",
+  "version": "2.5.0.10",
   "scan": 6,
   "commands": [
    {
     "cmd": "/weatherman",
     "help": "Toggle plugin settings"
+   }
+  ]
+ },
+ "weave": {
+  "version": "0.99.6.2",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/weave",
+    "help": "Open Weave. Use /weave settings or /weave profiler to open those windows."
    }
   ]
  },
@@ -6524,8 +7886,18 @@
    }
   ]
  },
+ "wheresmouse": {
+  "version": "1.0.0.9",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/wheremouse",
+    "help": "Open Where's Mouse configuration"
+   }
+  ]
+ },
  "whichmount": {
-  "version": "1.5.6.0",
+  "version": "1.5.7.0",
   "scan": 6,
   "commands": [
    {
@@ -6596,6 +7968,11 @@
     "help": "Change window title. Empty to revert."
    }
   ]
+ },
+ "wolua": {
+  "version": "4.3.4",
+  "scan": 6,
+  "commands": []
  },
  "wondroustailssolver": {
   "version": "3.2.2.6",
@@ -6710,6 +8087,30 @@
    }
   ]
  },
+ "xivcomboexpanded": {
+  "version": "2.0.6.3",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/pcombo",
+    "help": "Open the XIV Combo Expanded main interface."
+   }
+  ]
+ },
+ "xivcombovx": {
+  "version": "9.35.3",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/pcombovx",
+    "help": "Open a window to edit custom combo settings."
+   },
+   {
+    "cmd": "/pcombo",
+    "help": null
+   }
+  ]
+ },
  "xivcontrollertoggle": {
   "version": "1.2.5.0",
   "scan": 6,
@@ -6736,6 +8137,16 @@
   "version": "0.4.5",
   "scan": 6,
   "commands": []
+ },
+ "xivesp": {
+  "version": "1.11.4",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/esp",
+    "help": "Check or change the active filter. Subcommands:\n/esp clear -> clear the current filter\n/esp target -> set a substring filter for the full name of your current (soft/hard/focus) target\n/esp substring|string|substr|sub (text) -> set a literal substring name filter\n/esp glob (pattern) -> set a glob name filter\n/esp regex (pattern) -> set a regex name filter\n/esp npc|any -> filter to tag all non-player objects\n/esp dol|gather -> filter to tag all gathering nodes\n/esp current|check -> show current filter (can also omit the subcommand)"
+   }
+  ]
  },
  "xivfatalframe": {
   "version": "1.3.0.1",
@@ -6797,6 +8208,24 @@
    }
   ]
  },
+ "xivmediaplayer": {
+  "version": "0.1.7.5",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/xmpupdate",
+    "help": "Manually check and update dependencies for XivMediaPlayer"
+   },
+   {
+    "cmd": "/media",
+    "help": null
+   },
+   {
+    "cmd": "/watchparty",
+    "help": "Open the Watch Party community directory"
+   }
+  ]
+ },
  "xivreflex": {
   "version": "1.0.1.0",
   "scan": 6,
@@ -6831,6 +8260,20 @@
    }
   ]
  },
+ "xivvoices": {
+  "version": "1.6.0.10",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/xivvoices",
+    "help": "See '/xivvoices help' for more."
+   },
+   {
+    "cmd": "/xivv",
+    "help": "Alias for /xivvoices."
+   }
+  ]
+ },
  "xivwindowresizer": {
   "version": "1.0.1.0",
   "scan": 6,
@@ -6842,7 +8285,7 @@
   ]
  },
  "yesalready": {
-  "version": "1.15.8.0",
+  "version": "1.15.9.0",
   "scan": 6,
   "commands": [
    {
@@ -6873,6 +8316,20 @@
    {
     "cmd": "/pzodiac",
     "help": "Open a window to edit various settings."
+   }
+  ]
+ },
+ "zodiacbuddyreborn": {
+  "version": "7.5.6.1",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/pzodiac",
+    "help": "Open a window to edit various settings."
+   },
+   {
+    "cmd": "/ztarget",
+    "help": "Open the ZodiacBuddy target tracking window."
    }
   ]
  }
