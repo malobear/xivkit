@@ -2,17 +2,43 @@
 
 **Browse the site: https://xivkit.com**
 
-A curated, hand-picked list of FFXIV tools I actually use. Kept small on purpose, updated whenever something new earns a spot. The site is available in English, Japanese, German, and French.
+XIVKit is a free, fan-made Final Fantasy XIV (FFXIV, FF14) site with original calculators and guides that use live market board prices, a searchable Dalamud plugin directory, and a hand-picked list of community tools. The main pages are available in English, Japanese, German, and French.
+
+[![The XIVKit Dalamud plugin directory, with search, filters, and plugin categories](img/readme-plugin-directory.png)](https://xivkit.com/plugins/)
 
 ## What's on the site
 
-- [Tools](https://xivkit.com/): market board data, crafting trackers, theorycrafting calculators, progress checklists, glamour and mod sources, and other reference sites. Each one is badged "I use this" or "Not tried yet", and a filter shows either group.
-- Guides: [Jump Puzzle Macros](https://xivkit.com/jump-puzzle-macros.html), [Second Hunt for Astronomy](https://xivkit.com/second-hunt-for-astronomy.html), [Hunt for Astronomy](https://xivkit.com/hunt-for-astronomy.html), [Keybound Brawler](https://xivkit.com/keybound-brawler.html), [Fan Fest Bingo Maker](https://xivkit.com/fanfest-bingo.html), [Trade-In Mounts](https://xivkit.com/trade-in-mounts.html), [Inventory & Retainer Decluttering](https://xivkit.com/inventory-decluttering.html), [Retainer Ventures](https://xivkit.com/retainer-ventures.html), and [Maps Night Shopping List](https://xivkit.com/treasure-maps.html), with live market prices where it helps.
-- Tools: [MSQ Tracker](https://xivkit.com/msq-tracker.html), a Main Scenario Quest tracker whose link carries your current quest, with a PNG progress card to share, and [Crafted Gear Shopping List](https://xivkit.com/crafted-gear.html), the cheapest HQ market board price for each piece of the current crafted gear for any combat, crafting, or gathering job, and [FF14 Birthday Converter](https://xivkit.com/birthday-converter.html), which turns a real date into an Eorzean nameday and back.
+### Dalamud plugin directory
 
-## Suggest a tool
+[Browse FFXIV plugins](https://xivkit.com/plugins/) by category, author, or tag: everything in Dalamud's official list, plus well-known third-party repositories marked with a badge. Each plugin page shows how to install it, and install counts, last update, and chat commands where they're known. It refreshes every week.
 
-Know a tool or plugin that belongs here? [Open an issue](https://github.com/malobear/xivkit/issues/new) with the link and a line on what it does, or send a pull request following the entry format under "Updating the list" below.
+### Calculators and trackers
+
+- [MSQ Tracker](https://xivkit.com/msq-tracker.html): Main Scenario Quest progress in a link you can share, with a PNG progress card.
+- [Currency Planner](https://xivkit.com/currency-planner.html): what to buy with tomestones, scrips, bicolor gemstones, seals, MGP, and other currencies before Evercold.
+- [Crafted Gear Shopping List](https://xivkit.com/crafted-gear.html): the cheapest HQ market board price for each piece of the current crafted gear, for any job.
+- [Retainer Ventures](https://xivkit.com/retainer-ventures.html): which ventures earn the most gil for your retainer.
+- [Maps Night Shopping List](https://xivkit.com/treasure-maps.html): which treasure maps to buy for your party.
+- [FF14 Birthday Converter](https://xivkit.com/birthday-converter.html): turns a real date into an Eorzean nameday and back.
+- [Fan Fest Bingo Maker](https://xivkit.com/fanfest-bingo.html): build and share a keynote bingo card.
+
+### Guides
+
+- [Housing for Beginners](https://xivkit.com/housing-for-beginners.html): permits, furnishing limits, upkeep, and picture galleries for every fixture.
+- [FFXIV Mods](https://xivkit.com/ffxiv-mods.html): how to install mods with Penumbra and Glamourer, and where to find them.
+- [Trade-In Mounts](https://xivkit.com/trade-in-mounts.html): whether to grind or buy the materials.
+- [Inventory & Retainer Decluttering](https://xivkit.com/inventory-decluttering.html): what to keep, bank, or discard.
+- [Jump Puzzle Macros](https://xivkit.com/jump-puzzle-macros.html): exact, repeatable jump distances.
+- Moogle Treasure Trove (mogtome) events: [Second Hunt for Astronomy](https://xivkit.com/second-hunt-for-astronomy.html) and [Hunt for Astronomy](https://xivkit.com/hunt-for-astronomy.html).
+- [Keybound Brawler](https://xivkit.com/keybound-brawler.html): reward costs and the title grind.
+
+### Curated tool list
+
+[The home page](https://xivkit.com/) lists market board sites, crafting helpers, theorycrafting calculators, progress checklists, glamour sources, and other references. Each one is badged "I use this" or "Not tried yet", and a filter shows either group.
+
+## Suggest a tool or plugin
+
+Know a tool or plugin that belongs here? [Open an issue](https://github.com/malobear/xivkit/issues/new) with the link and a line on what it does. For a third-party plugin, include its custom repository address and a link to its source code. Pull requests are welcome too: tools follow the entry format under "Updating the list" below, and plugin repositories are one line in `directory/content/repos.json`.
 
 FINAL FANTASY XIV is a registered trademark of Square Enix Holdings Co., Ltd. This project is an unofficial, fan-made list, not affiliated with or endorsed by Square Enix. Each page carries the same notice in its footer.
 
