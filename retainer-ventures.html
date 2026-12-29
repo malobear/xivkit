@@ -741,6 +741,14 @@ async function fetchBatch(world, ids, attempts = 4) {
   return null;
 }
 
+// While someone types a stat, wait for a pause instead of starting a round of requests per keystroke:
+// Universalis turns requests away when too many arrive at once.
+let typingTimer = 0;
+function loadPricesSoon() {
+  clearTimeout(typingTimer);
+  typingTimer = setTimeout(loadPrices, 400);
+}
+
 // Prices only the items the shown retainers can run, in batches of 100.
 async function loadPrices(force) {
   if (state.view === "minions" && !force) loadMinions();
@@ -748,9 +756,9 @@ async function loadPrices(force) {
   const world = state.world;
   if (!ventures || !world) return;
   const ids = itemIdsNeeded().filter(id => force || !prices.has(`${world}:${id}`));
-  if (!ids.length) { render(false); return; }
-
   const progress = $("#priceProgress");
+  if (!ids.length) { progress.hidden = true; render(false); return; }
+
   progress.hidden = false;
   let failed = false;
   // Batches of 100 run a few at a time: one after another this took about 2 seconds a batch.
@@ -784,8 +792,8 @@ async function loadPrices(force) {
   await Promise.all(Array.from({ length: Math.min(PRICE_WORKERS, batches.length) }, worker));
   if (token !== loadToken) return;
   progress.hidden = true;
-  if (failed) setNotice("Some prices could not be loaded. Try Refresh prices.", true);
   render(false);
+  if (failed) setNotice("Some prices could not be loaded. Try Refresh prices.", true);
 }
 
 // ---- Minions tab
@@ -801,7 +809,7 @@ const PRIOR_RATE = 1 / 100, PRIOR_RUNS = 500;   // a typical drop rate, mixed in
 const mstate = Object.assign({ owned: {}, lodestone: null, buyFrom: "region", skipUnder: 10000, filter: "missing", sort: "odds" }, loadMinionState());
 if (!mstate.owned || typeof mstate.owned !== "object") mstate.owned = {};
 let minionData = null, minionLoad = null;
-let minionPriceToken = 0;
+let minionRequest = null;         // { dc, promise } while minion prices are loading
 const minionPrices = new Map();   // "data center:itemId" -> { region, dc }, each { price, perDay, worldId } or null
 
 function loadMinionState() {
@@ -976,9 +984,13 @@ async function loadMinions(force) {
   await worldsReady;
   const dc = dcOf(state.world), ids = minionData.minions.map(m => m.i);
   if (!dc || (!force && ids.every(id => minionPrices.has(`${dc}:${id}`)))) { if (state.view === "minions") renderMinions(); return; }
-  const token = ++minionPriceToken;
+  if (minionRequest && minionRequest.dc === dc) return minionRequest.promise;   // already on its way
+  const request = minionRequest = { dc };
+  request.promise = priceMinions(dc, ids).finally(() => { if (minionRequest === request) minionRequest = null; });
+  return request.promise;
+}
+async function priceMinions(dc, ids) {
   const results = await fetchBatch(dc, ids);
-  if (token !== minionPriceToken) return;
   if (results) {
     const byId = new Map(results.map(r => [r.itemId, r]));
     for (const id of ids) {
@@ -988,7 +1000,7 @@ async function loadMinions(force) {
     }
   }
   if (state.view === "minions") renderMinions();
-  if (!results) setNotice("Minion prices could not be loaded. Try Refresh prices.", true);
+  if (!results && dc === dcOf(state.world)) setNotice("Minion prices could not be loaded. Try Refresh prices.", true);
 }
 
 // ---- Collection sync through FFXIV Collect, which reads the Lodestone and allows browser requests
@@ -1135,7 +1147,7 @@ $("#retainerList").addEventListener("input", e => {
   else if (e.target.classList.contains("r-stat")) r.stat = e.target.value;
   else return;
   save();
-  if (!e.target.classList.contains("r-name")) { render(false); loadPrices(); }
+  if (!e.target.classList.contains("r-name")) { render(false); loadPricesSoon(); }
 });
 
 $("#retainerList").addEventListener("change", e => {
@@ -1180,7 +1192,7 @@ function onExploreInput(el, key) {
     state.shown = PAGE_SIZE;
     save();
     renderExplore();
-    loadPrices();
+    loadPricesSoon();
   });
 }
 onExploreInput($("#level"), "level");
