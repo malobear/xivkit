@@ -21,7 +21,7 @@
     "slug": "glamour",
     "name": "Glamour and mods",
     "blurb": "Outfit, plate and appearance tools, camera and screenshot helpers, and tools for mod loaders and posing.",
-    "count": 53
+    "count": 54
   },
   {
     "slug": "market",
@@ -51,13 +51,13 @@
     "slug": "chat-social",
     "name": "Chat and social",
     "blurb": "Chat windows and filters, friend lists, linkshells, translation, and tools for staying in touch.",
-    "count": 91
+    "count": 92
   },
   {
     "slug": "audio-music",
     "name": "Audio and music",
     "blurb": "Orchestrion, bard and music helpers, plus sound and volume controls.",
-    "count": 35
+    "count": 36
   },
   {
     "slug": "graphics",

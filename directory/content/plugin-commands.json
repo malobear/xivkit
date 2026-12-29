@@ -1850,6 +1850,16 @@
    }
   ]
  },
+ "dancy": {
+  "version": "0.3.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/dancy",
+    "help": "Open Main Window"
+   }
+  ]
+ },
  "deathrecap": {
   "version": "1.13.4.0",
   "scan": 6,
@@ -5189,6 +5199,24 @@
    }
   ]
  },
+ "peepingtim": {
+  "version": "2.1.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/ptim",
+    "help": "Opens P-Tim Window."
+   },
+   {
+    "cmd": "/peepingtim",
+    "help": "Opens P-Tim Window."
+   },
+   {
+    "cmd": "/ptimconfig",
+    "help": "Opens P-Tim Config."
+   }
+  ]
+ },
  "peepingtom": {
   "version": "1.7.25",
   "scan": 6,
@@ -6628,6 +6656,20 @@
    {
     "cmd": "/ssp",
     "help": "Adjust the game's performance volume by the specified quantity."
+   }
+  ]
+ },
+ "soundy": {
+  "version": "2.5.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/soundy",
+    "help": "Open Soundy's main window."
+   },
+   {
+    "cmd": "/soundyq",
+    "help": "Open SoundyQ or manage the local SoundyQ queue."
    }
   ]
  },
