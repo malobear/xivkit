@@ -17,7 +17,7 @@ XIVKit is a free, fan-made Final Fantasy XIV (FFXIV, FF14) site with original ca
 - [MSQ Tracker](https://xivkit.com/msq-tracker.html): Main Scenario Quest progress in a link you can share, with a PNG progress card.
 - [Currency Planner](https://xivkit.com/currency-planner.html): what to buy with tomestones, scrips, bicolor gemstones, seals, MGP, and other currencies before Evercold.
 - [Crafted Gear Shopping List](https://xivkit.com/crafted-gear.html): the cheapest HQ market board price for each piece of the current crafted gear, for any job.
-- [Retainer Ventures](https://xivkit.com/retainer-ventures.html): which ventures earn the most gil for your retainer.
+- [Retainer Ventures](https://xivkit.com/retainer-ventures.html): which ventures earn the most gil for your retainer, and which explorations to run for the minions you're missing.
 - [Maps Night Shopping List](https://xivkit.com/treasure-maps.html): which treasure maps to buy for your party.
 - [FF14 Birthday Converter](https://xivkit.com/birthday-converter.html): turns a real date into an Eorzean nameday and back.
 - [Fan Fest Bingo Maker](https://xivkit.com/fanfest-bingo.html): build and share a keynote bingo card.
@@ -282,6 +282,11 @@ icon paths, all from XIVAPI). The "Leveling and gear" tab shows example prices f
 `data/guide-snapshot.json` until the visitor's own world has loaded, then swaps to live prices.
 Refresh the snapshot now and then with `pnpm snapshot` (Excalibur) or
 `pnpm snapshot <world>`, and commit it: the file carries its own date, which the page shows.
+
+The Minions tab (`retainer-ventures.html#minions`) reads `data/minions.json`: how often each venture
+dropped each minion, from XIVStats, with ids from FFXIV Collect and venture details and icons from
+XIVAPI. Run `pnpm minions` after a patch. A visitor's collection is read in the browser from FFXIV
+Collect's public API and saved in `localStorage` under `xivkit-minions`.
 
 ### Currency planner data
 

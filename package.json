@@ -6,6 +6,7 @@
   "scripts": {
     "og": "node scripts/og.mjs",
     "ventures": "node scripts/ventures.mjs",
+    "minions": "node scripts/minions.mjs",
     "snapshot": "node scripts/guide-snapshot.mjs",
     "related": "node scripts/related-guides.mjs",
     "updated": "node scripts/guide-updated.mjs",

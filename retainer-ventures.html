@@ -12,8 +12,8 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FFXIV Retainer Ventures: Best Ones for Gil | XIVKit</title>
-<meta name="description" content="Rank every FFXIV retainer venture by what it earns on the market board for your retainer's class, level, and stats, using live Universalis prices and sales speed.">
+<title>FFXIV Retainer Ventures: Best for Gil and Minions | XIVKit</title>
+<meta name="description" content="Rank every FFXIV retainer venture by what it earns on the market board for your retainer's class, level, and stats, using live Universalis prices. Plus which exploration drops the retainer minions you're missing.">
 <link rel="canonical" href="https://xivkit.com/retainer-ventures.html">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta name="theme-color" content="#0c0b0e" media="(prefers-color-scheme: dark)">
@@ -21,8 +21,8 @@
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="XIVKit">
-<meta property="og:title" content="FFXIV Retainer Ventures: Best Ones for Gil | XIVKit">
-<meta property="og:description" content="Rank every retainer venture by what it earns on the market board for your retainer's class, level, and stats, using live prices and sales speed.">
+<meta property="og:title" content="FFXIV Retainer Ventures: Best for Gil and Minions | XIVKit">
+<meta property="og:description" content="Rank every retainer venture by what it earns on the market board for your retainer's class, level, and stats, using live prices. Plus which exploration drops the retainer minions you're missing.">
 <meta property="og:url" content="https://xivkit.com/retainer-ventures.html">
 <meta property="og:image" content="https://xivkit.com/img/og/og-retainer-ventures.png">
 <meta property="og:image:width" content="1200">
@@ -30,8 +30,8 @@
 <meta property="og:image:alt" content="Retainer Ventures: What to Send Them For">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="FFXIV Retainer Ventures: Best Ones for Gil | XIVKit">
-<meta name="twitter:description" content="Rank every retainer venture by what it earns on the market board for your retainer's class, level, and stats, using live prices and sales speed.">
+<meta name="twitter:title" content="FFXIV Retainer Ventures: Best for Gil and Minions | XIVKit">
+<meta name="twitter:description" content="Rank every retainer venture by what it earns on the market board for your retainer's class, level, and stats, using live prices. Plus which exploration drops the retainer minions you're missing.">
 <meta name="twitter:image" content="https://xivkit.com/img/og/og-retainer-ventures.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -89,6 +89,7 @@ h2{font-family:var(--display);font-weight:800;font-size:clamp(24px,3.4vw,34px);l
 .chip:disabled{opacity:.6;cursor:default}
 #refreshPrices{margin-left:auto}
 .ctl{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.ctl[hidden]{display:none}
 select,input[type="number"]{font:14px var(--body);background:var(--surface);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:4px 6px}
 input[type="number"]{width:5.5em}
 .price-progress{position:fixed;bottom:20px;right:20px;z-index:50;color:var(--ink);font-size:13px;background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 16px;box-shadow:0 6px 20px rgba(0,0,0,.18);display:flex;align-items:center;gap:9px}
@@ -157,6 +158,20 @@ input[type="text"]{font:14px var(--body);background:var(--surface);color:var(--i
 .muted{color:var(--muted);font-size:14px}
 .idle{color:var(--rose);font-size:14px;margin-top:6px}
 .hint{margin:0 0 4px}
+.item.plan>.cost{overflow-wrap:normal}
+.sync-status{margin:0 0 4px;font-size:14px;color:var(--muted)}
+.sync-status strong{color:var(--ink)}
+.sync-status.err{color:var(--rose)}
+.mhead{font-family:var(--display);font-size:20px;margin:28px 0 4px}
+.mrow{display:grid;grid-template-columns:auto auto 1fr auto;gap:4px 12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--rule)}
+.mrow>input{width:20px;height:20px;margin:6px 0 0;accent-color:var(--accent-solid)}
+.mrow.have .item-icon,.mrow.have .mprice{opacity:.55}
+.mrow .tag{margin:0 0 0 6px}
+.mrow summary{cursor:pointer;font-size:14px}
+.mrow .gtable{margin:6px 0;max-width:620px}
+.mprice{text-align:right;font-variant-numeric:tabular-nums}
+.mprice small{display:block;color:var(--muted);font-size:13px}
+.v-none{--v:var(--slate)}
 .empty{padding:16px 0;color:var(--muted)}
 .notice{padding:24px 0;color:var(--muted)}
 .notice.err{color:var(--rose);font-weight:600}
@@ -195,11 +210,11 @@ footer li{margin:5px 0}
 
 <header class="hero">
   <h1>Retainer ventures: what to send them for</h1>
-  <p class="lede">Every venture your retainer can run, ranked by what it earns on the market board, with live prices and how fast the haul actually sells.</p>
+  <p class="lede">Every venture your retainer can run, ranked by what it earns on the market board, with live prices and how fast the haul actually sells. Missing a retainer minion? See which 18 hour exploration to send each retainer on.</p>
   <!-- guide-updated:start -->
-  <p class="guide-updated" data-updated="2026-10-28" data-patch="7.57"><span class="gu-text">Updated for patch 7.57 · Oct 28, 2026</span></p>
+  <p class="guide-updated" data-updated="2026-12-29" data-patch="7.57"><span class="gu-text">Updated for patch 7.57 · Dec 29, 2026</span></p>
   <!-- guide-updated:end -->
-  <p class="wip-note">Field Exploration ventures are left out because their loot tables are random. Prices come from your own world, so pick it below.</p>
+  <p class="wip-note">What a whole exploration haul sells for, since the loot is random. The Minions tab covers the minions explorations can drop. Prices come from your own world, so pick it below.</p>
 </header>
 
 <section id="results">
@@ -208,6 +223,7 @@ footer li{margin:5px 0}
 
   <div class="view-tabs" role="tablist" id="viewTabs">
     <button type="button" class="view-tab" role="tab" data-view="plan">Plan all retainers</button>
+    <button type="button" class="view-tab" role="tab" data-view="minions">Minions</button>
     <button type="button" class="view-tab" role="tab" data-view="explore">Explore one retainer</button>
     <button type="button" class="view-tab" role="tab" data-view="guide">Leveling and gear</button>
   </div>
@@ -227,10 +243,11 @@ footer li{margin:5px 0}
   <p class="price-progress" id="priceProgress" role="status" aria-live="polite" hidden></p>
   <p class="notice" id="notice" role="status" hidden></p>
 
-  <div id="planView">
+  <div id="retainerEditor">
     <div class="retainers" id="retainerList" aria-label="Your retainers"></div>
     <div class="rbar">
       <button type="button" class="chip" id="addRetainer">Add retainer</button>
+      <button type="button" class="chip" id="addSet" hidden>Add one of each type</button>
       <label class="ctl" title="How many ventures you send each retainer on per day. A retainer you only check a few times a day does not run 24.">Ventures per retainer per day
         <input type="number" id="runs" min="1" max="24" step="1" inputmode="numeric">
       </label>
@@ -239,8 +256,55 @@ footer li{margin:5px 0}
       </label>
     </div>
     <p class="hint">New retainers copy the last one, so you only change what differs. Everything is saved in this browser.</p>
+  </div>
+
+  <div id="planView">
     <p class="plan-total" id="planTotal" hidden></p>
     <ul class="list" id="planList"></ul>
+  </div>
+
+  <div id="minionsView" hidden>
+    <form class="rbar" id="syncForm">
+      <label class="ctl">Lodestone character
+        <input type="text" id="lodestone" placeholder="Page address or ID" autocomplete="off">
+      </label>
+      <button type="submit" class="chip" id="syncBtn">Sync my minions</button>
+      <button type="button" class="link-btn" id="syncForget" hidden>Stop tracking</button>
+    </form>
+    <p class="sync-status" id="syncStatus" role="status"></p>
+    <p class="hint" id="syncHelp">Optional: ticks off the minions you already have. Find your character on the <a href="https://na.finalfantasyxiv.com/lodestone/character/" target="_blank" rel="noopener noreferrer">Lodestone</a> and paste the page address. The list comes from <a href="https://ffxivcollect.com/" target="_blank" rel="noopener noreferrer">FFXIV Collect</a>, and this page checks it again when you come back. Or tick them by hand below.</p>
+    <div class="rbar">
+      <label class="ctl" title="Missing minions that sell for less than this are left out of the picks. Set it to 0 to chase everything.">Just buy minions under
+        <input type="number" id="skipUnder" min="0" step="1000" inputmode="numeric"> gil
+      </label>
+      <label class="ctl">Buying from
+        <select id="buyFrom">
+          <option value="region">Any world in my region</option>
+          <option value="dc">Only my data center</option>
+        </select>
+      </label>
+    </div>
+    <p class="plan-total" id="minionTotal" hidden></p>
+    <ul class="list" id="minionPicks"></ul>
+
+    <h3 class="mhead">Every minion ventures can drop</h3>
+    <p class="hint" id="minionCount"></p>
+    <div class="rbar">
+      <div class="chips" id="minionFilter" role="group" aria-label="Show">
+        <button type="button" class="chip" data-filter="missing" aria-pressed="true">Missing</button>
+        <button type="button" class="chip" data-filter="owned" aria-pressed="false">Have</button>
+        <button type="button" class="chip" data-filter="all" aria-pressed="false">All</button>
+      </div>
+      <label class="ctl">Sort
+        <select id="minionSort">
+          <option value="odds">Best odds for my retainers</option>
+          <option value="dear">Most expensive</option>
+          <option value="cheap">Cheapest</option>
+          <option value="name">Name</option>
+        </select>
+      </label>
+    </div>
+    <ul class="list" id="minionList"></ul>
   </div>
 
   <div id="exploreView" hidden>
@@ -290,6 +354,9 @@ footer li{margin:5px 0}
     <li>Venture list, item yields, stat breakpoints, and item icons: the RetainerTask sheets and game icons from <a href="https://xivapi.com/" target="_blank" rel="noopener noreferrer">XIVAPI</a>, saved as <code>ventures.json</code> and refreshed after patches. A venture's yield steps up each time your retainer's gathering (or item level for combat classes) passes a breakpoint, so enter the stat shown on the retainer's own sheet.</li>
     <li>Market prices and sales speed: pulled live from the <a href="https://universalis.app/" target="_blank" rel="noopener noreferrer">Universalis</a> API for the world you pick. Gil per hour assumes you resend the retainer the moment it returns.</li>
     <li>Gil per hour is the rate while a retainer runs that venture. It cannot be kept up for items with few sales: a world only buys so many Lime Basil a day, however many retainers you send. The plan tab accounts for this by capping each item at a share of its daily sales, and shows gil per day instead.</li>
+    <li>Minion drops: venture results recorded by players through the <a href="https://github.com/Infiziert90/TrackyTrack" target="_blank" rel="noopener noreferrer">TrackyTrack</a> plugin and published by <a href="https://xivstats.com/venture" target="_blank" rel="noopener noreferrer">XIVStats</a>, patches <span id="minionPatches">7.1 to 7.55</span>. Some ventures have only a few hundred recorded runs, so I blend each rate with 500 runs at a typical 1 in 100. That stops a handful of lucky drops from topping the list. The real counts are in each minion's details.</li>
+    <li>The minion picks assume one exploration a day per retainer, and look for the set of ventures that finds the most different minions in 30 days. The gil given up is 18 hours of that retainer's income from the Plan tab. The other loot an exploration brings back is not counted, so the real cost is a little lower. Minions are priced at the cheapest listing on Universalis.</li>
+    <li>The minion list, and your collection if you add a Lodestone character, come from <a href="https://ffxivcollect.com/" target="_blank" rel="noopener noreferrer">FFXIV Collect</a>. Your browser asks it directly, and the character and minion list are only saved in this browser.</li>
   </ul>
 
   <div class="site-footer">
@@ -322,13 +389,17 @@ const jobMeta = id => JOBS.find(j => j.id === id) || JOBS[0];
 const DEFAULTS = { job: "BTN", level: 100, stat: "", world: "", sort: "hour", minVel: 1, maxDays: 3, runs: 4, share: 50, profiles: [], selected: "", view: "" };
 const state = Object.assign({}, DEFAULTS, loadSaved(), { shown: PAGE_SIZE });
 if (!Array.isArray(state.profiles)) state.profiles = [];
-if (!["plan", "explore", "guide"].includes(state.view)) state.view = state.profiles.length ? "plan" : "explore";
+if (location.hash === "#minions") state.view = "minions";   // so other pages can link straight to the tab
+if (!["plan", "minions", "explore", "guide"].includes(state.view)) state.view = state.profiles.length ? "plan" : "explore";
 
 let ventures = null;
 const prices = new Map();   // "world:itemId" -> { price, avg, listing, perDay } | { none: true }
 let snapshot = null;      // { world, generated, p: Map(itemId -> { price, perDay }) } from guide-snapshot.json
 let useSnapshot = false;  // true while the guide is drawn from example prices instead of the visitor's world
 let loadToken = 0;
+let worldGroups = [];         // [{ name: "Primal (North-America)", worlds: [...] }]
+let worldNames = new Map();   // world id -> name
+let worldsReady = Promise.resolve();
 
 function loadSaved() {
   try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { return {}; }
@@ -477,7 +548,7 @@ function setNotice(text, err) {
 
 function itemIdsNeeded() {
   if (state.view === "guide") return [...new Set((ventures || []).map(v => v.i))];
-  const retainers = state.view === "plan" ? state.profiles : [cur()];
+  const retainers = state.view === "plan" || state.view === "minions" ? state.profiles : [cur()];
   return [...new Set(retainers.flatMap(r => eligibleFor(r).map(v => v.i)))];
 }
 function priceJobPending() {
@@ -544,12 +615,16 @@ function renderExplore() {
 function render(withEditor) {
   document.querySelectorAll(".view-tab").forEach(b => b.setAttribute("aria-selected", b.dataset.view === state.view));
   $("#planView").hidden = state.view !== "plan";
+  $("#minionsView").hidden = state.view !== "minions";
+  $("#retainerEditor").hidden = state.view !== "plan" && state.view !== "minions";
+  $("#resultsSub").hidden = state.view === "minions";
+  $("#addSet").hidden = state.profiles.length > 0;
   $("#exploreView").hidden = state.view !== "explore";
   $("#guideView").hidden = state.view !== "guide";
   $("#maxDaysCtl").hidden = state.view !== "explore";
-  if (state.view === "plan") {
+  if (state.view === "plan" || state.view === "minions") {
     if (withEditor !== false) renderRetainerList();
-    renderPlan();
+    if (state.view === "plan") renderPlan(); else renderMinions();
   } else if (state.view === "guide") {
     renderGuide();
   } else {
@@ -668,6 +743,7 @@ async function fetchBatch(world, ids, attempts = 4) {
 
 // Prices only the items the shown retainers can run, in batches of 100.
 async function loadPrices(force) {
+  if (state.view === "minions" && !force) loadMinions();
   const token = ++loadToken;
   const world = state.world;
   if (!ventures || !world) return;
@@ -712,10 +788,297 @@ async function loadPrices(force) {
   render(false);
 }
 
+// ---- Minions tab
+// Which 18 hour exploration each retainer should run to find a minion the visitor is missing.
+// Drop counts come from data/minions.json, and the collection from FFXIV Collect or the checkboxes.
+const COLLECT = "https://ffxivcollect.com";
+const MINION_KEY = "xivkit-minions";
+const SYNC_HOURS = 6;          // re-read the collection when the last read is older than this
+const STALE_DAYS = 14;         // warn when FFXIV Collect itself last read the character longer ago
+const EXPLORE_MIN = 1080;      // explorations take 18 hours, so one a day per retainer
+const PRIOR_RATE = 1 / 100, PRIOR_RUNS = 500;   // a typical drop rate, mixed in so a few lucky drops do not top the list
+
+const mstate = Object.assign({ owned: {}, lodestone: null, buyFrom: "region", skipUnder: 10000, filter: "missing", sort: "odds" }, loadMinionState());
+if (!mstate.owned || typeof mstate.owned !== "object") mstate.owned = {};
+let minionData = null, minionLoad = null;
+let minionPriceToken = 0;
+const minionPrices = new Map();   // "data center:itemId" -> { region, dc }, each { price, perDay, worldId } or null
+
+function loadMinionState() {
+  try { return JSON.parse(localStorage.getItem(MINION_KEY)) || {}; } catch (e) { return {}; }
+}
+const saveMinions = () => { try { localStorage.setItem(MINION_KEY, JSON.stringify(mstate)); } catch (e) {} };
+const lodestoneOwned = () => new Set((mstate.lodestone && mstate.lodestone.owned) || []);
+const pct = x => x > 0 && x < 0.01 ? "under 1%" : x > 0.99 ? "over 99%" : `${Math.round(x * 100)}%`;
+const oneIn = r => `1 in ${gil(1 / r)}`;
+const dcOf = world => { const g = worldGroups.find(x => x.worlds.includes(world)); return g ? g.name.replace(/ \(.*\)$/, "") : ""; };
+const regionOf = world => { const g = worldGroups.find(x => x.worlds.includes(world)); const m = g && g.name.match(/\((.*)\)$/); return m ? m[1].replace(/-/g, " ") : ""; };
+const dropRate = (hits, runs) => (hits + PRIOR_RATE * PRIOR_RUNS) / (runs + PRIOR_RUNS);
+
+function minionPrice(m) {
+  const e = minionPrices.get(`${dcOf(state.world)}:${m.i}`);
+  if (!e) return null;
+  const p = e[mstate.buyFrom === "dc" ? "dc" : "region"];
+  if (!p) return { none: true };
+  const world = worldNames.get(p.worldId) || "", dc = dcOf(world);
+  return { ...p, where: world ? world + (dc && dc !== dcOf(state.world) ? ` (${dc})` : "") : "" };
+}
+
+// Everything the tab shows about each minion: owned, cheap enough to just buy, or worth chasing.
+function minionRows() {
+  const owned = lodestoneOwned(), skip = num(mstate.skipUnder) ?? 0;
+  return minionData.minions.map(m => {
+    const synced = owned.has(m.id), have = synced || !!mstate.owned[m.id];
+    const price = minionPrice(m);
+    const cheap = !!price && !price.none && price.price < skip;
+    const drops = m.s.map(([type, hits]) => { const t = minionData.tasks[type]; return { type, t, hits, rate: dropRate(hits, t.runs) }; }).sort((a, b) => b.rate - a.rate);
+    return { m, synced, have, price, cheap, drops, chase: !have && !cheap && drops.some(d => d.t.m === EXPLORE_MIN) };
+  });
+}
+
+const canRun = (r, t) => t.j === r.job && t.l <= (num(r.level) ?? 0) && (num(r.stat) == null || t.r <= num(r.stat));
+
+// Picks one exploration per retainer to find the most different minions in 30 days, at one run a day.
+// Each retainer is re-picked against the others until nothing improves, so two of them only share
+// a minion when nothing else is worth more.
+function planMinions(rows) {
+  const tasks = new Map();
+  for (const row of rows) if (row.chase) for (const d of row.drops) {
+    if (d.t.m !== EXPLORE_MIN) continue;
+    if (!tasks.has(d.type)) tasks.set(d.type, { type: d.type, t: d.t, finds: [] });
+    tasks.get(d.type).finds.push({ row, rate: d.rate, hits: d.hits });
+  }
+  const options = state.profiles.map(r => [...tasks.values()].filter(o => canRun(r, o.t)));
+  const picks = state.profiles.map(() => null);
+  const missAfter = (row, skipIndex) => picks.reduce((p, o, i) => {
+    const f = i !== skipIndex && o && o.finds.find(x => x.row === row);
+    return f ? p * Math.pow(1 - f.rate, 30) : p;
+  }, 1);
+  for (let pass = 0, moved = true; moved && pass < 10; pass++) {
+    moved = false;
+    options.forEach((opts, i) => {
+      const worth = o => o.finds.reduce((s, f) => s + missAfter(f.row, i) * (1 - Math.pow(1 - f.rate, 30)), 0);
+      let best = picks[i], top = best ? worth(best) + 1e-9 : 0;
+      for (const o of opts) { const w = worth(o); if (w > top) { best = o; top = w; } }
+      if (best !== picks[i]) { picks[i] = best; moved = true; }
+    });
+  }
+  return picks.map(o => o && { ...o, rate: o.finds.reduce((s, f) => s + f.rate, 0) });
+}
+
+const minionIcon = m => iconImg({ c: m.c });
+
+function pickHtml(r, pick, income) {
+  const name = escapeHtml(r.name || "Retainer"), stat = jobMeta(r.job).stat.toLowerCase();
+  const meta = `${jobMeta(r.job).label}, level ${escapeHtml(r.level)}`;
+  if (!pick) {
+    return `<li class="item plan"><div class="cost">&ndash;<small>chance a run</small></div><div class="main"><h3>${name}</h3><div class="meta">${meta}</div>
+      <p class="take">Nothing this retainer can run drops a minion you are chasing. Keep it on gil ventures.</p></div></li>`;
+  }
+  const finds = pick.finds.slice().sort((a, b) => b.rate - a.rate).map(f =>
+    `<li>${minionIcon(f.row.m)}<span>${escapeHtml(f.row.m.n)} <span class="muted">(${oneIn(f.rate)}${f.row.price && f.row.price.price ? `, sells for ${gil(f.row.price.price)}` : ""})</span></span></li>`).join("");
+  const need = num(r.stat) == null ? ` Needs ${gil(pick.t.r)} ${stat}: add this retainer's ${stat} above to be sure it can go.` : "";
+  const cost = income == null ? "" : income > 0
+    ? `<p class="take">Gives up about <strong>${gil(income)}</strong> gil a day from its best normal ventures.</p>`
+    : `<p class="take">Its normal ventures earn nothing at your settings, so this costs you no gil.</p>`;
+  return `<li class="item plan">
+    <div class="cost">${oneIn(pick.rate)}<small>chance a run</small></div>
+    <div class="main">
+      <h3>${name}: ${escapeHtml(pick.t.n)}</h3>
+      <div class="meta">${meta} &middot; 18 hours &middot; ${pick.t.c} venture tokens &middot; ${pct(1 - Math.pow(1 - pick.rate, 30))} within 30 runs${need}</div>
+      <ul class="assign">${finds}</ul>
+      ${cost}
+    </div>
+  </li>`;
+}
+
+function minionRowHtml(row, picked) {
+  const { m, have, synced, cheap, price, drops } = row;
+  const reach = d => d.t.j === "ANY" || state.profiles.some(r => canRun(r, d.t));
+  const best = drops.find(reach) || drops[0];
+  const who = d => d.t.j === "ANY" ? "any retainer" : `${jobMeta(d.t.j).label.toLowerCase()}, level ${d.t.l}`;
+  const tag = have ? ["v-quick", "Have it"] : cheap ? ["v-steady", "Just buy it"] : picked.has(m.id) ? ["v-quick", "Chasing"]
+    : state.profiles.length && !drops.some(reach) ? ["v-slow", "Out of reach"] : ["v-none", "Not on a pick"];
+  const cost = !price ? (state.world ? "&hellip;" : "&ndash;") : price.none ? "None for sale" : gil(price.price);
+  return `<li class="mrow${have ? " have" : ""}" data-id="${m.id}">
+    <input type="checkbox" aria-label="I have ${escapeHtml(m.n)}"${have ? " checked" : ""}${synced ? ' disabled title="From your Lodestone character"' : ""}>
+    ${minionIcon(m)}
+    <div class="mname"><strong>${escapeHtml(m.n)}</strong> <span class="tag ${tag[0]}">${tag[1]}</span>
+      <details><summary>${escapeHtml(best.t.n)} <span class="muted">(${who(best)}, about ${oneIn(best.rate)})</span></summary>
+        <table class="gtable"><thead><tr><th>Venture</th><th>About</th><th>Drops seen</th></tr></thead><tbody>${drops.map(d => `<tr><td>${escapeHtml(d.t.n)} <span class="muted">${who(d)}</span></td><td>${oneIn(d.rate)}</td><td>${gil(d.hits)} in ${gil(d.t.runs)}</td></tr>`).join("")}</tbody></table>
+        ${m.o.length ? `<p class="muted">Also from: ${m.o.map(escapeHtml).join("; ")}</p>` : ""}
+      </details>
+    </div>
+    <div class="mprice"><strong>${cost}</strong>${price && price.where ? `<small>on ${escapeHtml(price.where)}</small>` : ""}</div>
+  </li>`;
+}
+
+function renderMinions() {
+  renderSync();
+  if (!minionData) return;
+  setNotice(state.world ? "" : "Pick your world to see what the minions sell for and what chasing them costs you.");
+  const rows = minionRows(), picks = planMinions(rows);
+  const missing = rows.filter(r => !r.have), chase = missing.filter(r => r.chase), cheap = missing.filter(r => r.cheap);
+  const picked = new Set(picks.flatMap(p => p ? p.finds.map(f => f.row.m.id) : []));
+
+  // An exploration blocks 18 hours, or the whole day if the retainer is only sent out once a day.
+  const priced = !!ventures && !!state.world && !priceJobPending();
+  const plans = priced ? buildPlan() : [];
+  const blocked = Math.max(EXPLORE_MIN / 1440, 1 / Math.max(1, num(state.runs) ?? 1));
+  const income = state.profiles.map((r, i) => priced && num(r.stat) != null ? plans[i].day * blocked : null);
+
+  const sum = $("#minionTotal"), list = $("#minionPicks");
+  const active = picks.filter(Boolean);
+  sum.hidden = !active.length;
+  if (active.length) {
+    const none = n => active.reduce((p, o) => p * Math.pow(1 - o.rate, n), 1);
+    const known = picks.map((p, i) => p ? income[i] : null).filter(x => x != null);
+    const lost = known.reduce((a, b) => a + b, 0);
+    const buy = chase.reduce((s, r) => s + ((r.price && r.price.price) || 0), 0);
+    sum.innerHTML = `<strong>${pct(1 - none(7))}</strong> chance of a minion you need within a week, <strong>${pct(1 - none(30))}</strong> within a month <span class="muted">(${active.length} retainer${active.length > 1 ? "s" : ""}, one run a day each)</span>` +
+      (known.length && buy > 0 ? `<br><span class="muted">Chasing them gives up about ${gil(lost)} gil a day. Buying the ${chase.length} you are chasing costs ${gil(buy)} in all${lost > 0 ? `, about ${gil(Math.max(1, Math.ceil(buy / lost)))} day${Math.ceil(buy / lost) > 1 ? "s" : ""} of that income` : ""}.</span>` : "");
+  }
+  list.innerHTML = !state.profiles.length ? `<li class="empty">Add your retainers above and each one gets an exploration to run.</li>`
+    : !missing.length ? `<li class="empty">You have every minion that ventures can drop.</li>`
+    : !chase.length ? `<li class="empty">Everything you are missing is cheap enough to buy. Lower the "just buy" price to chase it anyway.</li>`
+    : state.profiles.map((r, i) => pickHtml(r, picks[i], income[i])).join("");
+
+  $("#minionCount").innerHTML = `<strong>${rows.length - missing.length}</strong> of ${rows.length} collected` +
+    (cheap.length ? ` <span class="muted">&middot; ${cheap.length} missing for under ${gil(num(mstate.skipUnder))} gil each, ${gil(cheap.reduce((s, r) => s + r.price.price, 0))} to buy them all</span>` : "");
+  document.querySelectorAll("#minionFilter .chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.filter === mstate.filter));
+  const reachRate = r => { const d = r.drops.find(d => state.profiles.some(p => canRun(p, d.t))); return d ? d.rate : 0; };
+  const cost = r => r.price && r.price.price ? r.price.price : null;
+  const sorters = {
+    odds: (a, b) => reachRate(b) - reachRate(a) || b.drops[0].rate - a.drops[0].rate,
+    dear: (a, b) => (cost(b) ?? -1) - (cost(a) ?? -1),
+    cheap: (a, b) => (cost(a) ?? Infinity) - (cost(b) ?? Infinity),
+    name: (a, b) => a.m.n.localeCompare(b.m.n)
+  };
+  const shown = rows.filter(r => mstate.filter === "all" || (mstate.filter === "owned") === r.have).sort(sorters[mstate.sort] || sorters.odds);
+  const open = new Set([...document.querySelectorAll("#minionList details[open]")].map(d => d.closest(".mrow").dataset.id));
+  $("#minionList").innerHTML = shown.map(r => minionRowHtml(r, picked)).join("") || `<li class="empty">Nothing here. Switch the filter above.</li>`;
+  document.querySelectorAll("#minionList .mrow").forEach(li => { if (open.has(li.dataset.id)) li.querySelector("details").open = true; });
+}
+
+// ---- Minion prices: one request covers the data center and the whole region
+async function loadMinions(force) {
+  if (!minionData) {
+    minionLoad = minionLoad || fetch("data/minions.json").then(r => { if (!r.ok) throw new Error("minions"); return r.json(); });
+    try { minionData = await minionLoad; } catch (e) {
+      minionLoad = null;
+      setNotice("Could not load the minion list. Reload the page to try again.", true);
+      return;
+    }
+    $("#minionPatches").textContent = `${minionData.patches[0]} to ${minionData.patches[1]}`;
+    if (state.view === "minions") renderMinions();
+    autoSync();
+  }
+  await worldsReady;
+  const dc = dcOf(state.world), ids = minionData.minions.map(m => m.i);
+  if (!dc || (!force && ids.every(id => minionPrices.has(`${dc}:${id}`)))) { if (state.view === "minions") renderMinions(); return; }
+  const token = ++minionPriceToken;
+  const results = await fetchBatch(dc, ids);
+  if (token !== minionPriceToken) return;
+  if (results) {
+    const byId = new Map(results.map(r => [r.itemId, r]));
+    for (const id of ids) {
+      const nq = (byId.get(id) || {}).nq || {};
+      const at = level => { const l = nq.minListing && nq.minListing[level]; return l && l.price > 0 ? { price: Math.floor(l.price), worldId: l.worldId } : null; };
+      minionPrices.set(`${dc}:${id}`, { region: at("region"), dc: at("dc") });
+    }
+  }
+  if (state.view === "minions") renderMinions();
+  if (!results) setNotice("Minion prices could not be loaded. Try Refresh prices.", true);
+}
+
+// ---- Collection sync through FFXIV Collect, which reads the Lodestone and allows browser requests
+let syncing = false, syncMessage = null;
+const lodestoneId = text => (text.match(/(?:character|characters)\/(\d+)/) || text.match(/^\D*(\d+)\D*$/) || [])[1];
+const collectUrl = id => `${COLLECT}/characters/${id}`;
+const extLink = (url, text) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${text}</a>`;
+
+function renderSync() {
+  const l = mstate.lodestone, status = $("#syncStatus");
+  $("#syncBtn").textContent = syncing ? "Syncing…" : l ? "Sync now" : "Sync my minions";
+  $("#syncBtn").disabled = syncing;
+  $("#syncForget").hidden = !l;
+  $("#syncHelp").hidden = !!l;
+  status.classList.toggle("err", !!(syncMessage && syncMessage.err));
+  if (syncMessage) { status.innerHTML = syncMessage.html; return; }
+  if (!l) { status.textContent = ""; return; }
+  const read = Date.parse(l.parsed), days = Math.floor((Date.now() - read) / 864e5);
+  const when = !Number.isFinite(read) ? "" : `, last read from the Lodestone ${days < 1 ? "today" : days === 1 ? "yesterday" : `${gil(days)} days ago`}`;
+  status.innerHTML = `Tracking <strong>${escapeHtml(l.name)}</strong> (${escapeHtml(l.server)}): ${gil(l.owned.length)} minions${when}.` +
+    (days >= STALE_DAYS ? ` That is old enough to miss new ones, so refresh the character on ${extLink(collectUrl(l.id), "FFXIV Collect")} and sync again.` : "");
+}
+
+async function syncMinions(id, quiet) {
+  if (syncing) return;
+  syncing = true; syncMessage = null; renderSync();
+  const fail = html => { if (!quiet) syncMessage = { html, err: true }; };
+  try {
+    const cr = await fetch(`${COLLECT}/api/characters/${id}`);
+    if (cr.status === 404) { fail(`FFXIV Collect does not have this character yet. Check the number, or open ${extLink(collectUrl(id), "its FFXIV Collect page")} once to add it, then sync again.`); return; }
+    if (!cr.ok) throw new Error("character");
+    const ch = await cr.json();
+    if (ch.minions && ch.minions.public === false) { fail(`${escapeHtml(ch.name)}'s minions are private. Make them public in the character's Lodestone settings, refresh it on ${extLink(collectUrl(id), "FFXIV Collect")}, then sync again.`); return; }
+    const mr = await fetch(`${COLLECT}/api/characters/${id}/minions/owned`);
+    if (!mr.ok) throw new Error("minions");
+    const owned = (await mr.json()).map(m => m.id);
+    mstate.lodestone = { id, name: ch.name, server: ch.server, owned, parsed: ch.last_parsed || "", at: Date.now() };
+    saveMinions();
+    $("#lodestone").value = id;
+    await worldsReady;
+    if (!state.world && dcOf(ch.server)) { state.world = ch.server; $("#world").value = ch.server; save(); loadPrices(); }
+  } catch (e) {
+    fail("Could not reach FFXIV Collect. Try again in a moment, or tick your minions by hand below.");
+  } finally {
+    syncing = false;
+    if (state.view === "minions") renderMinions();
+  }
+}
+// Keeps a saved character up to date without a click. Quiet: a failure leaves the last sync in place.
+function autoSync() {
+  const l = mstate.lodestone;
+  if (l && !(Date.now() - l.at < SYNC_HOURS * 36e5)) syncMinions(l.id, true);
+}
+
+$("#lodestone").value = mstate.lodestone ? mstate.lodestone.id : "";
+$("#syncForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const id = lodestoneId($("#lodestone").value.trim());
+  if (!id) { syncMessage = { html: "Paste your Lodestone character page address, or just the number in it.", err: true }; renderSync(); return; }
+  syncMinions(id);
+});
+$("#syncForget").addEventListener("click", () => {
+  mstate.lodestone = null; syncMessage = null; $("#lodestone").value = "";
+  saveMinions(); renderMinions();
+});
+$("#minionList").addEventListener("change", e => {
+  const row = e.target.closest(".mrow");
+  if (!row || e.target.type !== "checkbox") return;
+  if (e.target.checked) mstate.owned[row.dataset.id] = true; else delete mstate.owned[row.dataset.id];
+  // The row can leave the list, so keep keyboard focus at the same spot.
+  const at = [...row.parentNode.children].indexOf(row);
+  saveMinions(); renderMinions();
+  const boxes = document.querySelectorAll("#minionList .mrow > input");
+  const same = document.querySelector(`#minionList .mrow[data-id="${row.dataset.id}"] > input`) || boxes[Math.min(at, boxes.length - 1)];
+  if (same) same.focus();
+});
+$("#minionFilter").addEventListener("click", e => {
+  const b = e.target.closest(".chip");
+  if (b) { mstate.filter = b.dataset.filter; saveMinions(); renderMinions(); }
+});
+for (const [sel, key, ev] of [["#minionSort", "sort", "change"], ["#buyFrom", "buyFrom", "change"], ["#skipUnder", "skipUnder", "input"]]) {
+  $(sel).value = mstate[key];
+  $(sel).addEventListener(ev, e => { mstate[key] = e.target.value; saveMinions(); renderMinions(); });
+}
+
 // World picker, grouped by data center and cached so it still works offline.
 async function loadWorlds() {
   const sel = $("#world");
   const draw = groups => {
+    worldGroups = groups;
     sel.innerHTML = '<option value="">Pick your world</option>' + groups.map(g =>
       `<optgroup label="${escapeHtml(g.name)}">${g.worlds.map(w => `<option value="${escapeHtml(w)}">${escapeHtml(w)}</option>`).join("")}</optgroup>`).join("");
     if (state.world && ![...sel.options].some(o => o.value === state.world)) {
@@ -730,6 +1093,7 @@ async function loadWorlds() {
     const [wr, dr] = await Promise.all([fetch("https://universalis.app/api/v2/worlds"), fetch("https://universalis.app/api/v2/data-centers")]);
     if (!wr.ok || !dr.ok) throw new Error("worlds");
     const names = Object.fromEntries((await wr.json()).map(w => [w.id, w.name]));
+    worldNames = new Map(Object.entries(names).map(([id, n]) => [Number(id), n]));
     groups = (await dr.json())
       .map(dc => ({ name: `${dc.name} (${dc.region})`, worlds: dc.worlds.map(id => names[id]).filter(Boolean).sort() }))
       .filter(g => g.worlds.length)
@@ -749,6 +1113,11 @@ function addRetainer(from) {
 
 $("#addRetainer").addEventListener("click", () => {
   addRetainer();
+  save(); render(); loadPrices();
+});
+
+$("#addSet").addEventListener("click", () => {
+  JOBS.forEach(j => Object.assign(addRetainer({ job: j.id, level: 100, stat: "" }), { name: j.label }));
   save(); render(); loadPrices();
 });
 
@@ -845,13 +1214,13 @@ $("#refreshPrices").addEventListener("click", async () => {
   const btn = $("#refreshPrices");
   btn.disabled = true;
   btn.textContent = "Refreshing…";
-  await loadPrices(true);
+  await Promise.all([loadPrices(true), state.view === "minions" && loadMinions(true)]);
   btn.disabled = false;
   btn.textContent = "Refresh prices";
   refreshing = false;
 });
 
-loadWorlds();
+worldsReady = loadWorlds();
 // Example prices for the guide tab. Optional: without them the tab waits for the visitor's own world.
 const snapshotLoad = fetch("data/guide-snapshot.json")
   .then(r => r.ok ? r.json() : null)
@@ -867,10 +1236,10 @@ render();
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "dateModified": "2026-10-28",
-  "headline": "FFXIV Retainer Ventures: Best Ones for Gil",
-  "name": "FFXIV Retainer Ventures: Best Ones for Gil",
-  "description": "Rank every FFXIV retainer venture by what it earns on the market board for your retainer's class, level, and stats, using live Universalis prices and sales speed.",
+  "dateModified": "2026-12-29",
+  "headline": "FFXIV Retainer Ventures: Best for Gil and Minions",
+  "name": "FFXIV Retainer Ventures: Best for Gil and Minions",
+  "description": "Rank every FFXIV retainer venture by what it earns on the market board for your retainer's class, level, and stats, using live Universalis prices. Plus which exploration drops the retainer minions you're missing.",
   "url": "https://xivkit.com/retainer-ventures.html",
   "image": "https://xivkit.com/img/og/og-retainer-ventures.png",
   "inLanguage": "en",
