@@ -6683,6 +6683,16 @@
    }
   ]
  },
+ "spherebag": {
+  "version": "2.2.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/spherebag",
+    "help": "Open your inventory. Subcommands: config, refresh, help; /spherebag <query>."
+   }
+  ]
+ },
  "splatoon": {
   "version": "3.9.2.34",
   "scan": 6,
