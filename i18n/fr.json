@@ -208,6 +208,7 @@
     "heavenswhere": "Cartes interactives pour les chasses, points de récolte, courants d'éther et trésors (affiche actuellement une page de maintenance, à revérifier avant utilisation)",
     "jumppuzzlemacro": "Technique de macro chronométrée pour obtenir des distances de saut précises et constantes, avec des macros à copier et un point de calibration, utile pour les puzzles de saut de précision",
     "huntforastronomy": "Toutes les récompenses de l'échange de la Collection Mog Mog Astronomie Kupo, leurs autres sources, les prix du marché, et un avis tranché sur ce qui vaut vraiment vos mémoquartz allagois inhabituels",
+    "getreadyforevercold": "Ce qu'il faut terminer, dépenser et ranger avant la mise à jour 8.0 : conditions de l'accès anticipé, un planificateur pour rattraper l'épopée, dates de fin des événements et une checklist à cocher (en anglais)",
     "secondhuntforastronomy": "Toutes les récompenses de l'échange de la Collection Mog Mog Astronomie Kupo, partie 2, leurs autres sources, les prix du marché en direct, et un avis tranché sur ce qui vaut vraiment vos mémoquartz allagois inhabituels",
     "tradeinmounts": "Toutes les montures FFXIV obtenues en échangeant des objets ou de la monnaie, avec les prix en direct de l'Hôtel des ventes et un avis tranché : farmer ou acheter directement",
     "inventorydecluttering": "Un arbre de décision pour sac ou serviteur plein : garder, stocker ou jeter. Avec des conseils de rangement, des façons de vendre ou de désintégrer, et la courte liste des objets qui ne reviennent jamais une fois jetés",
@@ -273,9 +274,6 @@
       },
       "featuredNote": "Des guides complets que j'ai sélectionnés et que j'héberge directement sur ce site, pas juste un lien externe.",
       "pastEventsNote": "Ces événements sont terminés. Conservés ici pour référence.",
-      "wipHeading": "En cours",
-      "wipNote": "Brouillons non terminés, qui peuvent changer ou disparaître.",
-      "wipEvercold": "Checklist de préparation pour Evercold (brouillon)",
       "statusNote": "« J'utilise » signifie que je m'en sers moi-même. « Pas encore essayé » signifie que j'en ai entendu parler ou que je l'ai vu chez d'autres, mais ce n'est pas encore une recommandation.",
       "status": {
         "label": "Afficher",

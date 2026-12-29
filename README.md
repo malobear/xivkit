@@ -24,6 +24,7 @@ XIVKit is a free, fan-made Final Fantasy XIV (FFXIV, FF14) site with original ca
 
 ### Guides
 
+- [Get Ready for Evercold](https://xivkit.com/get-ready-for-evercold.html): a checklist of what to finish, spend, and clear before patch 8.0.
 - [Housing for Beginners](https://xivkit.com/housing-for-beginners.html): permits, furnishing limits, upkeep, and picture galleries for every fixture.
 - [FFXIV Mods](https://xivkit.com/ffxiv-mods.html): how to install mods with Penumbra and Glamourer, and where to find them.
 - [Trade-In Mounts](https://xivkit.com/trade-in-mounts.html): whether to grind or buy the materials.

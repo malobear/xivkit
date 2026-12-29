@@ -208,6 +208,7 @@
     "heavenswhere": "Interactive maps for hunts, gathering nodes, aether currents, and treasure (currently showing a maintenance page, recheck before relying on it)",
     "jumppuzzlemacro": "Timed macro technique for producing consistent, specific jump distances, with copyable macros and a calibration spot, useful for precision jumping puzzles",
     "huntforastronomy": "Every reward in the Hunt for Astronomy trove, its alternate sources, market board prices, and a straight verdict on what's worth the tomestones",
+    "getreadyforevercold": "What to finish, spend, and clear before patch 8.0: early access requirements, an MSQ catch-up planner, event end dates, and a checklist you can tick off",
     "secondhuntforastronomy": "Every reward in the Second Hunt for Astronomy trove, its alternate sources, live market board prices, and a straight verdict on what's worth the tomestones",
     "tradeinmounts": "Every FFXIV mount unlocked by trading in items or currency, with live market board prices and a straight verdict: grind it out, or buy your way there",
     "inventorydecluttering": "A keep, bank, or discard decision tree for a full bag or retainer, with storage tips, ways to sell or desynthesize, and the short list of items that never come back once discarded",
@@ -273,9 +274,6 @@
       },
       "featuredNote": "Full guides I've curated and host directly on this site, not just a link out.",
       "pastEventsNote": "Events that have ended. Kept here for reference.",
-      "wipHeading": "Work in progress",
-      "wipNote": "Drafts that aren't finished, and may change or disappear.",
-      "wipEvercold": "Evercold prep checklist (draft)",
       "statusNote": "“I use this” means I use it myself. “Not tried yet” means I've heard about it or seen others use it, but it isn't a recommendation yet.",
       "status": {
         "label": "Show",

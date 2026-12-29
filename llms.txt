@@ -6,6 +6,7 @@ The site is static and every page is plain HTML. Market board prices on the guid
 
 ## Guides
 
+- [Get Ready for Evercold: 8.0 Prep Checklist](https://xivkit.com/get-ready-for-evercold.html): What to do before the FFXIV (FF14) Evercold expansion, patch 8.0 (early access February 19, 2027, release February 23, 2027): early access and pre-order requirements, a Main Scenario Quest (MSQ) catch-up planner, which tomestones and scrips to spend, event end dates, known 8.0 changes, and a checklist that saves progress.
 - [Jump Puzzle Macros](https://xivkit.com/jump-puzzle-macros.html): Timed macro-and-hotbar technique for jumping exact, repeatable distances in FFXIV jumping puzzles, with copyable macros and a calibration spot.
 - [Second Hunt for Astronomy: What's Worth the Tomes](https://xivkit.com/second-hunt-for-astronomy.html): Every reward in the Moogle Treasure Trove (mogtome event) Second Hunt for Astronomy, December 2026 to January 2027, its alternate sources, live market board prices, and a verdict on whether it's worth the tomestones.
 - [Hunt for Astronomy: What's Worth the Tomes](https://xivkit.com/hunt-for-astronomy.html): Every reward in the Moogle Treasure Trove (mogtome event) Hunt for Astronomy, its alternate sources, market board prices, and a verdict on whether it's worth the tomestones.

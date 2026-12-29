@@ -276,16 +276,6 @@
     color: inherit;
     border-bottom-color: var(--border);
   }
-  .wip-guides {
-    margin: 28px 0 0;
-    padding-top: 10px;
-    border-top: 1px solid var(--border);
-    font-size: 0.85rem;
-    color: var(--muted);
-  }
-  .wip-guides summary { cursor: pointer; }
-  .wip-guides p { margin: 6px 0 0; }
-  .wip-guides span { margin-left: 6px; }
   .featured-note {
     color: var(--muted);
     font-size: 0.85rem;
@@ -388,6 +378,10 @@
     <h2 data-i18n="pages.index.sections.featured">Kuratierte Guides</h2>
     <p class="featured-note" data-i18n="pages.index.featuredNote">Vollständige Guides, die ich kuratiert habe und direkt auf dieser Seite hoste, nicht nur ein Link nach außen.</p>
     <ul>
+      <li data-tags="guide, checklist, msq">
+        <a href="get-ready-for-evercold.html"><img class="favicon" alt="" loading="lazy" decoding="async" data-icon="og-get-ready-for-evercold.png"><span class="link-body">Get Ready for Evercold: 8.0 Prep Checklist<span class="desc" data-i18n="items.getreadyforevercold">Was du vor Patch 8.0 abschließen, ausgeben und aufräumen solltest: Voraussetzungen für den Early Access, ein Planer für das Hauptszenario, Enddaten der Events und eine Checkliste zum Abhaken (auf Englisch)</span></span></a>
+        <div class="tags"><button type="button" data-tag-key="guide">Guide</button><button type="button" data-tag-key="checklist">Checkliste</button><button type="button" data-tag-key="msq">Hauptszenario</button></div>
+      </li>
       <li data-tags="guide, macro">
         <a href="jump-puzzle-macros.html"><img class="favicon" alt="" loading="lazy" decoding="async" data-icon="og-jump-puzzle-macros.png"><span class="link-body">Jump Puzzle Macros<span class="desc" data-i18n="items.jumppuzzlemacro">Getimte Makro-Technik für gleichbleibende, gezielte Sprungweiten, mit kopierbaren Makros und einer Kalibrierstelle, nützlich für Präzisions-Sprungrätsel</span></span></a>
         <div class="tags"><button type="button" data-tag-key="guide">Guide</button><button type="button" data-tag-key="macro">Makro</button></div>
@@ -684,11 +678,6 @@
     </ul>
   </section>
 
-  <details class="wip-guides">
-    <summary data-i18n="pages.index.wipHeading">In Arbeit</summary>
-    <p data-i18n="pages.index.wipNote">Entwürfe, die noch nicht fertig sind und sich ändern oder verschwinden können.</p>
-    <p><a href="get-ready-for-evercold.html">Get Ready for Evercold</a> <span data-i18n="pages.index.wipEvercold">Vorbereitungs-Checkliste für Evercold (Entwurf)</span></p>
-  </details>
   </div>
   </div>
 
@@ -703,7 +692,7 @@
 <script src="https://cdn.jsdelivr.net/npm/i18next@26.4.0/dist/umd/i18next.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/i18next-http-backend@4.0.1/i18nextHttpBackend.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/i18next-browser-languagedetector@8.2.1/dist/umd/i18nextBrowserLanguageDetector.min.js"></script>
-<script src="i18n.js?v=6f97e56e"></script>
+<script src="i18n.js?v=9bb60842"></script>
 <script>
 (function () {
   var items = Array.prototype.slice.call(document.querySelectorAll('li[data-tags]'));
