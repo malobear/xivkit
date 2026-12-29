@@ -3004,7 +3004,7 @@
   ]
  },
  "gatherbuddyreborn": {
-  "version": "7.5.8.37",
+  "version": "7.5.8.38",
   "scan": 6,
   "commands": [
    {
@@ -4766,7 +4766,7 @@
   ]
  },
  "navreborn": {
-  "version": "7.5.8.4",
+  "version": "7.5.8.5",
   "scan": 6,
   "commands": [
    {

@@ -522,7 +522,10 @@
     "name": "Sphene",
     "site": "https://github.com/SpheneDev/repo",
     "url": "https://raw.githubusercontent.com/SpheneDev/repo/main/plogonmaster.json",
-    "count": 3
+    "exclude": [
+      "VenuePlus"
+    ],
+    "count": 2
   },
   {
     "id": "snowcloak",
