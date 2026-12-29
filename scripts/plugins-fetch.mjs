@@ -79,16 +79,21 @@ function norm(p) {
 const master = rawMaster.map(norm);
 
 // Third-party repos, fetched one at a time (some hosts are small). A repo that fails
-// this run keeps its plugins from the last successful run instead of vanishing.
+// this run keeps its plugins from the last successful run instead of vanishing. A repo's
+// optional "exclude" list (InternalNames) leaves out plugins we don't want to list.
 const thirdParty = [];
 const carried = [];
 for (const repo of repoList) {
+  const exclude = new Set((repo.exclude ?? []).map((n) => n.toLowerCase()));
+  const listed = (internalName) => !exclude.has(String(internalName ?? "").toLowerCase());
   try {
     const list = await getJson(repo.url);
     if (!Array.isArray(list)) throw new Error("not a plugin list");
-    for (const p of list) thirdParty.push({ ...norm(p), _source: repo.id });
+    for (const p of list) if (listed(p.InternalName)) thirdParty.push({ ...norm(p), _source: repo.id });
+    const missing = [...exclude].filter((n) => !list.some((p) => String(p.InternalName ?? "").toLowerCase() === n));
+    if (missing.length) console.warn(`repo ${repo.id}: nothing to exclude called ${missing.join(", ")} (removed or renamed?)`);
   } catch (e) {
-    const kept = previous.filter((p) => p.source === repo.id);
+    const kept = previous.filter((p) => p.source === repo.id && listed(p.internalName));
     carried.push(...kept);
     console.warn(`repo ${repo.id} failed (${e.message}); keeping ${kept.length} plugins from the last run`);
   }

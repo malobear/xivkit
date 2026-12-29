@@ -169,7 +169,8 @@ paste under `/xlsettings` > Experimental > Custom Plugin Repositories). The firs
 when a plugin is in several, and the official list wins over all of them. Those plugins get a
 round badge on their icon and title, a "Third-party" filter (on by default; turning it off adds `?third=0`), and an
 install step with a copy button for the repository address. Add a repo by adding one line there
-and running `pnpm plugins`.
+and running `pnpm plugins`. To leave out some of a repo's plugins, give its line an `exclude` list of
+their `InternalName`s.
 
 Plugins with sexual or other adult content are marked 18+ in `directory/content/adult.json` (by
 slug, or by repo id for a whole repository). The fetch script also marks any plugin whose name,

@@ -1,5 +1,5 @@
 {
-  "_about": "Third-party plugin repositories pulled into the directory alongside Dalamud's official list. 'url' is the exact address people add under /xlsettings > Experimental > Custom Plugin Repositories. 'id' becomes part of the data, so keep it stable. Order matters: when the same plugin is in several repos, the first one listed wins (the official list always wins over all of these).",
+  "_about": "Third-party plugin repositories pulled into the directory alongside Dalamud's official list. 'url' is the exact address people add under /xlsettings > Experimental > Custom Plugin Repositories. 'id' becomes part of the data, so keep it stable. Order matters: when the same plugin is in several repos, the first one listed wins (the official list always wins over all of these). 'exclude' is optional: the InternalNames of plugins in that repo to leave out of the directory.",
   "repos": [
     { "id": "malobear", "name": "Malobear", "site": "https://github.com/malobear/Barkeep", "url": "https://raw.githubusercontent.com/malobear/Barkeep/main/repo.json" },
     { "id": "punish", "name": "Puni.sh", "site": "https://puni.sh/", "url": "https://love.puni.sh/ment.json" },
@@ -81,6 +81,7 @@
     { "id": "kyuwu-mountify", "name": "Choco (Mountify)", "site": "https://github.com/Kyuwu/Mountify", "url": "https://raw.githubusercontent.com/Kyuwu/Mountify/main/repo.json" },
     { "id": "kyuwu-entwine", "name": "Choco (Entwine)", "site": "https://entwine.kyuwu.com/", "url": "https://raw.githubusercontent.com/Kyuwu/Entwine/main/repo.json" },
     { "id": "skintattoo", "name": "SkinTattoo (Shiro)", "site": "https://github.com/TheDeathDragon/SkinTattoo", "url": "https://raw.githubusercontent.com/TheDeathDragon/SkinTattoo/repo/repo.json" },
-    { "id": "h3ats1nk", "name": "H3ATS1NK", "site": "https://github.com/H3ATS1NK/DalamudPlugins", "url": "https://raw.githubusercontent.com/H3ATS1NK/DalamudPlugins/main/repo.json" }
+    { "id": "h3ats1nk", "name": "H3ATS1NK", "site": "https://github.com/H3ATS1NK/DalamudPlugins", "url": "https://raw.githubusercontent.com/H3ATS1NK/DalamudPlugins/main/repo.json" },
+    { "id": "lnjanos", "name": "kcuY (lnjanos)", "site": "https://github.com/lnjanos", "url": "https://raw.githubusercontent.com/lnjanos/peepingtim/master/SamplePlugin/yuck.json", "exclude": ["AdRunner", "CrystalSync"] }
   ]
 }
