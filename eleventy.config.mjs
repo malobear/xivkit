@@ -64,7 +64,19 @@ export default function (eleventyConfig) {
     list.filter((p) => p.category === plugin.category && p.slug !== plugin.slug && p.status === "ok" && (!p.adult || plugin.adult)).slice(0, 4));
   eleventyConfig.addFilter("repoFor", (repos, plugin) => repos.find((r) => r.id === plugin.source));
   eleventyConfig.addFilter("categoryName", (cats, slug) => (cats.find((c) => c.slug === slug) || {}).name || slug);
-  eleventyConfig.addFilter("trunc", (s, n) => (s && s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s));
+  const trunc = (s, n) => (s && s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s);
+  eleventyConfig.addFilter("trunc", trunc);
+  // A plugin page's search description: the tagline (or the start of the description if there
+  // isn't one), who made it, and the install count and date only when the plugin's repo gives them.
+  eleventyConfig.addFilter("metaDescription", (p) => {
+    let lead = trunc(String(p.punchline || p.description || "").replace(/\s+/g, " ").trim(), 150);
+    if (lead && !/[.!?…。！？]["'”’)]*$/.test(lead)) lead += ".";
+    const facts = [];
+    if (p.downloads) facts.push(`${Number(p.downloads).toLocaleString("en-US")} installs`);
+    if (p.lastUpdate) facts.push(`updated ${new Date(p.lastUpdate * 1000).toISOString().slice(0, 10)}`);
+    const credit = `${p.name}${p.author ? ` by ${p.author}` : ""}`;
+    return `${lead} ${credit}: ${facts.length ? facts.join(", ") : "what it does and how to install it in FFXIV"}.`.trim();
+  });
   // Plugin descriptions are plain text with line breaks. Lines starting with -, *, + or a bullet
   // become a list, numbered lines a numbered list, and the rest paragraphs (a blank line starts a
   // new one).

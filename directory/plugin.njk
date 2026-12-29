@@ -6,8 +6,8 @@ pagination:
   alias: plugin
 permalink: "/{{ plugin.slug }}/index.html"
 eleventyComputed:
-  pageTitle: "{{ plugin.name }}{{ ' commands and guide' if usage[plugin.slug] }}: FFXIV Dalamud plugin | XIVKit"
-  pageDescription: "{% if usage[plugin.slug] %}{{ usage[plugin.slug].description }}{% else %}{{ plugin.punchline | trunc(150) }} {{ plugin.name }} by {{ plugin.author }}: {{ plugin.downloads | num }} installs, updated {{ plugin.lastUpdate | isoDate }}.{% endif %}"
+  pageTitle: "{{ plugin.name | safe }}{{ ' commands and guide' if usage[plugin.slug] }}: FFXIV Dalamud plugin | XIVKit"
+  pageDescription: "{% if usage[plugin.slug] %}{{ usage[plugin.slug].description | safe }}{% else %}{{ plugin | metaDescription | safe }}{% endif %}"
   canonicalPath: "{{ plugin.slug }}/"
   isIndex: false
   noindex: "{{ 'true' if plugin.status == 'unavailable' or plugin.adult else 'false' }}"
