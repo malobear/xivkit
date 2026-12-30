@@ -64,7 +64,7 @@ for (const [slug, m] of Object.entries(meta)) {
   if (!out.includes(CSS)) out = out.replace("</head>", `${CSS}\n</head>`);
 
   // dateModified on the page-level JSON-LD entry (the first top-level @type line).
-  const typeRe = /^(  )"@type": "(?:TechArticle|WebApplication|FAQPage)",$/m;
+  const typeRe = /^(  )"@type": "(?:TechArticle|WebApplication)",$/m;
   const ld = out.indexOf('<script type="application/ld+json">');
   const tm = typeRe.exec(out.slice(ld));
   if (ld === -1 || !tm) throw new Error(`${file}: no page-level JSON-LD entry`);

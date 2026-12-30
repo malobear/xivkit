@@ -32,6 +32,15 @@
 <meta name="twitter:description" content="{{ pageDescription }}">
 <meta name="twitter:image" content="{{ site.origin }}/img/og/og-plugin-directory.png">
 
+{% set crumbs = [] %}
+{%- if plugin %}{% set crumbs = [[categories | categoryName(plugin.category), "category/" + plugin.category + "/"], [plugin.name, canonicalPath]] %}
+{%- elif cat %}{% set crumbs = [[cat.name, canonicalPath]] %}
+{%- elif author %}{% set crumbs = [["Authors", "authors/"], [author.name, canonicalPath]] %}
+{%- elif not isIndex %}{% set crumbs = [["Authors", canonicalPath]] %}
+{%- endif -%}
+{% if isIndex %}<script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": "CollectionPage", "name": "FFXIV Dalamud Plugin Directory", "description": pageDescription, "url": site.origin + site.base, "inLanguage": "en", "isPartOf": { "@id": "https://xivkit.com/#website" } } | dump | safe }}</script>
+{% endif %}<script type="application/ld+json">{{ crumbs | breadcrumbLd(site) | safe }}</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@500;600&display=swap">

@@ -113,6 +113,18 @@ export default function (eleventyConfig) {
     const head = t.match(/^-{2,}\s*(.+?)\s*-{2,}$/);
     return head ? `<span class="head">${esc(head[1])}</span>` : `<span>${esc(t)}</span>`;
   }).join(""));
+  // Structured data for a directory page: its breadcrumb trail, matching the visible one. Each
+  // crumb is [name, path under /plugins/]. "<" is escaped so a plugin name can't close the tag.
+  eleventyConfig.addFilter("breadcrumbLd", (crumbs, site) => JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [["XIVKit", null], ["Plugin directory", ""], ...crumbs].map(([name, path], i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name,
+      item: path === null ? `${site.origin}/` : `${site.origin}${site.base}${path}`,
+    })),
+  }).replace(/</g, "\\u003c"));
   eleventyConfig.addFilter("host", (url) => {
     try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; }
   });

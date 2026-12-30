@@ -224,6 +224,21 @@ function translateHead(document, page, lang, langs) {
 
   document.querySelectorAll('script[type="application/ld+json"]').forEach((s) => {
     s.textContent = s.textContent.replace(/"inLanguage":\s*"en"/g, `"inLanguage": "${lang}"`);
+    if (page.file === "index.html") return; // describes the whole site, not this copy
+    // The page's own entry and its breadcrumb: point them at this copy, in its language.
+    const data = JSON.parse(s.textContent);
+    const name = title.replace(/ \| XIVKit$/, "");
+    if (data["@type"] === "BreadcrumbList") {
+      const [home, self] = data.itemListElement;
+      home.item = urlFor(lang, "index.html");
+      Object.assign(self, { name, item: url });
+    } else {
+      data.url = url;
+      data.description = desc;
+      if (data.headline) data.headline = name;
+      if (data.name) data.name = name;
+    }
+    s.textContent = `\n${JSON.stringify(data, null, 2)}\n`;
   });
 }
 

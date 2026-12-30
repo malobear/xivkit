@@ -98,9 +98,16 @@ search engines and link-preview bots without executing any script. Search/filter
 tag pills are a JS enhancement layered on top; with JS disabled every link is still
 shown, just without the filter UI.
 
-The `application/ld+json` structured-data block (helps Google show rich results) is
-generated at page load directly from the visible `<li>` content, so it's always in
-sync with what's on the page, and you never need to touch it by hand.
+Structured data (`application/ld+json`, which tells search engines what a page is) comes
+from a few places:
+
+- **Home page:** the list of tools is generated at page load from the visible `<li>`
+  content, so it never needs touching. The site and organization details are static.
+- **Guides and calculators:** two static blocks in each page, one describing it
+  (`TechArticle` or `WebApplication`) and one breadcrumb. Copy both when adding a page.
+  Set `datePublished` once on guides; `pnpm updated` keeps `dateModified` in step.
+- **Language copies:** `pnpm i18n` translates the title, description and links in them.
+- **Plugin directory:** breadcrumbs come from `directory/_includes/base.njk`.
 
 ### Translations
 
