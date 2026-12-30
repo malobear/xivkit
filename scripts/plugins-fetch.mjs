@@ -145,6 +145,14 @@ const isBanned = (p) => banned.some((b) => String(b.Name ?? "").toLowerCase() ==
   && (!b.AssemblyVersion || cmpVer(p.AssemblyVersion ?? "0", b.AssemblyVersion) <= 0));
 const pickNames = Object.keys(picks);
 
+// Some authors leave off the https:// ("github.com/owner/repo"), which a browser would read as
+// a page on this site. Add it back, and drop anything that isn't a web address.
+function repoUrl(p) {
+  const url = String(p.RepoUrl ?? "").trim();
+  if (!url || /^https?:\/\//i.test(url)) return url;
+  return /^[a-z0-9-]+(\.[a-z0-9-]+)+\//i.test(url) ? `https://${url}` : "";
+}
+
 // Icons, best first. Dalamud's installer ignores IconUrl for official plugins and loads
 // the icon from goatcorp/PluginDistD17 (GetPluginIconUrl in PluginImageCache.cs), so that
 // is what players see in game. Then the author's IconUrl, then the usual images/icon.png
@@ -156,7 +164,7 @@ function iconCandidates(p) {
   }
   // A github.com/.../blob/... link is an HTML page; /raw/ serves the image itself.
   if (p.IconUrl) out.push(String(p.IconUrl).replace(/^(https:\/\/github\.com\/[^/]+\/[^/]+)\/blob\//, "$1/raw/"));
-  const gh = String(p.RepoUrl ?? "").match(/^https?:\/\/github\.com\/([^/]+)\/([^/#?]+?)(?:\.git)?(?:[/#?]|$)/i);
+  const gh = repoUrl(p).match(/^https?:\/\/github\.com\/([^/]+)\/([^/#?]+?)(?:\.git)?(?:[/#?]|$)/i);
   if (gh) out.push(`https://raw.githubusercontent.com/${gh[1]}/${gh[2]}/HEAD/images/icon.png`);
   return [...new Set(out)];
 }
@@ -238,7 +246,7 @@ for (const p of [...master, ...thirdParty]) {
     tags,
     downloads: p.DownloadCount ?? 0,
     lastUpdate: p.LastUpdate ?? 0,
-    repoUrl: p.RepoUrl || "",
+    repoUrl: repoUrl(p),
     iconUrl: "",
     iconCandidates: iconCandidates(p),
     images: [],
