@@ -3,7 +3,7 @@
     "slug": "housing",
     "name": "Housing",
     "blurb": "Plugins for decorating, placing and managing houses, apartments and your Free Company estate.",
-    "count": 14
+    "count": 17
   },
   {
     "slug": "roleplay",
@@ -21,13 +21,13 @@
     "slug": "glamour",
     "name": "Glamour and mods",
     "blurb": "Outfit, plate and appearance tools, camera and screenshot helpers, and tools for mod loaders and posing.",
-    "count": 54
+    "count": 55
   },
   {
     "slug": "market",
     "name": "Market and economy",
     "blurb": "Market board price checks, retainer helpers, and tools for selling and crafting for profit.",
-    "count": 32
+    "count": 33
   },
   {
     "slug": "crafting-gathering",
@@ -69,7 +69,7 @@
     "slug": "quality-of-life",
     "name": "Quality of life",
     "blurb": "Small helpers that remove friction: tweaks, reminders, collection trackers, notifications and shortcuts.",
-    "count": 133
+    "count": 135
   },
   {
     "slug": "other",
