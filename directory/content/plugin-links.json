@@ -1,6 +1,11 @@
 {
  "plugins": {
   "abilityants": {
+   "discord": {
+    "url": "https://discord.gg/xzde5qQayh",
+    "name": "DelvUI",
+    "from": "author"
+   },
    "issues": "https://github.com/Zeffuro/AbilityAntsPlugin/issues"
   },
   "accountant": {
@@ -55,6 +60,11 @@
    "issues": "https://github.com/rail2025/Aether48/issues"
   },
   "aetherbags": {
+   "discord": {
+    "url": "https://discord.gg/xzde5qQayh",
+    "name": "DelvUI",
+    "from": "author"
+   },
    "issues": "https://github.com/Zeffuro/AetherBags/issues",
    "donate": [
     {
@@ -1690,6 +1700,11 @@
    "issues": "https://github.com/NotNite/Linkpearl/issues"
   },
   "liteshade": {
+   "discord": {
+    "url": "https://discord.gg/xzde5qQayh",
+    "name": "DelvUI",
+    "from": "author"
+   },
    "issues": "https://github.com/Zeffuro/LiteShade/issues",
    "donate": [
     {
@@ -1991,6 +2006,11 @@
    "issues": "https://github.com/RokasKil/MountTilt/issues"
   },
   "mouselock": {
+   "discord": {
+    "url": "https://discord.gg/xzde5qQayh",
+    "name": "DelvUI",
+    "from": "author"
+   },
    "issues": "https://github.com/Zeffuro/MouseLock/issues",
    "donate": [
     {
@@ -3009,6 +3029,11 @@
    "issues": "https://github.com/Olaren15/ffxiv-status-contrast/issues"
   },
   "statustimers": {
+   "discord": {
+    "url": "https://discord.gg/xzde5qQayh",
+    "name": "DelvUI",
+    "from": "author"
+   },
    "issues": "https://github.com/Zeffuro/StatusTimers/issues",
    "donate": [
     {
@@ -3545,6 +3570,11 @@
    "issues": "https://github.com/Haselnussbomber/YokaiCheck/issues"
   },
   "zds": {
+   "discord": {
+    "url": "https://discord.gg/xzde5qQayh",
+    "name": "DelvUI",
+    "from": "author"
+   },
    "issues": "https://github.com/Zeffuro/ZDs/issues",
    "donate": [
     {
