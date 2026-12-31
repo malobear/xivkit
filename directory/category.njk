@@ -12,10 +12,12 @@ eleventyComputed:
   isIndex: false
 ---
 {% from "card.njk" import card, bar, legend %}
+{% from "guides.njk" import guideCards %}
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/plugins/">Plugin directory</a> <span aria-hidden="true">/</span> {{ cat.name }}</nav>
 <header class="hero">
   <h1>{{ cat.name }} plugins</h1>
   <p class="lede">{{ cat.blurb }}</p>
+  {% set related = guides | guidesFor(cat.slug) %}{% if related.length %}{{ guideCards(related) }}{% endif %}
 </header>
 
 {{ bar(meta, "Search {{ cat.name | lower }} plugins") }}

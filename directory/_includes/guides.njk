@@ -1,0 +1,7 @@
+{#- Cards for the XIVKit guides related to a category, in the style of the Evercold checklist's. Shown on
+    the category's page and its plugins' pages. -#}
+{% macro guideCards(list) -%}
+<ul class="kit-cards">{% for g in list %}
+  <li><a href="{{ g.url }}"><img src="/img/og/og-{{ g.url | replace("/", "") | replace(".html", "") }}.png" alt="" width="1200" height="630" loading="lazy" decoding="async"><span class="kc-body"><b>{{ g.title }}</b><span class="kc-desc">{{ g.desc }}</span></span></a></li>{% endfor %}
+</ul>
+{%- endmacro %}

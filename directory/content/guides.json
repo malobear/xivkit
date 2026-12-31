@@ -1,0 +1,66 @@
+{
+  "_about": "XIVKit's own guides and tools, linked from the footer of every directory page. With 'categories', a guide also gets a card on those categories' pages and their plugins' pages: 'title' and 'desc' are the card's text, and the picture is the guide's share image, img/og/og-<page name>.png.",
+  "guides": [
+    {
+      "url": "/housing-for-beginners.html",
+      "name": "Housing for beginners",
+      "categories": [
+        "housing"
+      ],
+      "title": "Housing for Beginners",
+      "desc": "Pick your estate size to see your limits, tick off the first steps, and learn how permits and the 45-day demolition timer work."
+    },
+    {
+      "url": "/ffxiv-mods.html",
+      "name": "How to install mods",
+      "categories": [
+        "glamour"
+      ],
+      "title": "How to Install FFXIV Mods",
+      "desc": "Set up Penumbra and Glamourer step by step, find mods worth trying, and fix the ones that won't show."
+    },
+    {
+      "url": "/currency-planner.html",
+      "name": "Currency planner",
+      "categories": [
+        "market"
+      ],
+      "title": "Currency Planner: What to Buy Before Evercold",
+      "desc": "Pick a currency and see the best items for gil at live prices, what's worth collecting, and whether to spend it before 8.0."
+    },
+    {
+      "url": "/retainer-ventures.html",
+      "name": "Retainer ventures",
+      "categories": [
+        "market"
+      ],
+      "title": "Retainer Ventures: Best for Gil and Minions",
+      "desc": "Rank every venture by what it earns at live prices for your retainer's class and level, and find the minions you're missing."
+    },
+    {
+      "url": "/crafted-gear.html",
+      "name": "Crafted gear prices",
+      "categories": [
+        "crafting-gathering"
+      ],
+      "title": "Crafted Gear Prices by Job",
+      "desc": "Pick a job and see the cheapest HQ price for every piece of its crafted gear, live from the market board."
+    },
+    {
+      "url": "/treasure-maps.html",
+      "name": "Treasure maps"
+    },
+    {
+      "url": "/msq-tracker.html",
+      "name": "MSQ tracker"
+    },
+    {
+      "url": "/second-hunt-for-astronomy.html",
+      "name": "Second Hunt for Astronomy"
+    },
+    {
+      "url": "/get-ready-for-evercold.html",
+      "name": "Evercold checklist"
+    }
+  ]
+}

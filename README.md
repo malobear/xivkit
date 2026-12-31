@@ -237,6 +237,9 @@ and its help text to `directory/content/plugin-commands.json`. It only downloads
 its version changes. Plugins that register commands another way (attributes, resource files) come
 out empty. Fix, hide or add commands in `directory/content/commands-overrides.json` (for example a command whose help is translated at run time, copied from the plugin's source).
 
+Every directory page links to XIVKit's own guides in its footer, and pages in a related category link to
+the matching guide. Both come from `directory/content/guides.json`: add new guides there.
+
 Plugin pages also link to help and donations. `scripts/plugins-links.mjs` (`pnpm plugins:links`, part
 of `pnpm plugins`) reads each plugin's GitHub README and `FUNDING.yml` and writes
 `directory/content/plugin-links.json`: its Discord (dead invites are dropped; if the README has none, the owner's GitHub profile is checked, then `ownerDiscords` in the overrides file), its issue tracker, and

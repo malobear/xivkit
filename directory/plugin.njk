@@ -16,6 +16,7 @@ eleventyComputed:
 {% from "card.njk" import card, srcBadge %}
 {% from "icons.njk" import icon %}
 {% from "links.njk" import donateList %}
+{% from "guides.njk" import guideCards %}
 {% set repo = repos | repoFor(plugin) %}
 <nav class="crumbs" aria-label="Breadcrumb">
   <a href="/plugins/">Plugin directory</a> <span aria-hidden="true">/</span>
@@ -134,6 +135,14 @@ eleventyComputed:
         {% if plugin.tags.length %}<div class="details-tags"><dt>{{ icon("tag") }}Tags</dt><dd>{% for t in plugin.tags %}<span class="chip-static">{{ t }}</span>{% endfor %}</dd></div>{% endif %}
       </dl>
     </section>
+
+    {% set related = guides | guidesFor(plugin.category) %}
+    {% if related.length %}
+    <section aria-labelledby="guides-h">
+      <h2 id="guides-h">{{ icon("book") }}{{ "Related guides" if related.length > 1 else "Related guide" }}</h2>
+      {{ guideCards(related) }}
+    </section>
+    {% endif %}
 
     {% set more = plugins | similar(plugin) %}
     {% if more.length %}

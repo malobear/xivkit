@@ -24,6 +24,10 @@ export default function (eleventyConfig) {
   const { authors, pluginAuthors } = buildAuthors(readJson("./directory/_data/plugins.json", []));
   eleventyConfig.addGlobalData("authors", () => authors);
   eleventyConfig.addGlobalData("pluginAuthors", () => pluginAuthors);
+  // XIVKit's own guides, linked from the footer and from pages in a related category.
+  const guides = readJson("./directory/content/guides.json", { guides: [] }).guides;
+  eleventyConfig.addGlobalData("guides", () => guides);
+  eleventyConfig.addFilter("guidesFor", (list, category) => list.filter((g) => g.categories?.includes(category)));
   // Discord, GitHub issues and donation links (scripts/plugins-links.mjs).
   const links = readJson("./directory/content/plugin-links.json", {}).plugins || {};
   eleventyConfig.addGlobalData("pluginLinks", () => links);
