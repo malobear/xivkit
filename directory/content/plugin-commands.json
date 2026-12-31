@@ -1067,7 +1067,7 @@
   ]
  },
  "bocchi": {
-  "version": "5.1.0.2",
+  "version": "5.1.0.3",
   "scan": 6,
   "commands": []
  },
@@ -2107,7 +2107,7 @@
   ]
  },
  "draganddroptexturing": {
-  "version": "0.1.1.1",
+  "version": "0.1.1.2",
   "scan": 6,
   "commands": [
    {
@@ -4275,7 +4275,7 @@
   ]
  },
  "lightwarden": {
-  "version": "2.2.2",
+  "version": "2.2.3",
   "scan": 6,
   "commands": [
    {
@@ -4490,7 +4490,7 @@
   ]
  },
  "mappingtherealm": {
-  "version": "2.0.0.6",
+  "version": "2.0.0.7",
   "scan": 6,
   "commands": []
  },
@@ -4840,12 +4840,12 @@
   ]
  },
  "navreborn": {
-  "version": "7.5.8.5",
+  "version": "7.5.8.6",
   "scan": 6,
   "commands": [
    {
     "cmd": "/navreborn",
-    "help": "Opens the NavReborn window.\r\n/navreborn moveto <X> <Y> <Z> → move to raw coordinates\r\n/navreborn movedir <X> <Y> <Z> → move this many units over (relative to player facing)\r\n/navreborn movetarget → move to target's position\r\n/navreborn moveflag → move to flag position\r\n/navreborn flyto <X> <Y> <Z> → fly to raw coordinates\r\n/navreborn flydir <X> <Y> <Z> → fly this many units over (relative to player facing)\r\n/navreborn flytarget → fly to target's position\r\n/navreborn flyflag → fly to flag position\r\n/navreborn stop → stop all movement\r\n/navreborn reload → reload current territory's navmesh from cache\r\n/navreborn rebuild → rebuild current territory's navmesh from scratch\r\n/navreborn aligncamera → toggle aligning camera to movement direction\r\n/navreborn aligncamera true|yes|enable → enable aligning camera to movement direction\r\n/navreborn aligncamera false|no|disable → disable aligning camera to movement direction\r\n/navreborn dtr → toggle dtr status\r\n/navreborn collider → toggle collision debug visualization\r\n/navreborn cfg → list, read and change settings from chat"
+    "help": "Opens the NavReborn window.\r\n/navreborn moveto <X> <Y> <Z> → move to raw coordinates\r\n/navreborn movedir <X> <Y> <Z> → move this many units over (relative to player facing)\r\n/navreborn movetarget → move to target's position\r\n/navreborn moveflag → move to flag position\r\n/navreborn flyto <X> <Y> <Z> → fly to raw coordinates\r\n/navreborn flydir <X> <Y> <Z> → fly this many units over (relative to player facing)\r\n/navreborn flytarget → fly to target's position\r\n/navreborn flyflag → fly to flag position\r\n/navreborn stop → stop all movement\r\n/navreborn reload → reload the current zone's saved mesh\r\n/navreborn rebuild → rebuild the current zone's mesh from scratch\r\n/navreborn aligncamera → toggle aligning camera to movement direction\r\n/navreborn aligncamera true|yes|enable → enable aligning camera to movement direction\r\n/navreborn aligncamera false|no|disable → disable aligning camera to movement direction\r\n/navreborn dtr → show or hide the server info bar entry\r\n/navreborn collider → show or hide the game's collision geometry\r\n/navreborn cfg → list, read and change settings from chat\r\n/navreborn tutorial → open the tutorial"
    }
   ]
  },
@@ -5556,12 +5556,12 @@
   ]
  },
  "primechat": {
-  "version": "0.3.0.6",
+  "version": "0.4.0.1",
   "scan": 6,
   "commands": [
    {
     "cmd": "/pchat",
-    "help": "Open or close Prime Chat. /pchat rp: toggle RP mode · /pchat settings (or config): the settings window · /pchat setup: style & icon setup wizard · /pchat focus: put the cursor in the input box · /pchat reply (or r): start a tell to whoever last sent you one · /pchat pad: controller mode on or off (Start leaves it) · /pchat popout (or window): the desktop window"
+    "help": "Open or close Prime Chat. /pchat rp: toggle RP mode · /pchat settings (or config): the settings window · /pchat native: show the game chat box · /pchat accessible: restore Dalamud styling for settings · /pchat setup: style & icon setup wizard · /pchat focus: put the cursor in the input box · /pchat reply (or r): start a tell to whoever last sent you one · /pchat pad: controller mode on or off (Start leaves it) · /pchat popout (or window): the desktop window"
    }
   ]
  },
@@ -5724,7 +5724,7 @@
   ]
  },
  "questionable": {
-  "version": "16.1.0.9",
+  "version": "16.1.0.10",
   "scan": 6,
   "commands": [
    {
@@ -6018,7 +6018,7 @@
   ]
  },
  "relicroute": {
-  "version": "1.0.10.0",
+  "version": "1.0.11.0",
   "scan": 6,
   "commands": [
    {
@@ -6028,7 +6028,7 @@
   ]
  },
  "relictracker": {
-  "version": "3.1.0.4",
+  "version": "3.1.0.5",
   "scan": 6,
   "commands": []
  },
@@ -6294,7 +6294,7 @@
   ]
  },
  "saucy": {
-  "version": "2.3.0.1",
+  "version": "2.3.0.2",
   "scan": 6,
   "commands": [
    {
@@ -6681,7 +6681,7 @@
   ]
  },
  "snowcloak": {
-  "version": "6.1.0.2",
+  "version": "6.1.1.0",
   "scan": 6,
   "commands": [
    {
@@ -7700,7 +7700,7 @@
   ]
  },
  "vanillaplus": {
-  "version": "1.4.8.2",
+  "version": "1.4.8.4",
   "scan": 6,
   "commands": [
    {

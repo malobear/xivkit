@@ -1,11 +1,6 @@
 {
  "plugins": {
   "abilityants": {
-   "discord": {
-    "url": "https://discord.gg/delvui",
-    "name": "",
-    "from": "author"
-   },
    "issues": "https://github.com/Zeffuro/AbilityAntsPlugin/issues"
   },
   "accountant": {
@@ -51,7 +46,7 @@
   "adventurerinneed": {
    "discord": {
     "url": "https://discord.gg/bnZjRFSKM8",
-    "name": "",
+    "name": "Cara's Plugin Hell",
     "from": "author"
    },
    "issues": "https://github.com/Caraxi/AdventurerInNeed/issues"
@@ -60,11 +55,6 @@
    "issues": "https://github.com/rail2025/Aether48/issues"
   },
   "aetherbags": {
-   "discord": {
-    "url": "https://discord.gg/delvui",
-    "name": "",
-    "from": "author"
-   },
    "issues": "https://github.com/Zeffuro/AetherBags/issues",
    "donate": [
     {
@@ -1202,6 +1192,11 @@
    ]
   },
   "fetetimer": {
+   "discord": {
+    "url": "https://discord.gg/hEpMVAkBWk",
+    "name": "XivHub.net",
+    "from": "author"
+   },
    "issues": "https://github.com/XivHub/FeteTimer/issues"
   },
   "fflogsviewer": {
@@ -1243,7 +1238,7 @@
   "fpsplugin": {
    "discord": {
     "url": "https://discord.gg/bnZjRFSKM8",
-    "name": "",
+    "name": "Cara's Plugin Hell",
     "from": "author"
    },
    "issues": "https://github.com/Caraxi/FPSPlugin/issues",
@@ -1278,6 +1273,11 @@
    "issues": "https://github.com/sourpuh/ffxiv_gaolbreak/issues"
   },
   "gardener": {
+   "discord": {
+    "url": "https://discord.gg/hEpMVAkBWk",
+    "name": "XivHub.net",
+    "from": "author"
+   },
    "issues": "https://github.com/XivHub/Gardener/issues"
   },
   "gardenminimal": {
@@ -1334,6 +1334,11 @@
    "issues": "https://github.com/Ottermandias/Glamourer/issues"
   },
   "glamourlink": {
+   "discord": {
+    "url": "https://discord.gg/hEpMVAkBWk",
+    "name": "XivHub.net",
+    "from": "author"
+   },
    "issues": "https://github.com/XivHub/GlamourLink/issues"
   },
   "glamourlog": {
@@ -1414,7 +1419,7 @@
   "honorific": {
    "discord": {
     "url": "https://discord.gg/bnZjRFSKM8",
-    "name": "",
+    "name": "Cara's Plugin Hell",
     "from": "author"
    },
    "issues": "https://github.com/Caraxi/Honorific/issues"
@@ -1508,6 +1513,11 @@
    "issues": "https://github.com/sourpuh/ffxiv_interjection/issues"
   },
   "inventorycleaner": {
+   "discord": {
+    "url": "https://discord.gg/hEpMVAkBWk",
+    "name": "XivHub.net",
+    "from": "author"
+   },
    "issues": "https://github.com/XivHub/InventoryCleaner/issues"
   },
   "inventorysearchbar": {
@@ -1529,7 +1539,7 @@
   "itemsearchplugin": {
    "discord": {
     "url": "https://discord.gg/bnZjRFSKM8",
-    "name": "",
+    "name": "Cara's Plugin Hell",
     "from": "author"
    },
    "issues": "https://github.com/Caraxi/ItemSearchPlugin/issues"
@@ -1680,11 +1690,6 @@
    "issues": "https://github.com/NotNite/Linkpearl/issues"
   },
   "liteshade": {
-   "discord": {
-    "url": "https://discord.gg/delvui",
-    "name": "",
-    "from": "author"
-   },
    "issues": "https://github.com/Zeffuro/LiteShade/issues",
    "donate": [
     {
@@ -1734,7 +1739,7 @@
   "macrochain": {
    "discord": {
     "url": "https://discord.gg/bnZjRFSKM8",
-    "name": "",
+    "name": "Cara's Plugin Hell",
     "from": "author"
    },
    "issues": "https://github.com/Caraxi/MacroChain/issues"
@@ -1986,11 +1991,6 @@
    "issues": "https://github.com/RokasKil/MountTilt/issues"
   },
   "mouselock": {
-   "discord": {
-    "url": "https://discord.gg/delvui",
-    "name": "",
-    "from": "author"
-   },
    "issues": "https://github.com/Zeffuro/MouseLock/issues",
    "donate": [
     {
@@ -2200,7 +2200,7 @@
   "partylistlayout": {
    "discord": {
     "url": "https://discord.gg/bnZjRFSKM8",
-    "name": "",
+    "name": "Cara's Plugin Hell",
     "from": "author"
    },
    "issues": "https://github.com/Caraxi/PartyListLayout/issues",
@@ -2272,12 +2272,16 @@
   "peepingtom": {
    "discord": {
     "url": "https://discord.gg/bnZjRFSKM8",
-    "name": "",
+    "name": "Cara's Plugin Hell",
     "from": "author"
    },
    "issues": "https://github.com/Caraxi/PeepingTom/issues"
   },
   "penumbra": {
+   "discord": {
+    "url": "https://discord.gg/kVva7DHV4r",
+    "name": "Penumbra & Glamourer"
+   },
    "issues": "https://github.com/xivdev/Penumbra/issues"
   },
   "petrenamer": {
@@ -2651,6 +2655,11 @@
    ]
   },
   "retainerreach": {
+   "discord": {
+    "url": "https://discord.gg/hEpMVAkBWk",
+    "name": "XivHub.net",
+    "from": "author"
+   },
    "issues": "https://github.com/XivHub/RetainerReach/issues"
   },
   "retainersales": {
@@ -2812,7 +2821,7 @@
   "simpleglamourswitcher": {
    "discord": {
     "url": "https://discord.gg/bnZjRFSKM8",
-    "name": "",
+    "name": "Cara's Plugin Hell",
     "from": "author"
    },
    "issues": "https://github.com/Caraxi/SimpleGlamourSwitcher/issues"
@@ -2820,7 +2829,7 @@
   "simpleheels": {
    "discord": {
     "url": "https://discord.gg/bnZjRFSKM8",
-    "name": "",
+    "name": "Cara's Plugin Hell",
     "from": "author"
    },
    "issues": "https://github.com/Caraxi/SimpleHeels/issues"
@@ -2828,7 +2837,7 @@
   "simplemaptracker": {
    "discord": {
     "url": "https://discord.gg/bnZjRFSKM8",
-    "name": "",
+    "name": "Cara's Plugin Hell",
     "from": "author"
    },
    "issues": "https://github.com/Caraxi/SimpleMapTracker/issues"
@@ -2842,7 +2851,7 @@
   "simpletweaksplugin": {
    "discord": {
     "url": "https://discord.gg/bnZjRFSKM8",
-    "name": "",
+    "name": "Cara's Plugin Hell",
     "from": "author"
    },
    "issues": "https://github.com/Caraxi/SimpleTweaksPlugin/issues",
@@ -3000,11 +3009,6 @@
    "issues": "https://github.com/Olaren15/ffxiv-status-contrast/issues"
   },
   "statustimers": {
-   "discord": {
-    "url": "https://discord.gg/delvui",
-    "name": "",
-    "from": "author"
-   },
    "issues": "https://github.com/Zeffuro/StatusTimers/issues",
    "donate": [
     {
@@ -3200,7 +3204,7 @@
    "issues": "https://github.com/foophoof/Tourist/issues"
   },
   "touristmod": {
-   "issues": "https://github.com/alydevs/TouristMod/issues"
+   "issues": "https://github.com/lumi-xiv/TouristAuto/issues"
   },
   "tpie": {
    "issues": "https://github.com/Tischel/TPie/issues"
@@ -3541,11 +3545,6 @@
    "issues": "https://github.com/Haselnussbomber/YokaiCheck/issues"
   },
   "zds": {
-   "discord": {
-    "url": "https://discord.gg/delvui",
-    "name": "",
-    "from": "author"
-   },
    "issues": "https://github.com/Zeffuro/ZDs/issues",
    "donate": [
     {
@@ -5308,10 +5307,6 @@
    "url": "https://github.com/XivHub/PartyPlanner/issues",
    "checked": "2026-12-31"
   },
-  "alydevs/Tourist": {
-   "url": "https://github.com/alydevs/TouristMod/issues",
-   "checked": "2026-12-31"
-  },
   "anomek/AnoMech": {
    "url": "https://github.com/anomek/AnoMech/issues",
    "checked": "2026-12-31"
@@ -5730,6 +5725,10 @@
   },
   "loporrit/MareClient": {
    "url": null,
+   "checked": "2026-12-31"
+  },
+  "lumi-xiv/TouristAuto": {
+   "url": "https://github.com/lumi-xiv/TouristAuto/issues",
    "checked": "2026-12-31"
   },
   "mabako/CollectableCalculator": {
@@ -6194,6 +6193,10 @@
    "name": "Vali's Plugins",
    "checked": "2026-12-30"
   },
+  "ZdmeUcNqz": {
+   "name": null,
+   "checked": "2026-12-31"
+  },
   "Zzrcc8kmvy": {
    "name": "Puni.sh - Vera's FFXIV Plugins",
    "checked": "2026-12-30"
@@ -6214,9 +6217,21 @@
    "name": "Blue? Beast? Limited? Academy",
    "checked": "2026-12-30"
   },
+  "bnZjRFSKM8": {
+   "name": "Cara's Plugin Hell",
+   "checked": "2026-12-31"
+  },
   "bvsj3ZDWpF": {
    "name": "Vali's Plugins",
    "checked": "2026-12-30"
+  },
+  "delvui": {
+   "name": null,
+   "checked": "2026-12-31"
+  },
+  "dwmB5Vb6pT": {
+   "name": null,
+   "checked": "2026-12-31"
   },
   "ew5cWjupx6": {
    "name": "Vali's Plugins",
@@ -6234,6 +6249,10 @@
    "name": "Fisherman's Horizon",
    "checked": "2026-12-30"
   },
+  "hEpMVAkBWk": {
+   "name": "XivHub.net",
+   "checked": "2026-12-31"
+  },
   "holdshift": {
    "name": "XIVLauncher & Dalamud",
    "checked": "2026-12-30"
@@ -6245,6 +6264,10 @@
   "kUG3W8B8Ny": {
    "name": "Ktisis Tools",
    "checked": "2026-12-30"
+  },
+  "kVva7DHV4r": {
+   "name": "Penumbra & Glamourer",
+   "checked": "2026-12-31"
   },
   "kWYGk6ZT2t": {
    "name": "Vali's Plugins",

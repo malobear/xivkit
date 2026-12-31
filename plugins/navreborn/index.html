@@ -14,7 +14,7 @@
 <script>try{if(sessionStorage.getItem("xivkit-adult-ok")==="1")document.documentElement.classList.add("adult-ok")}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NavReborn: FFXIV Dalamud plugin | XIVKit</title>
-<meta name="description" content="Navigation mesh builder, pathfinder, and movement controller. NavReborn by The Combat Reborn Team: 452 installs.">
+<meta name="description" content="Builds navigation meshes, finds paths and moves your character along them. NavReborn by The Combat Reborn Team: 572 installs.">
 <link rel="canonical" href="https://xivkit.com/plugins/navreborn/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta name="theme-color" content="#0c0b0e" media="(prefers-color-scheme: dark)">
@@ -23,15 +23,15 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="XIVKit">
 <meta property="og:title" content="NavReborn: FFXIV Dalamud plugin | XIVKit">
-<meta property="og:description" content="Navigation mesh builder, pathfinder, and movement controller. NavReborn by The Combat Reborn Team: 452 installs.">
+<meta property="og:description" content="Builds navigation meshes, finds paths and moves your character along them. NavReborn by The Combat Reborn Team: 572 installs.">
 <meta property="og:url" content="https://xivkit.com/plugins/navreborn/">
 <meta property="og:image" content="https://xivkit.com/img/og/og-plugin-directory.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="NavReborn: FFXIV Dalamud plugin | XIVKit">
-<meta name="twitter:description" content="Navigation mesh builder, pathfinder, and movement controller. NavReborn by The Combat Reborn Team: 452 installs.">
+<meta name="twitter:description" content="Builds navigation meshes, finds paths and moves your character along them. NavReborn by The Combat Reborn Team: 572 installs.">
 <meta name="twitter:image" content="https://xivkit.com/img/og/og-plugin-directory.png">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"XIVKit","item":"https://xivkit.com/"},{"@type":"ListItem","position":2,"name":"Plugin directory","item":"https://xivkit.com/plugins/"},{"@type":"ListItem","position":3,"name":"Graphics and performance","item":"https://xivkit.com/plugins/category/graphics/"},{"@type":"ListItem","position":4,"name":"NavReborn","item":"https://xivkit.com/plugins/navreborn/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"XIVKit","item":"https://xivkit.com/"},{"@type":"ListItem","position":2,"name":"Plugin directory","item":"https://xivkit.com/plugins/"},{"@type":"ListItem","position":3,"name":"Other","item":"https://xivkit.com/plugins/category/other/"},{"@type":"ListItem","position":4,"name":"NavReborn","item":"https://xivkit.com/plugins/navreborn/"}]}</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,17 +54,17 @@
 
 <nav class="crumbs" aria-label="Breadcrumb">
   <a href="/plugins/">Plugin directory</a> <span aria-hidden="true">/</span>
-  <a href="/plugins/category/graphics/">Graphics and performance</a>
+  <a href="/plugins/category/other/">Other</a>
 </nav>
 
 <header class="plugin-head">
   <img class="plugin-icon" src="https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/NR_Icon.png" alt="" width="72" height="72" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plugin-icon plug-icon-blank plugin-icon-blank" aria-hidden="true" hidden>N</span>
   <div>
     <h1>NavReborn <svg class="src-badge src-badge-title" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></h1>
-    <p class="lede">Navigation mesh builder, pathfinder, and movement controller.</p>
+    <p class="lede">Builds navigation meshes, finds paths and moves your character along them.</p>
     <ul class="meta">
       <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span>by <strong><a href="/plugins/author/the-combat-reborn-team/">The Combat Reborn Team</a></strong></span></li>
-      <li title="452 installs"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span><strong>452</strong> installs</span></li>
+      <li title="572 installs"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span><strong>572</strong> installs</span></li>
       
     </ul>
   </div>
@@ -74,7 +74,7 @@
     
     <section class="about" aria-labelledby="about-h">
       <h2 id="about-h"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><path d="M12 7h.01"/></svg>About NavReborn</h2>
-      <p>Builds and queries Final Fantasy XIV zone navigation meshes and 3D flight volumes, with out-of-process building, path smoothing, movement control, and IPC endpoints.</p>
+      <p>Builds navigation meshes and 3D flight volumes for Final Fantasy XIV zones, finds paths through them, and moves your character along those paths. It can build meshes in a separate process and smooth the paths it finds, and other plugins can use it over IPC.</p>
     </section>
     
 
@@ -98,8 +98,8 @@
     <section class="usage" aria-labelledby="usage-h">
       <h2 id="usage-h"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3"/><path d="M13 15h4"/></svg>Commands</h2>
       <figure class="ingame-help">
-        <div class="chat"><span>/navreborn → Opens the NavReborn window.</span><span>/navreborn moveto &lt;X&gt; &lt;Y&gt; &lt;Z&gt; → move to raw coordinates</span><span>/navreborn movedir &lt;X&gt; &lt;Y&gt; &lt;Z&gt; → move this many units over (relative to player facing)</span><span>/navreborn movetarget → move to target's position</span><span>/navreborn moveflag → move to flag position</span><span>/navreborn flyto &lt;X&gt; &lt;Y&gt; &lt;Z&gt; → fly to raw coordinates</span><span>/navreborn flydir &lt;X&gt; &lt;Y&gt; &lt;Z&gt; → fly this many units over (relative to player facing)</span><span>/navreborn flytarget → fly to target's position</span><span>/navreborn flyflag → fly to flag position</span><span>/navreborn stop → stop all movement</span><span>/navreborn reload → reload current territory's navmesh from cache</span><span>/navreborn rebuild → rebuild current territory's navmesh from scratch</span><span>/navreborn aligncamera → toggle aligning camera to movement direction</span><span>/navreborn aligncamera true|yes|enable → enable aligning camera to movement direction</span><span>/navreborn aligncamera false|no|disable → disable aligning camera to movement direction</span><span>/navreborn dtr → toggle dtr status</span><span>/navreborn collider → toggle collision debug visualization</span><span>/navreborn cfg → list, read and change settings from chat</span></div>
-        <figcaption>The chat commands NavReborn registers, with the help text Dalamud shows for each, read from the released plugin (version 7.5.8.5). Some plugins have more commands or options than they list here.</figcaption>
+        <div class="chat"><span>/navreborn → Opens the NavReborn window.</span><span>/navreborn moveto &lt;X&gt; &lt;Y&gt; &lt;Z&gt; → move to raw coordinates</span><span>/navreborn movedir &lt;X&gt; &lt;Y&gt; &lt;Z&gt; → move this many units over (relative to player facing)</span><span>/navreborn movetarget → move to target's position</span><span>/navreborn moveflag → move to flag position</span><span>/navreborn flyto &lt;X&gt; &lt;Y&gt; &lt;Z&gt; → fly to raw coordinates</span><span>/navreborn flydir &lt;X&gt; &lt;Y&gt; &lt;Z&gt; → fly this many units over (relative to player facing)</span><span>/navreborn flytarget → fly to target's position</span><span>/navreborn flyflag → fly to flag position</span><span>/navreborn stop → stop all movement</span><span>/navreborn reload → reload the current zone's saved mesh</span><span>/navreborn rebuild → rebuild the current zone's mesh from scratch</span><span>/navreborn aligncamera → toggle aligning camera to movement direction</span><span>/navreborn aligncamera true|yes|enable → enable aligning camera to movement direction</span><span>/navreborn aligncamera false|no|disable → disable aligning camera to movement direction</span><span>/navreborn dtr → show or hide the server info bar entry</span><span>/navreborn collider → show or hide the game's collision geometry</span><span>/navreborn cfg → list, read and change settings from chat</span><span>/navreborn tutorial → open the tutorial</span></div>
+        <figcaption>The chat commands NavReborn registers, with the help text Dalamud shows for each, read from the released plugin (version 7.5.8.6). Some plugins have more commands or options than they list here.</figcaption>
       </figure>
     </section>
 
@@ -124,7 +124,7 @@
     <section aria-labelledby="details-h">
       <h2 id="details-h"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11"/><path d="M9 12h11"/><path d="M9 18h11"/><path d="M4 6h.01"/><path d="M4 12h.01"/><path d="M4 18h.01"/></svg>Details</h2>
       <dl class="details">
-        <div><dt><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Category</dt><dd><a href="/plugins/category/graphics/">Graphics and performance</a></dd></div>
+        <div><dt><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Category</dt><dd><a href="/plugins/category/other/">Other</a></dd></div>
         <div><dt><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>Status</dt><dd>Installable</dd></div>
         <div><dt><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v5"/><path d="M15 3v5"/><path d="M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v4"/></svg>Dalamud API</dt><dd>15</dd></div>
         <div><dt><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 7 9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>Repository</dt><dd><a href="https://github.com/FFXIV-CombatReborn/CombatRebornRepo" target="_blank" rel="noopener noreferrer">Combat Reborn</a>, third-party</dd></div>
@@ -141,61 +141,61 @@
     <section aria-labelledby="similar-h">
       <h2 id="similar-h"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Similar plugins</h2>
       <ul class="plug-list">
-<li class="plug" data-q="pingplugin a ping display plugin for dalamud. karashiiro ping monitor utility tool" data-name="pingplugin" data-installs="1689507" data-updated="1778728799" data-status="ok">
-  <a class="plug-link" href="/plugins/pingplugin/">
-    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/stable/PingPlugin/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>P</span></span>
+<li class="plug" data-q="vnavmesh move around! veyn, xan_0 " data-name="vnavmesh" data-installs="2019005" data-updated="1798657272" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/vnavmesh/">
+    <span class="plug-ico"><img class="plug-icon" src="https://puni.sh/api/plugins/icon/48" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>V</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
-      <span class="plug-name">PingPlugin</span>
-      <span class="plug-desc">A ping display plugin for Dalamud.</span>
+      <span class="plug-name">vnavmesh</span>
+      <span class="plug-desc">Move around!</span>
       <span class="plug-meta">
-        <span class="chip-static">Graphics and performance</span>
-        <span>1.7M installs</span>
-        <span>Updated 2026-05-14</span>
+        <span class="chip-static">Other</span>
+        <span>2M installs</span>
+        <span>Updated 2026-12-30</span>
       </span>
     </span>
   </a>
 </li>
 
-<li class="plug" data-q="vfxeditor vfx editor and viewer ocealot vfx avfx" data-name="vfxeditor" data-installs="1144247" data-updated="1793631422" data-status="ok">
-  <a class="plug-link" href="/plugins/vfxeditor/">
-    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/stable/VFXEditor/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>V</span></span>
+<li class="plug" data-q="textadvance quest speedrunning assistance tool. automatically skips subtitle boxes and confirms cutscene skipping nightmarexiv " data-name="textadvance" data-installs="599688" data-updated="1777491252" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/textadvance/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/NightmareXIV/TextAdvance/master/TextAdvance/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>T</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
-      <span class="plug-name">VFXEditor</span>
-      <span class="plug-desc">VFX editor and viewer</span>
+      <span class="plug-name">TextAdvance</span>
+      <span class="plug-desc">Quest speedrunning assistance tool. Automatically skips subtitle boxes and confirms cutscene skipping</span>
       <span class="plug-meta">
-        <span class="chip-static">Graphics and performance</span>
-        <span>1.1M installs</span>
-        <span>Updated 2026-11-02</span>
+        <span class="chip-static">Other</span>
+        <span>600k installs</span>
+        <span>Updated 2026-04-29</span>
       </span>
     </span>
   </a>
 </li>
 
-<li class="plug" data-q="fps plugin display game fps. caraxi " data-name="fps plugin" data-installs="722359" data-updated="1777601203" data-status="ok">
-  <a class="plug-link" href="/plugins/fpsplugin/">
-    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/stable/FPSPlugin/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>F</span></span>
+<li class="plug" data-q="pat me pat counter mgal2o4 pat lala" data-name="pat me" data-installs="476962" data-updated="1777508940" data-status="ok">
+  <a class="plug-link" href="/plugins/patme/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/stable/PatMe/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>P</span></span>
     <span class="plug-body">
-      <span class="plug-name">FPS Plugin</span>
-      <span class="plug-desc">Display game FPS.</span>
+      <span class="plug-name">Pat Me</span>
+      <span class="plug-desc">Pat counter</span>
       <span class="plug-meta">
-        <span class="chip-static">Graphics and performance</span>
-        <span>722k installs</span>
-        <span>Updated 2026-05-01</span>
+        <span class="chip-static">Other</span>
+        <span>477k installs</span>
+        <span>Updated 2026-04-30</span>
       </span>
     </span>
   </a>
 </li>
 
-<li class="plug" data-q="visibility allows you to hide players, pets, chocobos and minions. sheepgomeh blacklist void voidlist ban hide visibility qol" data-name="visibility" data-installs="702907" data-updated="1792193077" data-status="ok">
-  <a class="plug-link" href="/plugins/visibility/">
-    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/testing-live/Visibility/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>V</span></span>
+<li class="plug" data-q="antiafkkick a dalamud plugin for preventing being auto-kicked from ffxiv due to inactivity. install and forget, no config needed. nightmarexiv " data-name="antiafkkick" data-installs="332410" data-updated="1777513129" data-status="ok" data-third>
+  <a class="plug-link" href="/plugins/antiafkkick-dalamud/">
+    <span class="plug-ico"><img class="plug-icon" src="https://raw.githubusercontent.com/NightmareXIV/AntiAfkKick/master/AntiAfkKick-Dalamud/images/icon.png" alt="" width="44" height="44" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="plug-icon plug-icon-blank" aria-hidden="true" hidden>A</span><svg class="src-badge src-badge-card" viewBox="0 0 20 20" role="img" aria-label="Third-party repository"><title>Third-party repository</title><circle cx="10" cy="10" r="10"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.2" cy="5.4" r="1.5"/><circle cx="13.8" cy="5.4" r="1.5"/><circle cx="10" cy="14.6" r="1.5"/><path d="M6.2 6.9v.9a2.6 2.6 0 0 0 2.6 2.6h2.4a2.6 2.6 0 0 0 2.6-2.6v-.9M10 10.4v2.7"/></g></svg></span>
     <span class="plug-body">
-      <span class="plug-name">Visibility</span>
-      <span class="plug-desc">Allows you to hide players, pets, chocobos and minions.</span>
+      <span class="plug-name">AntiAfkKick</span>
+      <span class="plug-desc">A Dalamud plugin for preventing being auto-kicked from FFXIV due to inactivity. Install and forget, no config needed.</span>
       <span class="plug-meta">
-        <span class="chip-static">Graphics and performance</span>
-        <span>703k installs</span>
-        <span>Updated 2026-10-16</span>
+        <span class="chip-static">Other</span>
+        <span>332k installs</span>
+        <span>Updated 2026-04-30</span>
       </span>
     </span>
   </a>
@@ -211,7 +211,7 @@
       <h2 id="footer-guides-h">Guides and tools</h2>
       <ul><li><a href="/housing-for-beginners.html">Housing for beginners</a></li><li><a href="/ffxiv-mods.html">How to install mods</a></li><li><a href="/currency-planner.html">Currency planner</a></li><li><a href="/retainer-ventures.html">Retainer ventures</a></li><li><a href="/crafted-gear.html">Crafted gear prices</a></li><li><a href="/treasure-maps.html">Treasure maps</a></li><li><a href="/msq-tracker.html">MSQ tracker</a></li><li><a href="/second-hunt-for-astronomy.html">Second Hunt for Astronomy</a></li><li><a href="/get-ready-for-evercold.html">Evercold checklist</a></li></ul>
     </nav>
-    <p>Plugin data comes from Dalamud's official plugin list and a curated set of third-party repositories, last refreshed 2026-12-30. Plugins on Dalamud's banned list are left out. Third-party plugins are marked with a badge and have not been reviewed by Dalamud's team.</p>
+    <p>Plugin data comes from Dalamud's official plugin list and a curated set of third-party repositories, last refreshed 2026-12-31. Plugins on Dalamud's banned list are left out. Third-party plugins are marked with a badge and have not been reviewed by Dalamud's team.</p>
     <p>Plugins are third-party client tools. They are not made, supported or endorsed by Square Enix, and using them is at your own risk. Anything that automates gameplay can break the game's Terms of Service.</p>
     <p>Source on <a href="https://github.com/malobear/xivkit" target="_blank" rel="noopener noreferrer">GitHub</a>. See the <a href="/">main list</a> for the rest of the tools I use.</p>
     <p class="legal">FINAL FANTASY XIV is a registered trademark of Square Enix Holdings Co., Ltd. This is an unofficial, fan-made directory, not affiliated with or endorsed by Square Enix.</p>

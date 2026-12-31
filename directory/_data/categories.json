@@ -45,7 +45,7 @@
     "slug": "ui",
     "name": "UI and HUD",
     "blurb": "Replacements and tweaks for the HUD, hotbars, bars, windows, nameplates, tooltips and menus.",
-    "count": 82
+    "count": 81
   },
   {
     "slug": "chat-social",
@@ -63,18 +63,18 @@
     "slug": "graphics",
     "name": "Graphics and performance",
     "blurb": "Frame rate, resolution, shadow and render settings, crash and input fixes, and other tweaks to the game client itself.",
-    "count": 33
+    "count": 32
   },
   {
     "slug": "quality-of-life",
     "name": "Quality of life",
     "blurb": "Small helpers that remove friction: tweaks, reminders, collection trackers, notifications and shortcuts.",
-    "count": 135
+    "count": 136
   },
   {
     "slug": "other",
     "name": "Other",
     "blurb": "Everything that does not fit a bigger bucket: odd, useful and one-of-a-kind plugins.",
-    "count": 62
+    "count": 63
   }
 ]
