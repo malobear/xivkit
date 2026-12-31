@@ -79,3 +79,24 @@ export function buildAuthors(plugins) {
   }
   return { authors, pluginAuthors };
 }
+
+// Help and donation links for an author page, gathered from their plugins (18+ ones aside).
+// Donations: accounts under the author's own name or GitHub account, or any found on a plugin that
+// is theirs alone. Discord: servers named by at least two of the plugins that are theirs alone.
+export function authorLinks(author, plugins, links) {
+  const mine = plugins.filter((p) => author.plugins.includes(p.slug) && !p.adult && links[p.slug]);
+  const donate = new Map(), servers = new Map();
+  for (const p of mine) {
+    const solo = splitAuthors(p.author).length === 1;
+    for (const d of links[p.slug].donate || []) {
+      const named = [author.key, squash(author.github || "")].includes(squash(d.handle));
+      if (solo || named) donate.set(d.url.toLowerCase(), d);
+    }
+    const s = links[p.slug].discord;
+    if (s && solo) servers.set(s.name || s.url, { ...s, uses: (servers.get(s.name || s.url)?.uses || 0) + 1 });
+  }
+  return {
+    donate: [...donate.values()],
+    discord: [...servers.values()].filter((s) => s.uses > 1).sort((a, b) => b.uses - a.uses).slice(0, 2),
+  };
+}

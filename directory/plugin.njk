@@ -15,6 +15,7 @@ eleventyComputed:
 ---
 {% from "card.njk" import card, srcBadge %}
 {% from "icons.njk" import icon %}
+{% from "links.njk" import donateList %}
 {% set repo = repos | repoFor(plugin) %}
 <nav class="crumbs" aria-label="Breadcrumb">
   <a href="/plugins/">Plugin directory</a> <span aria-hidden="true">/</span>
@@ -72,7 +73,7 @@ eleventyComputed:
       <h2 id="install-h">{{ icon("alert") }}Can you install it?</h2>
       <p class="warn">{% if plugin.status == "outdated" %}Not right now. {{ plugin.name }} was last built for Dalamud API {{ plugin.apiLevel }}, and current Dalamud is API {{ meta.api }}, so the installer lists it as outdated and won't install it until the author releases an update.{% else %}Not right now. {{ plugin.name }} was last built for Dalamud API {{ plugin.apiLevel }}, and current Dalamud is API {{ meta.api }}, so the installer doesn't list it at all. It will come back if the author updates it.{% endif %}{% set alt = plugins | similar(plugin) %}{% if alt.length %} In the meantime, the similar plugins below do work.{% endif %}</p>
       {% endif %}
-    </section>{% set guide = usage[plugin.slug] %}{% set help = pluginHelp[plugin.slug] %}{% if guide %}
+    </section>{% set links = pluginLinks[plugin.slug] if not plugin.adult else null %}{% set guide = usage[plugin.slug] %}{% set help = pluginHelp[plugin.slug] %}{% if guide %}
 
     <section class="usage" aria-labelledby="usage-h">
       <h2 id="usage-h">{{ icon("terminal") }}{{ "Commands and tips" if (guide.tips.length or guide.extras.length) else "Commands" }}</h2>
@@ -103,6 +104,24 @@ eleventyComputed:
         <figcaption>The chat commands {{ plugin.name }} registers, with the help text Dalamud shows for each, read from the released plugin (version {{ pluginCommands[plugin.slug].version }}). Some plugins have more commands or options than they list here.</figcaption>
       </figure>
     </section>{% endif %}{% endif %}
+
+    {% if links.discord or links.issues or links.donate %}
+    <div class="link-cols">
+      {% if links.discord or links.issues %}<section aria-labelledby="help-h">
+        <h2 id="help-h">{{ icon("chat") }}Get help</h2>
+        <p class="sub">Something not working? {% if links.discord.from %}The Discord is one the author links to elsewhere, so it may cover more than this plugin.{% else %}These are the places {{ plugin.name }}'s own GitHub page points to.{% endif %}</p>
+        <ul class="links">
+          {% if links.discord %}<li><a href="{{ links.discord.url }}" target="_blank" rel="noopener noreferrer">Discord{% if links.discord.name %} <span>{{ links.discord.name }}</span>{% endif %}</a></li>{% endif %}
+          {% if links.issues %}<li><a href="{{ links.issues }}" target="_blank" rel="noopener noreferrer">GitHub issues <span>Known bugs and reports</span></a></li>{% endif %}
+        </ul>
+      </section>{% endif %}
+      {% if links.donate %}<section aria-labelledby="support-h">
+        <h2 id="support-h">{{ icon("heart") }}Support the author</h2>
+        <p class="sub">Plugins are free, and most are made in someone's spare time. These links come from {{ plugin.name }}'s GitHub page. The money goes to the author, not to XIVKit.</p>
+        {{ donateList(links.donate) }}
+      </section>{% endif %}
+    </div>
+    {% endif %}
 
     <section aria-labelledby="details-h">
       <h2 id="details-h">{{ icon("list") }}Details</h2>

@@ -13,6 +13,7 @@ eleventyComputed:
 ---
 {% from "card.njk" import card %}
 {% from "icons.njk" import icon %}
+{% from "links.njk" import donateList %}
 {% set ps = plugins | bySlugs(author.plugins) %}
 <nav class="crumbs" aria-label="Breadcrumb">
   <a href="/plugins/">Plugin directory</a> <span aria-hidden="true">/</span>
@@ -40,3 +41,22 @@ eleventyComputed:
     {% for p in ps %}{{ card(p, categories) }}{% endfor %}
   </ul>
 </section>
+{% set links = author | authorLinks(plugins) %}
+{% if links.discord.length or links.donate.length %}
+<div class="link-cols">
+{% if links.discord.length %}
+<section aria-labelledby="help-h">
+  <h2 id="help-h">{{ icon("chat") }}Get help</h2>
+  <p class="sub">The Discord {{ "servers" if links.discord.length > 1 else "server" }} linked from {{ author.name }}'s own pages.</p>
+  <ul class="links">{% for s in links.discord %}<li><a href="{{ s.url }}" target="_blank" rel="noopener noreferrer">Discord{% if s.name %} <span>{{ s.name }}</span>{% endif %}</a></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% if links.donate.length %}
+<section aria-labelledby="support-h">
+  <h2 id="support-h">{{ icon("heart") }}Support {{ author.name }}</h2>
+  <p class="sub">These links come from the plugins' GitHub pages. The money goes to the author, not to XIVKit.</p>
+  {{ donateList(links.donate) }}
+</section>
+{% endif %}
+</div>
+{% endif %}

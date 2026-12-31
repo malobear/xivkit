@@ -1,0 +1,5 @@
+{#- Donation buttons, shared by plugin and author pages. The account name is shown so it's clear
+    who the money goes to; Ko-fi's own page ids (like V7V7IK9UU) say nothing, so they're left off. -#}
+{% macro donateList(donate) -%}
+<ul class="links">{% for d in donate %}<li><a href="{{ d.url }}" target="_blank" rel="noopener noreferrer">{{ d.site }}{% if not (d.handle | isPageId) %} <span>{{ d.handle }}</span>{% endif %}</a></li>{% endfor %}</ul>
+{%- endmacro %}

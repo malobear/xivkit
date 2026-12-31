@@ -237,7 +237,15 @@ and its help text to `directory/content/plugin-commands.json`. It only downloads
 its version changes. Plugins that register commands another way (attributes, resource files) come
 out empty. Fix, hide or add commands in `directory/content/commands-overrides.json` (for example a command whose help is translated at run time, copied from the plugin's source).
 
-A plugin with an entry also gets "commands and guide" in its title and the entry's `description` as
+Plugin pages also link to help and donations. `scripts/plugins-links.mjs` (`pnpm plugins:links`, part
+of `pnpm plugins`) reads each plugin's GitHub README and `FUNDING.yml` and writes
+`directory/content/plugin-links.json`: its Discord (dead invites are dropped; if the README has none, the owner's GitHub profile is checked, then `ownerDiscords` in the overrides file), its issue tracker, and
+donation links. A donation link only shows when the account name matches the plugin's author or repo
+owner, because forks often keep the original author's. The rest are printed as "unmatched". Confirm
+one, fix a link, or remove an author's links in `directory/content/links-overrides.json`. 18+ pages
+never show these links.
+
+A plugin with an entry in `usage.json` also gets "commands and guide" in its title and the entry's `description` as
 its meta description. When an update changes the help text the script says so; check the extras
 still hold. If a rule stops matching, it keeps the last good text and warns.
 

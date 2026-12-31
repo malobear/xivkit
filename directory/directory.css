@@ -206,3 +206,13 @@ html:has(.viewer[open]){overflow:hidden}
 .age-gate-actions button{font:600 15px var(--font-sans);padding:10px 16px;border-radius:10px;cursor:pointer;border:1px solid var(--border-strong);background:var(--raised);color:var(--text)}
 .age-gate-actions .age-gate-yes{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .age-gate-noscript{max-width:1040px;margin:24px auto;padding:0 20px}
+
+/* Get help and Support the author: side by side, stacked on narrow screens */
+.link-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 32px}
+.links{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px 8px;min-height:44px;padding:8px 14px;background:var(--card);border:1px solid var(--border-strong);border-radius:8px;color:var(--text);font-size:15px;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+.links span{font-weight:400;color:var(--muted)}
+.link-cols h2{margin-top:28px}
+.link-cols h2{display:flex;align-items:center;gap:10px}
+.link-cols h2 .ico{width:22px;height:22px;color:var(--accent)}

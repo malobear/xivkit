@@ -2,7 +2,7 @@
 // Nothing else on the site goes through Eleventy. Run with `pnpm plugins:build`.
 import { readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
-import { buildAuthors } from "./directory/authors.mjs";
+import { authorLinks, buildAuthors } from "./directory/authors.mjs";
 
 export default function (eleventyConfig) {
   // Hand-written command guides, keyed by plugin slug (directory/content/usage.json). Kept out of
@@ -24,6 +24,10 @@ export default function (eleventyConfig) {
   const { authors, pluginAuthors } = buildAuthors(readJson("./directory/_data/plugins.json", []));
   eleventyConfig.addGlobalData("authors", () => authors);
   eleventyConfig.addGlobalData("pluginAuthors", () => pluginAuthors);
+  // Discord, GitHub issues and donation links (scripts/plugins-links.mjs).
+  const links = readJson("./directory/content/plugin-links.json", {}).plugins || {};
+  eleventyConfig.addGlobalData("pluginLinks", () => links);
+  eleventyConfig.addFilter("authorLinks", (author, plugins) => authorLinks(author, plugins, links));
   eleventyConfig.addFilter("bySlugs", (list, slugs) => slugs.map((s) => list.find((p) => p.slug === s)).filter(Boolean));
   eleventyConfig.addFilter("slice2", (list, n) => list.slice(0, n));
   eleventyConfig.addFilter("commandText", (slug) => {
@@ -125,6 +129,7 @@ export default function (eleventyConfig) {
       item: path === null ? `${site.origin}/` : `${site.origin}${site.base}${path}`,
     })),
   }).replace(/</g, "\\u003c"));
+  eleventyConfig.addFilter("isPageId", (handle) => /^(?=.*\d)[A-Z0-9]{8,10}$/.test(handle));
   eleventyConfig.addFilter("host", (url) => {
     try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; }
   });

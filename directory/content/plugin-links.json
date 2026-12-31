@@ -1,0 +1,6314 @@
+{
+ "plugins": {
+  "abilityants": {
+   "discord": {
+    "url": "https://discord.gg/delvui",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Zeffuro/AbilityAntsPlugin/issues"
+  },
+  "accountant": {
+   "issues": "https://github.com/Ottermandias/Accountant/issues"
+  },
+  "acquisitiondate": {
+   "issues": "https://github.com/Glyceri/AcquisitionDate/issues"
+  },
+  "acrylicxiv": {
+   "issues": "https://github.com/MapleRecall/AcrylicXIV/issues"
+  },
+  "actioneffectrange": {
+   "discord": {
+    "url": "https://discord.gg/5gesjDfDBr",
+    "name": "Echotools your home for immersive FFXIV gameplay",
+    "from": "author"
+   },
+   "issues": "https://github.com/RenNagasaki/FFXIVActionEffectRange/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "RenNagasaki",
+     "url": "https://ko-fi.com/RenNagasaki"
+    }
+   ]
+  },
+  "actiontimeline": {
+   "issues": "https://github.com/Tischel/ActionTimeline/issues"
+  },
+  "actiontimelinereborn": {
+   "discord": {
+    "url": "https://discord.gg/p54TZMPnC9",
+    "name": "Combat Reborn"
+   },
+   "issues": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/issues"
+  },
+  "activevenuefinder": {
+   "issues": "https://github.com/NeoGriever/ActiveVenueFinder/issues"
+  },
+  "adaptivehud": {
+   "issues": "https://github.com/Helios747/AdaptiveHudPlugin/issues"
+  },
+  "adventurerinneed": {
+   "discord": {
+    "url": "https://discord.gg/bnZjRFSKM8",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Caraxi/AdventurerInNeed/issues"
+  },
+  "aether48": {
+   "issues": "https://github.com/rail2025/Aether48/issues"
+  },
+  "aetherbags": {
+   "discord": {
+    "url": "https://discord.gg/delvui",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Zeffuro/AetherBags/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "zeffuro",
+     "url": "https://ko-fi.com/zeffuro"
+    }
+   ]
+  },
+  "aetherblackbox": {
+   "issues": "https://github.com/rail2025/AetherBlackbox/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "rail2025",
+     "url": "https://ko-fi.com/rail2025"
+    }
+   ]
+  },
+  "aetherbomber": {
+   "issues": "https://github.com/rail2025/AetherBomber/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "rail2025",
+     "url": "https://ko-fi.com/rail2025"
+    }
+   ]
+  },
+  "aetherbreaker": {
+   "issues": "https://github.com/rail2025/AetherBreaker/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "rail2025",
+     "url": "https://ko-fi.com/rail2025"
+    }
+   ]
+  },
+  "aethercompass": {
+   "issues": "https://github.com/Cytraen/AetherCompass/issues"
+  },
+  "aetherdraw": {
+   "issues": "https://github.com/rail2025/AetherDraw/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "rail2025",
+     "url": "https://ko-fi.com/rail2025"
+    }
+   ]
+  },
+  "aethergon": {
+   "issues": "https://github.com/rail2025/AetherGon/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "rail2025",
+     "url": "https://ko-fi.com/rail2025"
+    }
+   ]
+  },
+  "aethergotchi": {
+   "issues": "https://github.com/NeoGriever/AetherGotchi/issues"
+  },
+  "aetherialarena": {
+   "issues": "https://github.com/rail2025/AetherialArena/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "rail2025",
+     "url": "https://ko-fi.com/rail2025"
+    }
+   ]
+  },
+  "aethericflow": {
+   "discord": {
+    "url": "https://discord.gg/vM6ff4h5Ym",
+    "name": "OOF Games"
+   },
+   "issues": "https://github.com/OOFGamesss/AethericFlow/issues"
+  },
+  "aetherloveplugin": {
+   "issues": "https://github.com/FFXIV-Aetherlove/Aetherlove/issues"
+  },
+  "aetherment": {
+   "issues": "https://github.com/Sevii77/aetherment/issues",
+   "donate": [
+    {
+     "site": "Buy Me a Coffee",
+     "handle": "sevii77",
+     "url": "https://buymeacoffee.com/sevii77"
+    }
+   ]
+  },
+  "allaganitemsearch": {
+   "issues": "https://github.com/Critical-Impact/AllaganItemSearch/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "critical_impact",
+     "url": "https://ko-fi.com/critical_impact"
+    }
+   ]
+  },
+  "allaganmarket": {
+   "issues": "https://github.com/Critical-Impact/AllaganMarket/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "critical_impact",
+     "url": "https://ko-fi.com/critical_impact"
+    }
+   ]
+  },
+  "altoholic": {
+   "issues": "https://github.com/Sohtoren/Altoholic/issues"
+  },
+  "anomech": {
+   "issues": "https://github.com/anomek/AnoMech/issues"
+  },
+  "antiafkkick-dalamud": {
+   "discord": {
+    "url": "https://discord.gg/BeeRFKDJD3",
+    "name": "NightmareXIV - FFXIV plugins"
+   },
+   "issues": "https://github.com/NightmareXIV/AntiAfkKick/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "nightmarexiv",
+     "url": "https://ko-fi.com/nightmarexiv"
+    }
+   ]
+  },
+  "aquestreborn": {
+   "discord": {
+    "url": "https://discord.gg/rtGXwMn7pX",
+    "name": "XIV Sound And Texture Resource"
+   },
+   "issues": "https://github.com/Sebane1/AQuestReborn/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "sebastina",
+     "url": "https://ko-fi.com/sebastina"
+    }
+   ]
+  },
+  "archipelagoxiv": {
+   "issues": "https://github.com/silasary/apxiv/issues"
+  },
+  "arcontrol": {
+   "issues": "https://github.com/zbee/ARC/issues"
+  },
+  "ardiscard": {
+   "issues": "https://github.com/VeraNala/ARDiscard/issues"
+  },
+  "arealmrecorded": {
+   "issues": "https://github.com/UnknownX7/ARealmRecorded/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "unknownx7",
+     "url": "https://ko-fi.com/unknownx7"
+    }
+   ]
+  },
+  "arealmreorganized": {
+   "issues": "https://github.com/Nepharyas/a_realm_reorganized/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "nepharyas",
+     "url": "https://ko-fi.com/nepharyas"
+    }
+   ]
+  },
+  "arealmrepopulated": {
+   "issues": "https://github.com/NetStyx/ARealmRepopulated/issues"
+  },
+  "artisan": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/PunishXIV/Artisan/issues"
+  },
+  "ascianmusicplayer": {
+   "issues": "https://github.com/GayPotatoEmma/Ascian-Music-Player/issues"
+  },
+  "audiblecharacterstatus": {
+   "issues": "https://github.com/Arrenton/AudibleCharacterStatus/issues"
+  },
+  "autoduty": {
+   "discord": {
+    "url": "https://discord.gg/punishxiv",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/erdelf/AutoDuty/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "erdelf",
+     "url": "https://ko-fi.com/erdelf"
+    }
+   ]
+  },
+  "autohook": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/PunishXIV/AutoHook/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "initialdet",
+     "url": "https://ko-fi.com/initialdet"
+    }
+   ]
+  },
+  "autologin": {
+   "issues": "https://github.com/Aida-Enna/XIVPlugins/issues"
+  },
+  "automaton": {
+   "discord": {
+    "url": "https://discord.gg/punishxiv",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/Jaksuhn/ffxiv-bundleoftweaks/issues"
+  },
+  "autopillion": {
+   "issues": "https://github.com/Aida-Enna/XIVPlugins/issues"
+  },
+  "autoretainer": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/PunishXIV/AutoRetainer/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "nightmarexiv",
+     "url": "https://ko-fi.com/nightmarexiv"
+    }
+   ]
+  },
+  "autosweep": {
+   "discord": {
+    "url": "https://discord.gg/9rduk8aDek",
+    "name": "zhu.server"
+   },
+   "issues": "https://github.com/zhudotexe/FFXIV_PaissaHouse/issues"
+  },
+  "autotravel": {
+   "issues": "https://github.com/Anomek/AutoTravel/issues"
+  },
+  "avantgarde": {
+   "discord": {
+    "url": "https://discord.gg/3NMcUV5",
+    "name": "XIVLauncher & Dalamud"
+   },
+   "issues": "https://github.com/NeNeppie/AvantGarde/issues"
+  },
+  "avarice": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/PunishXIV/Avarice/issues"
+  },
+  "balambgarden": {
+   "issues": "https://github.com/DriftlessDigits/BalambGarden/issues"
+  },
+  "bardicmemory": {
+   "discord": {
+    "url": "https://discord.gg/vM6ff4h5Ym",
+    "name": "OOF Games"
+   },
+   "issues": "https://github.com/OOFGamesss/BardicMemory/issues"
+  },
+  "barkeep": {
+   "issues": "https://github.com/malobear/Barkeep/issues"
+  },
+  "bartender": {
+   "issues": "https://github.com/Muniilu/Bartender/issues"
+  },
+  "batterygauge": {
+   "issues": "https://github.com/KazWolfe/XIVBatteryGauge/issues"
+  },
+  "battlelog": {
+   "issues": "https://github.com/KangasZ/BattleLog/issues"
+  },
+  "battlevest": {
+   "discord": {
+    "url": "https://discord.gg/BeeRFKDJD3",
+    "name": "NightmareXIV - FFXIV plugins"
+   },
+   "issues": "https://github.com/NightmareXIV/Battlevest/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "nightmarexiv",
+     "url": "https://ko-fi.com/nightmarexiv"
+    }
+   ]
+  },
+  "bdthplugin": {
+   "discord": {
+    "url": "https://discord.gg/H4sSAyb25r",
+    "name": "The Crystalline Means"
+   },
+   "issues": "https://github.com/LeonBlade/BDTHPlugin/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "LeonBlade",
+     "url": "https://ko-fi.com/LeonBlade"
+    },
+    {
+     "site": "Patreon",
+     "handle": "LeonBlade",
+     "url": "https://www.patreon.com/LeonBlade"
+    }
+   ]
+  },
+  "beastiebuddy": {
+   "issues": "https://github.com/rail2025/BeastieBuddy/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "rail2025",
+     "url": "https://ko-fi.com/rail2025"
+    }
+   ]
+  },
+  "betterdeaths": {
+   "issues": "https://github.com/Nainaiowo/better-deaths/issues"
+  },
+  "betterdiscordrichpresence": {
+   "issues": "https://github.com/RayaSerahill/BetterDiscordRichpresence/issues"
+  },
+  "betterfatelist": {
+   "issues": "https://github.com/VariableVixen/BetterFateList/issues"
+  },
+  "betterfriendlist": {
+   "issues": "https://github.com/devckuw/BetterFriendList/issues"
+  },
+  "betterinblue": {
+   "discord": {
+    "url": "https://discord.gg/blueacademy",
+    "name": "Blue? Beast? Limited? Academy"
+   },
+   "issues": "https://github.com/harbingerftw/BetterInBlue/issues"
+  },
+  "bettermountroulette": {
+   "issues": "https://github.com/CMDRNuffin/BetterMountRoulette/issues"
+  },
+  "betterpartyfinder": {
+   "issues": "https://github.com/Infiziert90/BetterPartyFinder/issues"
+  },
+  "betterplaytime": {
+   "issues": "https://github.com/caitlyn-gg/BetterPlaytime/issues"
+  },
+  "bettershadows": {
+   "issues": "https://github.com/Drahsid/BetterShadows/issues"
+  },
+  "bettertargetingsystem": {
+   "issues": "https://github.com/MKhayle/BetterTargetingSystem/issues"
+  },
+  "bigmac": {
+   "issues": "https://github.com/Eauldane/BigMac/issues"
+  },
+  "bignaelquotes": {
+   "issues": "https://github.com/hunter2actual/BigNaelQuotes/issues"
+  },
+  "bigplayerdebuffs": {
+   "issues": "https://github.com/rgd87/BigPlayerDebuffs/issues"
+  },
+  "bilingualtooltips": {
+   "issues": "https://github.com/Elypha/BilingualTooltips/issues"
+  },
+  "bisbuddy": {
+   "issues": "https://github.com/RajahOmen/BisBuddy/issues"
+  },
+  "blackjackbuttler": {
+   "discord": {
+    "url": "https://discord.gg/HBh4nSbuJp",
+    "name": "BlackJack Buttler DEV"
+   },
+   "issues": "https://github.com/NeoGriever/BlackJackButtler/issues"
+  },
+  "blackjackplugin": {
+   "issues": "https://github.com/clepix21/BlackjackPlugin/issues"
+  },
+  "bluemagehelper": {
+   "issues": "https://github.com/harbingerftw/BlueMageHelper/issues"
+  },
+  "bocchi": {
+   "issues": "https://github.com/OhKannaDuh/BOCCHI/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "kagekazu",
+     "url": "https://ko-fi.com/kagekazu"
+    }
+   ]
+  },
+  "bossmod": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/awgil/ffxiv_bossmod/issues"
+  },
+  "bossmodreborn": {
+   "discord": {
+    "url": "https://discord.gg/p54TZMPnC9",
+    "name": "Combat Reborn"
+   },
+   "issues": "https://github.com/FFXIV-CombatReborn/BossmodReborn/issues"
+  },
+  "brio": {
+   "discord": {
+    "url": "https://discord.gg/GCb4srgEaH",
+    "name": "World of Etheirys"
+   },
+   "issues": "https://github.com/Etheirys/Brio/issues"
+  },
+  "browsingway": {
+   "issues": "https://github.com/Styr1x/Browsingway/issues"
+  },
+  "buildingway": {
+   "issues": "https://github.com/Abyeon/Buildingway/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "abyeon",
+     "url": "https://ko-fi.com/abyeon"
+    }
+   ]
+  },
+  "burnout": {
+   "issues": "https://github.com/NeoGriever/Burnout/issues"
+  },
+  "burnttoast": {
+   "issues": "https://github.com/Xpahtalo/BurntToast/issues"
+  },
+  "cameraloader": {
+   "issues": "https://github.com/NeNeppie/LightsCameraAction/issues"
+  },
+  "cammy": {
+   "issues": "https://github.com/UnknownX7/Cammy/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "unknownx7",
+     "url": "https://ko-fi.com/unknownx7"
+    }
+   ]
+  },
+  "cashflow": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/CashFlow/issues"
+  },
+  "cattweaks": {
+   "issues": "https://github.com/BoxuChan/CatTweaks/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "boxu_chan",
+     "url": "https://ko-fi.com/boxu_chan"
+    }
+   ]
+  },
+  "ccanonymizer": {
+   "issues": "https://github.com/spide-r/CCAnonymizer/issues"
+  },
+  "chaperone": {
+   "discord": {
+    "url": "https://discord.gg/bvsj3ZDWpF",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/Chaperone/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "characterpanelrefined": {
+   "issues": "https://github.com/Kouzukii/ffxiv-characterstatus-refined/issues"
+  },
+  "chatalerts": {
+   "issues": "https://github.com/Ottermandias/ChatAlerts/issues"
+  },
+  "chatanywhere": {
+   "issues": "https://github.com/twelvehouse/ChatAnywhere/issues"
+  },
+  "chatbubbles": {
+   "issues": "https://github.com/Haplo064/ChatBubbles/issues"
+  },
+  "chatcontext": {
+   "issues": "https://github.com/anya-hichu/ChatContext/issues"
+  },
+  "chatdeathroll": {
+   "issues": "https://github.com/anya-hichu/ChatDeathRoll/issues"
+  },
+  "chatemotecolor": {
+   "issues": "https://github.com/chrisk699/ffxiv-chatemotecolor-plugin/issues"
+  },
+  "chatproximity": {
+   "issues": "https://github.com/iv230/chat-proximity/issues"
+  },
+  "chatter": {
+   "issues": "https://github.com/jlkeesey/Chatter/issues"
+  },
+  "chatterbox": {
+   "discord": {
+    "url": "https://discord.gg/bvsj3ZDWpF",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/Chatterbox/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "chattershade": {
+   "issues": "https://github.com/ScareCrowLegion/ChatterShade/issues"
+  },
+  "chattranslated": {
+   "issues": "https://github.com/kelvin124124/ChatTranslated/issues"
+  },
+  "chattwo": {
+   "issues": "https://github.com/Infiziert90/ChatTwo/issues"
+  },
+  "chattyper": {
+   "issues": "https://github.com/reiichi001/dalamud-chattyper/issues"
+  },
+  "chestdiff": {
+   "issues": "https://github.com/YuuNoce/ChestDiff/issues"
+  },
+  "chibi-omega": {
+   "issues": "https://github.com/paissaheavyindustries/Chibi-Omega/issues"
+  },
+  "chibichaos": {
+   "issues": "https://github.com/Nainaiowo/chibi-chaos/issues"
+  },
+  "chilledleves": {
+   "issues": "https://github.com/LeontopodiumNivale14/ChilledLeves/issues"
+  },
+  "chillframes": {
+   "issues": "https://github.com/MidoriKami/ChillFrames/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "MidoriKami",
+     "url": "https://ko-fi.com/MidoriKami"
+    }
+   ]
+  },
+  "chocoboracinggamba": {
+   "discord": {
+    "url": "https://discord.gg/vM6ff4h5Ym",
+    "name": "OOF Games"
+   },
+   "issues": "https://github.com/OOFGamesss/ChocoboRacing/issues"
+  },
+  "chroma": {
+   "issues": "https://github.com/Akechi-kun/Chroma/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "akechikun",
+     "url": "https://ko-fi.com/akechikun"
+    }
+   ]
+  },
+  "chronofoil-plugin": {
+   "issues": "https://github.com/ProjectChronofoil/Chronofoil.Plugin/issues"
+  },
+  "cl-showpos": {
+   "issues": "https://github.com/NotNite/cl_showpos/issues"
+  },
+  "coinpouch": {
+   "issues": "https://github.com/Aelexe/coin-pouch/issues"
+  },
+  "collectablecalculator": {
+   "issues": "https://github.com/mabako/CollectableCalculator/issues"
+  },
+  "collections": {
+   "issues": "https://github.com/Seventhxiv/Collections/issues"
+  },
+  "collectorsanxiety": {
+   "issues": "https://github.com/foophoof/CollectorsAnxiety/issues"
+  },
+  "combatcursorcontainment": {
+   "issues": "https://github.com/Cytraen/CombatCursorContainment/issues"
+  },
+  "comfyloot": {
+   "issues": "https://github.com/j0giwa/ComfyLoot/issues"
+  },
+  "compass": {
+   "issues": "https://github.com/fitzchivalrik/compass/issues"
+  },
+  "conditionaltweaks": {
+   "issues": "https://github.com/lackyas/TTD-s-Conditional-Tweaks/issues"
+  },
+  "contactstracker": {
+   "issues": "https://github.com/DueDine/ContactsTracker/issues"
+  },
+  "copeseethemeld": {
+   "issues": "https://github.com/xanunderscore/CopeSeetheMeld/issues"
+  },
+  "craftimizer": {
+   "issues": "https://github.com/WorkingRobot/Craftimizer/issues"
+  },
+  "crossup": {
+   "issues": "https://github.com/ItsBexy/CrossUp/issues"
+  },
+  "crowdfix": {
+   "issues": "https://github.com/SheepGoMeh/CrowdFix/issues"
+  },
+  "crystalradio": {
+   "discord": {
+    "url": "https://discord.gg/holdshift",
+    "name": "XIVLauncher & Dalamud"
+   },
+   "issues": "https://github.com/Saevath/CrystalRadio/issues"
+  },
+  "culprit": {
+   "discord": {
+    "url": "https://discord.gg/ZAsNMsjfpV",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/Culprit/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "currencyspender": {
+   "issues": "https://github.com/Blackcatz1911/CurrencySpender/issues"
+  },
+  "currencywatchdog": {
+   "issues": "https://github.com/nebel/CurrencyWatchdog/issues"
+  },
+  "customizeplus": {
+   "discord": {
+    "url": "https://discord.gg/KvGJCCnG8t",
+    "name": "Aetherworks"
+   },
+   "issues": "https://github.com/Aether-Tools/CustomizePlus/issues"
+  },
+  "customloadingscreens": {
+   "issues": "https://github.com/Abyeon/CustomLoadingScreens/issues"
+  },
+  "cwlslastseentool": {
+   "issues": "https://github.com/radax864/CWLSLastSeenTool/issues"
+  },
+  "dacoblyn": {
+   "issues": "https://github.com/ikr4-m/xiv-coblyn/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "thatismunn",
+     "url": "https://ko-fi.com/thatismunn"
+    }
+   ]
+  },
+  "dailyduty": {
+   "issues": "https://github.com/MidoriKami/DailyDuty/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "MidoriKami",
+     "url": "https://ko-fi.com/MidoriKami"
+    }
+   ]
+  },
+  "dalamud-charactersync": {
+   "issues": "https://github.com/Xpahtalo/Dalamud.CharacterSync/issues"
+  },
+  "dalamud-discordbridge": {
+   "issues": "https://github.com/reiichi001/Dalamud.DiscordBridge/issues"
+  },
+  "dalamud-findanything": {
+   "issues": "https://github.com/goaaats/Dalamud.FindAnything/issues"
+  },
+  "dalamud-fullscreencutscenes": {
+   "discord": {
+    "url": "https://discord.gg/3NMcUV5",
+    "name": "XIVLauncher & Dalamud"
+   },
+   "issues": "https://github.com/MapleHinata/Dalamud.FullscreenCutscenes/issues"
+  },
+  "dalamud-loadingimage": {
+   "issues": "https://github.com/MapleHinata/Dalamud.LoadingImage/issues"
+  },
+  "dalamud-richpresence": {
+   "issues": "https://github.com/Bronya-Rand/Dalamud.RichPresence/issues"
+  },
+  "dalamud-tomestone": {
+   "issues": "https://github.com/TomestoneGG/Dalamud.Tomestone/issues"
+  },
+  "dalamudrepobrowser": {
+   "issues": "https://github.com/UnknownX7/DalamudRepoBrowser/issues"
+  },
+  "damageinfoplugin": {
+   "issues": "https://github.com/perchbirdd/DamageInfoPlugin/issues"
+  },
+  "dancy": {
+   "issues": "https://github.com/lnjanos/Dancy/issues"
+  },
+  "deathrecap": {
+   "issues": "https://github.com/Kouzukii/ffxiv-deathrecap/issues"
+  },
+  "deathroll": {
+   "issues": "https://github.com/caitlyn-gg/DeathRoll/issues"
+  },
+  "deepdungeondex": {
+   "issues": "https://github.com/wolfcomp/MonsterDex/issues"
+  },
+  "deepdungeontracker": {
+   "issues": "https://github.com/marconsou/deep-dungeon-tracker/issues"
+  },
+  "deliveroo": {
+   "issues": "https://github.com/VeraNala/Deliveroo/issues"
+  },
+  "delvcd": {
+   "discord": {
+    "url": "https://discord.gg/xzde5qQayh",
+    "name": "DelvUI"
+   },
+   "issues": "https://github.com/DelvUI/DelvCD/issues"
+  },
+  "delvui": {
+   "discord": {
+    "url": "https://discord.gg/xzde5qQayh",
+    "name": "DelvUI"
+   },
+   "issues": "https://github.com/delvui/delvui/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "DelvUI",
+     "url": "https://ko-fi.com/DelvUI"
+    }
+   ]
+  },
+  "deterministicpose": {
+   "issues": "https://github.com/anya-hichu/DeterministicPose/issues"
+  },
+  "devicechangefix": {
+   "issues": "https://github.com/MKhayle/DeviceChangeFix/issues"
+  },
+  "diademcalculator": {
+   "issues": "https://github.com/Infiziert90/DiademCalculator/issues"
+  },
+  "directional": {
+   "issues": "https://github.com/Infiziert90/Directional/issues"
+  },
+  "discordactivityhonorific": {
+   "issues": "https://github.com/anya-hichu/DiscordActivityHonorific/issues"
+  },
+  "discordbotffxiv": {
+   "issues": "https://github.com/devckuw/DiscordBotFFXIV/issues"
+  },
+  "discordchatwebhook": {
+   "discord": {
+    "url": "https://discord.gg/bvsj3ZDWpF",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/DiscordChatWebhook/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "dispeller": {
+   "issues": "https://github.com/Lovasz-Akos/DispellerPlugin/issues"
+  },
+  "displaceplugin": {
+   "discord": {
+    "url": "https://discord.gg/aMAVmaQAzY",
+    "name": "DisPlace"
+   },
+   "issues": "https://github.com/Drakansoul/DisPlace/issues"
+  },
+  "distance": {
+   "issues": "https://github.com/PunishedPineapple/Distance/issues"
+  },
+  "distantseas": {
+   "discord": {
+    "url": "https://discord.gg/fishcord",
+    "name": "Fisherman's Horizon"
+   },
+   "issues": "https://github.com/NotNite/DistantSeas/issues"
+  },
+  "dmumits": {
+   "issues": "https://github.com/Nainaiowo/dmu-mits/issues"
+  },
+  "dmup4debuffhelper": {
+   "issues": "https://github.com/Nainaiowo/dmu-p4-debuff-helper/issues"
+  },
+  "doorbell": {
+   "issues": "https://github.com/Aida-Enna/Doorbell/issues"
+  },
+  "dotposition": {
+   "issues": "https://github.com/dechamps-chen/DotPosition/issues"
+  },
+  "draganddroptexturing": {
+   "discord": {
+    "url": "https://discord.gg/rtGXwMn7pX",
+    "name": "XIV Sound And Texture Resource"
+   },
+   "issues": "https://github.com/Sebane1/DragAndDropTexturing/issues"
+  },
+  "dragoonmaycry": {
+   "issues": "https://github.com/Felscream/DragoonMayCry/issues"
+  },
+  "dropbox": {
+   "issues": "https://github.com/kawaii/Dropbox/issues"
+  },
+  "droplogger": {
+   "issues": "https://github.com/Valiice/LootTracker/issues"
+  },
+  "dummy": {
+   "issues": "https://github.com/sleepybnuuy/dummy/issues"
+  },
+  "dupefinder": {
+   "discord": {
+    "url": "https://discord.gg/ukdpD58a7H",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/DupeFinder/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "dutylootpreview": {
+   "issues": "https://github.com/grittyfrog/DutyLootPreview/issues"
+  },
+  "dutypusher": {
+   "issues": "https://github.com/DutyPusher/FFXIVDutyPusher/issues"
+  },
+  "dutyspeed": {
+   "issues": "https://github.com/EuphoricCrashOut/DutySpeed/issues"
+  },
+  "dutytracker": {
+   "issues": "https://github.com/Infiziert90/DutyTracker/issues"
+  },
+  "dynamicbridge": {
+   "issues": "https://github.com/Limiana/DynamicBridgeStandalone/issues"
+  },
+  "easychatlog": {
+   "issues": "https://github.com/ElyFura/easy-chatlog/issues"
+  },
+  "easyeyes": {
+   "issues": "https://github.com/0ceal0t/EasyEyes/issues"
+  },
+  "easytranslate-dalamudplugin": {
+   "issues": "https://github.com/Olaren15/ffxiv-easy-translate/issues"
+  },
+  "easyzoomreborn": {
+   "discord": {
+    "url": "https://discord.gg/p54TZMPnC9",
+    "name": "Combat Reborn"
+   },
+   "issues": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn/issues"
+  },
+  "echoglam-plugin": {
+   "issues": "https://github.com/jfraygit/EchoXIV/issues"
+  },
+  "echoglossian": {
+   "issues": "https://github.com/lokinmodar/Echoglossian/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "lokinmodar",
+     "url": "https://ko-fi.com/lokinmodar"
+    }
+   ]
+  },
+  "echokraut": {
+   "discord": {
+    "url": "https://discord.gg/5gesjDfDBr",
+    "name": "Echotools your home for immersive FFXIV gameplay"
+   },
+   "issues": "https://github.com/RenNagasaki/Echokraut/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "RenNagasaki",
+     "url": "https://ko-fi.com/RenNagasaki"
+    }
+   ]
+  },
+  "echomix-plugin": {
+   "issues": "https://github.com/jfraygit/EchoXIV/issues"
+  },
+  "echonav-plugin": {
+   "issues": "https://github.com/jfraygit/EchoXIV/issues"
+  },
+  "echorama": {
+   "discord": {
+    "url": "https://discord.gg/5gesjDfDBr",
+    "name": "Echotools your home for immersive FFXIV gameplay"
+   },
+   "issues": "https://github.com/RenNagasaki/Echorama/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "RenNagasaki",
+     "url": "https://ko-fi.com/RenNagasaki"
+    }
+   ]
+  },
+  "echoroleplay-plugin": {
+   "issues": "https://github.com/jfraygit/EchoXIV/issues"
+  },
+  "echosim-plugin": {
+   "issues": "https://github.com/jfraygit/EchoXIV/issues"
+  },
+  "echosync": {
+   "discord": {
+    "url": "https://discord.gg/5gesjDfDBr",
+    "name": "Echotools your home for immersive FFXIV gameplay"
+   },
+   "issues": "https://github.com/RenNagasaki/Echosync/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "RenNagasaki",
+     "url": "https://ko-fi.com/RenNagasaki"
+    }
+   ]
+  },
+  "echoxiv": {
+   "discord": {
+    "url": "https://discord.gg/B3qnvuhN9G",
+    "name": "EchoXIV"
+   },
+   "issues": "https://github.com/ssalazar217/EchoXIV/issues"
+  },
+  "eldenring": {
+   "issues": "https://github.com/reiichi001/EldenRingDalamud/issues"
+  },
+  "emotelog": {
+   "issues": "https://github.com/RokasKil/EmoteLog/issues"
+  },
+  "emotereactor": {
+   "discord": {
+    "url": "https://discord.gg/bvsj3ZDWpF",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/EmoteReactor/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "enemylistdebuffs": {
+   "issues": "https://github.com/Limiana/EnemyListDebuffs/issues"
+  },
+  "engagetimer": {
+   "issues": "https://github.com/xorus/EngageTimer/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "xorus",
+     "url": "https://ko-fi.com/xorus"
+    }
+   ]
+  },
+  "enmityhp": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/EnmityHp/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "NightmareXIV",
+     "url": "https://ko-fi.com/NightmareXIV"
+    }
+   ]
+  },
+  "entwine": {
+   "discord": {
+    "url": "https://discord.gg/aSdR25rjAg",
+    "name": "Entwine"
+   },
+   "issues": "https://github.com/Kyuwu/Entwine/issues"
+  },
+  "eurekahelper": {
+   "issues": "https://github.com/KangasZ/EurekaHelper/issues"
+  },
+  "eurekatrackerautopopper": {
+   "issues": "https://github.com/Infiziert90/EurekaTrackerAutoPopper/issues"
+  },
+  "eventy": {
+   "issues": "https://github.com/Infiziert90/Eventy/issues"
+  },
+  "expandedhotbars": {
+   "issues": "https://github.com/MidoriKami/ExpandedHotbars/issues"
+  },
+  "expandedsearchinfo": {
+   "issues": "https://github.com/caitlyn-gg/ExpandedSearchInfo/issues"
+  },
+  "explorersicebox": {
+   "issues": "https://github.com/LeontopodiumNivale14/Explorers-Icebox/issues"
+  },
+  "facade": {
+   "issues": "https://github.com/keifufu/Facade/issues"
+  },
+  "faderplugin": {
+   "issues": "https://github.com/Infiziert90/xivFaderPlugin/issues"
+  },
+  "fantasyplayer": {
+   "issues": "https://github.com/Critical-Impact/FantasyPlayer/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "critical_impact",
+     "url": "https://ko-fi.com/critical_impact"
+    }
+   ]
+  },
+  "fashionreport": {
+   "discord": {
+    "url": "https://discord.gg/CREQbkXYUv",
+    "name": "Scar Bot"
+   },
+   "issues": "https://github.com/TheRedheadedWitch/FashionReport/issues"
+  },
+  "fastwaymarksplugin": {
+   "issues": "https://github.com/SamuelSapp/FastWaymarksPlugin/issues"
+  },
+  "fatehelper": {
+   "issues": "https://github.com/teechep/FATEhelper/issues"
+  },
+  "fatelimit": {
+   "discord": {
+    "url": "https://discord.gg/9kjUjWDBkJ",
+    "name": "GitHixy"
+   },
+   "issues": "https://github.com/GitHixy/FateLimit/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "GitHixy",
+     "url": "https://www.patreon.com/GitHixy"
+    }
+   ]
+  },
+  "fauxhollowssolver": {
+   "issues": "https://github.com/Glorou/EzFauxHollows/issues"
+  },
+  "fcch": {
+   "issues": "https://github.com/Nexaii/FCCH/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "nexai",
+     "url": "https://ko-fi.com/nexai"
+    }
+   ]
+  },
+  "fcnamecolor": {
+   "issues": "https://github.com/WesselKuipers/FCNameColor/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "cfg",
+     "url": "https://ko-fi.com/cfg"
+    }
+   ]
+  },
+  "fctracker": {
+   "issues": "https://github.com/erdelf/ffxiv_FCTracker/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "erdelf",
+     "url": "https://ko-fi.com/erdelf"
+    }
+   ]
+  },
+  "fetetimer": {
+   "issues": "https://github.com/XivHub/FeteTimer/issues"
+  },
+  "fflogsviewer": {
+   "issues": "https://github.com/Aireil/FFLogsViewer/issues"
+  },
+  "ffxiv-venues-directory": {
+   "issues": "https://github.com/AEBus/FFXIV.Venues.Directory/issues"
+  },
+  "ffxiv2mqtt": {
+   "issues": "https://github.com/Xpahtalo/Ffxiv2Mqtt/issues"
+  },
+  "ffxivrpcalendarplugin": {
+   "issues": "https://github.com/erroch/FFXIVRPEventCalendarPlugin/issues"
+  },
+  "fidgetspinner": {
+   "issues": "https://github.com/sourpuh/ffxiv_fidgetspinner/issues"
+  },
+  "fishnotify": {
+   "issues": "https://github.com/VeraNala/FishNotify/issues"
+  },
+  "flashoncutscenedone": {
+   "issues": "https://github.com/sub07/FlashOnCutSceneDone/issues"
+  },
+  "flashontell": {
+   "issues": "https://github.com/reiichi001/Dalamud-FlashOnTellPlugin/issues"
+  },
+  "flytextfilter": {
+   "issues": "https://github.com/Aireil/FlyTextFilter/issues"
+  },
+  "fontchanger-dalamudplugin": {
+   "issues": "https://github.com/Soreepeong/FFXIV-FontChanger/issues"
+  },
+  "foodcheck": {
+   "issues": "https://github.com/Aida-Enna/FoodCheck/issues"
+  },
+  "foxyjumpscare": {
+   "issues": "https://github.com/Valiice/FoxyJumpscare/issues"
+  },
+  "fpsplugin": {
+   "discord": {
+    "url": "https://discord.gg/bnZjRFSKM8",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Caraxi/FPSPlugin/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "Caraxi",
+     "url": "https://ko-fi.com/Caraxi"
+    }
+   ]
+  },
+  "fractionality": {
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "unknownx7",
+     "url": "https://ko-fi.com/unknownx7"
+    }
+   ]
+  },
+  "gamba": {
+   "issues": "https://github.com/adian-acosta/Gamba/issues"
+  },
+  "gambawhere": {
+   "discord": {
+    "url": "https://discord.gg/vM6ff4h5Ym",
+    "name": "OOF Games"
+   },
+   "issues": "https://github.com/OOFGamesss/GambaWhere/issues"
+  },
+  "gaolbreak": {
+   "issues": "https://github.com/sourpuh/ffxiv_gaolbreak/issues"
+  },
+  "gardener": {
+   "issues": "https://github.com/XivHub/Gardener/issues"
+  },
+  "gardenminimal": {
+   "issues": "https://github.com/YasWorks/GardenMinimal/issues"
+  },
+  "gardenpilot": {
+   "issues": "https://github.com/danil-mokoena/GardenPilot/issues"
+  },
+  "gatherbuddy": {
+   "issues": "https://github.com/Ottermandias/GatherBuddy/issues"
+  },
+  "gatherbuddyreborn": {
+   "discord": {
+    "url": "https://discord.gg/p54TZMPnC9",
+    "name": "Combat Reborn"
+   },
+   "issues": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/issues"
+  },
+  "gatherchill": {
+   "issues": "https://github.com/LeontopodiumNivale14/Gather-Chill/issues"
+  },
+  "gatheringpathrenderer": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/PunishXIV/Questionable/issues",
+   "donate": [
+    {
+     "site": "GitHub Sponsors",
+     "handle": "alydevs",
+     "url": "https://github.com/sponsors/alydevs"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "alydev",
+     "url": "https://ko-fi.com/alydev"
+    }
+   ]
+  },
+  "gearsethelperplugin": {
+   "issues": "https://github.com/KhloeLeclair/GearsetHelperPlugin/issues"
+  },
+  "gearsetsort": {
+   "issues": "https://github.com/Ryan-RH/GearsetSort/issues"
+  },
+  "gentletouch": {
+   "issues": "https://github.com/fitzchivalrik/gentletouch/issues"
+  },
+  "glamaholic": {
+   "issues": "https://github.com/caitlyn-gg/Glamaholic/issues"
+  },
+  "glamourer": {
+   "issues": "https://github.com/Ottermandias/Glamourer/issues"
+  },
+  "glamourlink": {
+   "issues": "https://github.com/XivHub/GlamourLink/issues"
+  },
+  "glamourlog": {
+   "issues": "https://github.com/Jaksuhn/ffxiv_glamourlog/issues"
+  },
+  "glamourroulette": {
+   "issues": "https://github.com/sleeds2/glamourroulette/issues"
+  },
+  "glamourwishlist": {
+   "issues": "https://github.com/Imaginary-Narwhal/GlamourWishlist/issues"
+  },
+  "glamswapcommand": {
+   "issues": "https://github.com/Skyde789/GlamSwapCommandPlugin/issues"
+  },
+  "glance": {
+   "issues": "https://github.com/khamass/Glance/issues"
+  },
+  "globetrotter": {
+   "issues": "https://github.com/chirpxiv/Globetrotter/issues"
+  },
+  "gracegawker": {
+   "issues": "https://github.com/mashirochan/FFXIV-GraceGawker/issues"
+  },
+  "graphicsconfig": {
+   "issues": "https://github.com/Aida-Enna/GraphicsConfig/issues"
+  },
+  "gratis": {
+   "issues": "https://github.com/t3sco/Gratis/issues"
+  },
+  "greetygreeter": {
+   "issues": "https://github.com/NeoGriever/GreetyGreeter/issues"
+  },
+  "gubal": {
+   "issues": "https://github.com/juan-medina/Gubal/issues"
+  },
+  "handyhotbarhelper": {
+   "issues": "https://github.com/Cytraen/HandyHotbarHelper/issues"
+  },
+  "haseldebug": {
+   "issues": "https://github.com/Haselnussbomber/HaselDebug/issues"
+  },
+  "haseltweaks": {
+   "issues": "https://github.com/Haselnussbomber/HaselTweaks/issues"
+  },
+  "henchman": {
+   "issues": "https://github.com/Knightmore/Henchman/issues"
+  },
+  "highfpsphysicsplugin": {
+   "issues": "https://github.com/ItsLunaYup/xivlauncher_physics_plugin/issues"
+  },
+  "himbeertoniraidtool": {
+   "issues": "https://github.com/Koenari/HimbeertoniRaidTool/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "koenari",
+     "url": "https://ko-fi.com/koenari"
+    }
+   ]
+  },
+  "hitspark": {
+   "issues": "https://github.com/GitHixy/HitSpark/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "GitHixy",
+     "url": "https://www.patreon.com/GitHixy"
+    }
+   ]
+  },
+  "hoardfarm": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/Jukkales/HoardFarm/issues"
+  },
+  "honorific": {
+   "discord": {
+    "url": "https://discord.gg/bnZjRFSKM8",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Caraxi/Honorific/issues"
+  },
+  "housemate": {
+   "issues": "https://github.com/perchbirdd/Housemate/issues"
+  },
+  "housingcullfix": {
+   "issues": "https://github.com/Abyeon/HousingCullFix/issues"
+  },
+  "housingway": {
+   "issues": "https://github.com/Abyeon/Housingway/issues"
+  },
+  "hudlayouthelper": {
+   "issues": "https://github.com/Mary-Usagi/FFXIV-HUDLayoutHelper/issues"
+  },
+  "hudmanager": {
+   "issues": "https://github.com/zacharied/FFXIV-Plugin-HudManager/issues"
+  },
+  "hudunlimited": {
+   "issues": "https://github.com/MidoriKami/HUDUnlimited/issues"
+  },
+  "huntbuddy": {
+   "issues": "https://github.com/SheepGoMeh/HuntBuddy/issues"
+  },
+  "huntbuddyreborn": {
+   "discord": {
+    "url": "https://discord.gg/p54TZMPnC9",
+    "name": "Combat Reborn"
+   },
+   "issues": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "ltscombatreborn",
+     "url": "https://ko-fi.com/ltscombatreborn"
+    }
+   ]
+  },
+  "hunthelper": {
+   "issues": "https://github.com/img02/HuntHelper/issues"
+  },
+  "hunttrainassistant": {
+   "discord": {
+    "url": "https://discord.gg/BeeRFKDJD3",
+    "name": "NightmareXIV - FFXIV plugins"
+   },
+   "issues": "https://github.com/NightmareXIV/HuntTrainAssistant/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "nightmarexiv",
+     "url": "https://ko-fi.com/nightmarexiv"
+    }
+   ]
+  },
+  "hunty": {
+   "issues": "https://github.com/Infiziert90/Hunty/issues"
+  },
+  "hybridcamera": {
+   "issues": "https://github.com/Drahsid/HybridCamera/issues"
+  },
+  "hyperborea": {
+   "issues": "https://github.com/kawaii/Hyperborea/issues"
+  },
+  "iamready": {
+   "issues": "https://github.com/NeoGriever/IAmReady/issues"
+  },
+  "ice": {
+   "issues": "https://github.com/LeontopodiumNivale14/Ices-Cosmic-Exploration/issues"
+  },
+  "ihatecapslock": {
+   "issues": "https://github.com/GemPlugins/IHateCapsLock/issues"
+  },
+  "iinact": {
+   "discord": {
+    "url": "https://discord.gg/pcexJC8YPG",
+    "name": "IINACT"
+   },
+   "issues": "https://github.com/marzent/IINACT/issues"
+  },
+  "inputflow": {
+   "issues": "https://github.com/Aireil/InputFlow/issues"
+  },
+  "interjection": {
+   "issues": "https://github.com/sourpuh/ffxiv_interjection/issues"
+  },
+  "inventorycleaner": {
+   "issues": "https://github.com/XivHub/InventoryCleaner/issues"
+  },
+  "inventorysearchbar": {
+   "issues": "https://github.com/caitlyn-gg/InventorySearchBar/issues"
+  },
+  "inventorytools": {
+   "issues": "https://github.com/Critical-Impact/InventoryTools/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "critical_impact",
+     "url": "https://ko-fi.com/critical_impact"
+    }
+   ]
+  },
+  "itemicons": {
+   "issues": "https://github.com/WorkingRobot/ItemIcons/issues"
+  },
+  "itemsearchplugin": {
+   "discord": {
+    "url": "https://discord.gg/bnZjRFSKM8",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Caraxi/ItemSearchPlugin/issues"
+  },
+  "itemuse": {
+   "issues": "https://github.com/PunishedPineapple/ItemUse/issues"
+  },
+  "itemvendorlocation": {
+   "issues": "https://github.com/electr0sheep/ItemVendorLocation/issues"
+  },
+  "itsup": {
+   "issues": "https://github.com/juan-medina/ItsUp/issues"
+  },
+  "jobautoswitcher": {
+   "discord": {
+    "url": "https://discord.gg/ew5cWjupx6",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/JobAutoSwitcher/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "jobbars": {
+   "issues": "https://github.com/0ceal0t/JobBars/issues"
+  },
+  "jobmountroulette": {
+   "issues": "https://github.com/Beletre/JobMountRoulette/issues"
+  },
+  "jobrouletteplugin": {
+   "issues": "https://github.com/sleeds2/jobroulette/issues"
+  },
+  "jobtitles": {
+   "issues": "https://github.com/keifufu/JobTitles/issues"
+  },
+  "justbackup": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/JustBackup/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "NightmareXIV",
+     "url": "https://ko-fi.com/NightmareXIV"
+    }
+   ]
+  },
+  "kangastweaks": {
+   "issues": "https://github.com/KangasZ/KangasTweaks/issues"
+  },
+  "kapture": {
+   "issues": "https://github.com/MKhayle/Kapture/issues"
+  },
+  "karaoke": {
+   "issues": "https://github.com/RajahOmen/Karaoke/issues"
+  },
+  "keybindsplus": {
+   "issues": "https://github.com/Bronya-Rand/KeybindsPlus/issues"
+  },
+  "kingdomheartsplugin": {
+   "issues": "https://github.com/Arrenton/KingdomHeartsPlugin/issues"
+  },
+  "knightshopper": {
+   "issues": "https://github.com/Knightmore/Knightshopper/issues"
+  },
+  "ktisis": {
+   "discord": {
+    "url": "https://discord.gg/kUG3W8B8Ny",
+    "name": "Ktisis Tools"
+   },
+   "issues": "https://github.com/ktisis-tools/Ktisis/issues"
+  },
+  "lacisynchroni": {
+   "discord": {
+    "url": "https://discord.gg/qQQSz3jZnK",
+    "name": "Laci Synchroni"
+   },
+   "issues": "https://github.com/LaciSynchroni/client/issues"
+  },
+  "lapcatcounter": {
+   "issues": "https://github.com/PinkKittyCatte/LapCatCounter/issues"
+  },
+  "launchpadhotbars": {
+   "issues": "https://github.com/gnargle/LPHotbars/issues"
+  },
+  "lazygatherer": {
+   "issues": "https://github.com/Hiroa/LazyGatherer/issues"
+  },
+  "lazyloot": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/PunishXIV/LazyLoot/issues"
+  },
+  "ledger": {
+   "issues": "https://github.com/Eauldane/Ledger/issues"
+  },
+  "lemegeton": {
+   "discord": {
+    "url": "https://discord.gg/6f9MY55",
+    "name": "Paissa Heavy Industries"
+   },
+   "issues": "https://github.com/paissaheavyindustries/Lemegeton/issues"
+  },
+  "levehelper": {
+   "issues": "https://github.com/Haselnussbomber/LeveHelper/issues"
+  },
+  "lifestream": {
+   "discord": {
+    "url": "https://discord.gg/BeeRFKDJD3",
+    "name": "NightmareXIV - FFXIV plugins"
+   },
+   "issues": "https://github.com/NightmareXIV/Lifestream/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "nightmarexiv",
+     "url": "https://ko-fi.com/nightmarexiv"
+    }
+   ]
+  },
+  "lightwarden": {
+   "discord": {
+    "url": "https://discord.gg/BFNKgfMNM",
+    "name": "FFXIV Lightwarden"
+   },
+   "issues": "https://github.com/hbyunjoe/FFXIV-Lightwarden/issues"
+  },
+  "linkpearl": {
+   "issues": "https://github.com/NotNite/Linkpearl/issues"
+  },
+  "liteshade": {
+   "discord": {
+    "url": "https://discord.gg/delvui",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Zeffuro/LiteShade/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "zeffuro",
+     "url": "https://ko-fi.com/zeffuro"
+    }
+   ]
+  },
+  "lmeter": {
+   "issues": "https://github.com/lichie567/LMeter/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "lichie",
+     "url": "https://ko-fi.com/lichie"
+    }
+   ]
+  },
+  "logogramhelper": {
+   "issues": "https://github.com/apetih/LogogramHelper/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "apetih",
+     "url": "https://ko-fi.com/apetih"
+    }
+   ]
+  },
+  "looturesrewritten": {
+   "issues": "https://github.com/GayPotatoEmma/LooturesRewritten/issues"
+  },
+  "lootview": {
+   "discord": {
+    "url": "https://discord.gg/9kjUjWDBkJ",
+    "name": "GitHixy"
+   },
+   "issues": "https://github.com/GitHixy/LootView/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "GitHixy",
+     "url": "https://www.patreon.com/GitHixy"
+    }
+   ]
+  },
+  "macrochain": {
+   "discord": {
+    "url": "https://discord.gg/bnZjRFSKM8",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Caraxi/MacroChain/issues"
+  },
+  "macrochainredux": {
+   "issues": "https://github.com/Aida-Enna/XIVPlugins/issues"
+  },
+  "macromate": {
+   "issues": "https://github.com/grittyfrog/MacroMate/issues"
+  },
+  "macrorecorded": {
+   "issues": "https://github.com/danielbrenom/MacroRecorded/issues"
+  },
+  "magitekstratagem": {
+   "issues": "https://github.com/meoiswa/MagitekStratagem/issues"
+  },
+  "malmstone": {
+   "issues": "https://github.com/pinapelz/ffxiv-malmstone/issues"
+  },
+  "mapgiltracker": {
+   "issues": "https://github.com/Azure-Agst/MapGilTracker/issues",
+   "donate": [
+    {
+     "site": "GitHub Sponsors",
+     "handle": "Azure-Agst",
+     "url": "https://github.com/sponsors/Azure-Agst"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "azureagst",
+     "url": "https://ko-fi.com/azureagst"
+    }
+   ]
+  },
+  "maplinker": {
+   "issues": "https://github.com/Bluefissure/MapLinker/issues"
+  },
+  "mappartyassist": {
+   "issues": "https://github.com/wrath16/MapPartyAssist/issues"
+  },
+  "mappingtherealm": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/PunishXIV/MappingTheRealm/issues"
+  },
+  "mappy": {
+   "issues": "https://github.com/harbingerftw/Mappy/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "MidoriKami",
+     "url": "https://ko-fi.com/MidoriKami"
+    }
+   ]
+  },
+  "marketboardplugin": {
+   "issues": "https://github.com/fmauNeko/MarketBoardPlugin/issues"
+  },
+  "marketuploader": {
+   "issues": "https://github.com/XivHub/MarketUploader/issues",
+   "donate": [
+    {
+     "site": "GitHub Sponsors",
+     "handle": "edg-l",
+     "url": "https://github.com/sponsors/edg-l"
+    }
+   ]
+  },
+  "maskedcarnivale": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins"
+   },
+   "issues": "https://github.com/NightmareXIV/MaskedCarnivale/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "nightmarexiv",
+     "url": "https://ko-fi.com/nightmarexiv"
+    }
+   ]
+  },
+  "mbhistory": {
+   "issues": "https://github.com/Infiziert90/MBHistory/issues"
+  },
+  "mbt": {
+   "issues": "https://github.com/ffxivcode/MBT/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "Herculezz",
+     "url": "https://ko-fi.com/Herculezz"
+    }
+   ]
+  },
+  "meddle-plugin": {
+   "issues": "https://github.com/PassiveModding/Meddle/issues",
+   "donate": [
+    {
+     "site": "GitHub Sponsors",
+     "handle": "PassiveModding",
+     "url": "https://github.com/sponsors/PassiveModding"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "ramen_au",
+     "url": "https://ko-fi.com/ramen_au"
+    }
+   ]
+  },
+  "memorymarker": {
+   "issues": "https://github.com/keysmashes/MemoryMarker/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "MidoriKami",
+     "url": "https://ko-fi.com/MidoriKami"
+    }
+   ]
+  },
+  "meownet": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins",
+    "from": "author"
+   }
+  },
+  "messenger": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/XIVInstantMessenger/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "nightmarexiv",
+     "url": "https://ko-fi.com/nightmarexiv"
+    }
+   ]
+  },
+  "mimicryhelper": {
+   "issues": "https://github.com/RedMage1993/MimicryHelper/issues"
+  },
+  "mingisynchronos": {
+   "issues": "https://github.com/ghosy27/Mingi-Synchronos-client/issues"
+  },
+  "mini": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/Mini/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "NightmareXIV",
+     "url": "https://ko-fi.com/NightmareXIV"
+    }
+   ]
+  },
+  "minicactpotsolver": {
+   "issues": "https://github.com/Etheirys/EzMiniCactpot/issues"
+  },
+  "minigamesemporium": {
+   "issues": "https://github.com/OOFGamesss/MiniGamesEmporium/issues"
+  },
+  "minimapmarkermagnitude": {
+   "issues": "https://github.com/Cytraen/MinimapMarkerMagnitude/issues"
+  },
+  "minimappingway": {
+   "issues": "https://github.com/GemPlugins/MiniMappingway/issues"
+  },
+  "mitrecap": {
+   "discord": {
+    "url": "https://discord.gg/kWYGk6ZT2t",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/MitRecap/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "moaction": {
+   "issues": "https://github.com/Infiziert90/MOActionPlugin/issues"
+  },
+  "modsettingcommands": {
+   "issues": "https://github.com/anya-hichu/ModSettingCommands/issues"
+  },
+  "mogmail": {
+   "issues": "https://github.com/Nexaii/Mogmail/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "nexai",
+     "url": "https://ko-fi.com/nexai"
+    }
+   ]
+  },
+  "mogmogcheck": {
+   "issues": "https://github.com/Haselnussbomber/MogMogCheck/issues"
+  },
+  "mogvault": {
+   "issues": "https://github.com/Knightmore/MogVault/issues"
+  },
+  "monsterloothunter": {
+   "issues": "https://github.com/danielbrenom/MonsterLootHunter/issues"
+  },
+  "moodles": {
+   "issues": "https://github.com/kawaii/Moodles/issues"
+  },
+  "moonbaseomega": {
+   "issues": "https://github.com/NotNite/MoonbaseOmega/issues"
+  },
+  "mountbinder": {
+   "issues": "https://github.com/Muniilu/Mount-Binder/issues"
+  },
+  "mountcollectioner": {
+   "issues": "https://github.com/Samuelkaa/MountCollectioner/issues"
+  },
+  "mountify": {
+   "issues": "https://github.com/Kyuwu/Mountify/issues"
+  },
+  "mounttilt": {
+   "issues": "https://github.com/RokasKil/MountTilt/issues"
+  },
+  "mouselock": {
+   "discord": {
+    "url": "https://discord.gg/delvui",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Zeffuro/MouseLock/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "zeffuro",
+     "url": "https://ko-fi.com/zeffuro"
+    }
+   ]
+  },
+  "musicalguide": {
+   "issues": "https://github.com/yfthbr/musical-guide/issues"
+  },
+  "nameplatedebuffs": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/sourpuh/NamePlateDebuffs/issues"
+  },
+  "namingway": {
+   "issues": "https://github.com/MKhayle/NamingWay/issues"
+  },
+  "navreborn": {
+   "discord": {
+    "url": "https://discord.gg/p54TZMPnC9",
+    "name": "Combat Reborn"
+   },
+   "issues": "https://github.com/FFXIV-CombatReborn/NavReborn/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "ltscombatreborn",
+     "url": "https://ko-fi.com/ltscombatreborn"
+    }
+   ]
+  },
+  "neatnoter": {
+   "issues": "https://github.com/shadowkras/NeatNoter/issues"
+  },
+  "necrolens": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/Jukkales/NecroLens/issues"
+  },
+  "neko": {
+   "issues": "https://github.com/Meisterlala/NekoFans/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "Meisterlala",
+     "url": "https://ko-fi.com/Meisterlala"
+    }
+   ]
+  },
+  "nicedamage": {
+   "issues": "https://github.com/gnargle/NICEDamage/issues"
+  },
+  "nicetitle": {
+   "issues": "https://github.com/megurte/NiceTitle/issues"
+  },
+  "nicknamer": {
+   "issues": "https://github.com/Aida-Enna/Nicknamer/issues"
+  },
+  "noclippy": {
+   "issues": "https://github.com/UnknownX7/NoClippy/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "unknownx7",
+     "url": "https://ko-fi.com/unknownx7"
+    }
+   ]
+  },
+  "nokillplugin": {
+   "issues": "https://github.com/Bluefissure/NoKillPlugin/issues"
+  },
+  "nomousemoveforward": {
+   "issues": "https://github.com/beer-psi/NoMouseMoveForward/issues"
+  },
+  "nopolice": {
+   "issues": "https://github.com/Noctrepo/NoPolice/issues"
+  },
+  "noquesticons": {
+   "issues": "https://github.com/GrimmortalDread/NoQuestIcons/issues"
+  },
+  "nosillyreborn": {
+   "discord": {
+    "url": "https://discord.gg/p54TZMPnC9",
+    "name": "Combat Reborn"
+   },
+   "issues": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "ltscombatreborn",
+     "url": "https://ko-fi.com/ltscombatreborn"
+    }
+   ]
+  },
+  "nosoliciting": {
+   "issues": "https://github.com/Noevain/NoSoliciting/issues"
+  },
+  "notankyou": {
+   "issues": "https://github.com/MidoriKami/NoTankYou/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "MidoriKami",
+     "url": "https://ko-fi.com/MidoriKami"
+    }
+   ]
+  },
+  "noted": {
+   "issues": "https://github.com/Tischel/NOTED/issues"
+  },
+  "notificationmaster": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/NotificationMaster/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "NightmareXIV",
+     "url": "https://ko-fi.com/NightmareXIV"
+    }
+   ]
+  },
+  "nowplaying": {
+   "issues": "https://github.com/wompscode/NowPlaying/issues"
+  },
+  "ntfynder": {
+   "issues": "https://github.com/Arcadia64/Ntfynder/issues"
+  },
+  "obsplugin": {
+   "issues": "https://github.com/Bluefissure/Dalamud-OBS/issues"
+  },
+  "occultcrescenthelper": {
+   "issues": "https://github.com/mokocup/OccultCrescentHelper/issues"
+  },
+  "oceanfishin": {
+   "issues": "https://github.com/markjsosnowski/OceanFishin/issues"
+  },
+  "ofdungeonsdeep": {
+   "issues": "https://github.com/NotNite/OfDungeonsDeep/issues"
+  },
+  "ohhey": {
+   "issues": "https://github.com/MeiHasCrashed/OhHey/issues"
+  },
+  "ooblugin": {
+   "issues": "https://github.com/UnknownX7/OOBlugin/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "unknownx7",
+     "url": "https://ko-fi.com/unknownx7"
+    }
+   ]
+  },
+  "oofplugin": {
+   "issues": "https://github.com/Frogworks-Interactive/OOF/issues"
+  },
+  "openercreator": {
+   "issues": "https://github.com/Infiziert90/OpenerCreator/issues"
+  },
+  "orbwalker": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/PunishXIV/Orbwalker/issues"
+  },
+  "orchestrion": {
+   "issues": "https://github.com/perchbirdd/OrchestrionPlugin/issues"
+  },
+  "palantir": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/PunishXIV/Palantir/issues"
+  },
+  "pandorasbox": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/PunishXIV/PandorasBox/issues"
+  },
+  "partyicons": {
+   "issues": "https://github.com/nebel/xivPartyIcons/issues"
+  },
+  "partylistextras": {
+   "issues": "https://github.com/PYRiTEmonark/PartyListExtras/issues"
+  },
+  "partylistlayout": {
+   "discord": {
+    "url": "https://discord.gg/bnZjRFSKM8",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Caraxi/PartyListLayout/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "Caraxi",
+     "url": "https://ko-fi.com/Caraxi"
+    }
+   ]
+  },
+  "partyplanner": {
+   "issues": "https://github.com/XivHub/PartyPlanner/issues",
+   "donate": [
+    {
+     "site": "GitHub Sponsors",
+     "handle": "edg-l",
+     "url": "https://github.com/sponsors/edg-l"
+    },
+    {
+     "site": "Liberapay",
+     "handle": "edgl",
+     "url": "https://liberapay.com/edgl"
+    }
+   ]
+  },
+  "partysortplus": {
+   "issues": "https://github.com/tenyu27/PartySortPlus/issues"
+  },
+  "passportcheckerreborn": {
+   "discord": {
+    "url": "https://discord.gg/p54TZMPnC9",
+    "name": "Combat Reborn"
+   },
+   "issues": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "ltscombatreborn",
+     "url": "https://ko-fi.com/ltscombatreborn"
+    }
+   ]
+  },
+  "pathfinder": {
+   "discord": {
+    "url": "https://discord.gg/kUG3W8B8Ny",
+    "name": "Ktisis Tools"
+   },
+   "issues": "https://github.com/ktisis-tools/ffxiv-pathfinder/issues",
+   "donate": [
+    {
+     "site": "GitHub Sponsors",
+     "handle": "chirpxiv",
+     "url": "https://github.com/sponsors/chirpxiv"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "chirpxiv",
+     "url": "https://ko-fi.com/chirpxiv"
+    }
+   ]
+  },
+  "patmehonorific": {
+   "issues": "https://github.com/anya-hichu/PatMeHonorific/issues"
+  },
+  "peepingtim": {
+   "issues": "https://github.com/lnjanos/peepingtim/issues"
+  },
+  "peepingtom": {
+   "discord": {
+    "url": "https://discord.gg/bnZjRFSKM8",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Caraxi/PeepingTom/issues"
+  },
+  "penumbra": {
+   "issues": "https://github.com/xivdev/Penumbra/issues"
+  },
+  "petrenamer": {
+   "issues": "https://github.com/Glyceri/FFXIVPetRenamer/issues"
+  },
+  "petscale": {
+   "issues": "https://github.com/Kurochi51/PetScale/issues"
+  },
+  "pfsearch": {
+   "issues": "https://github.com/nvrnight/ffxiv-partyfinder-plugin/issues"
+  },
+  "photobooth": {
+   "issues": "https://github.com/iri-impulse/PhotoboothPlugin/issues"
+  },
+  "pingplugin": {
+   "issues": "https://github.com/karashiiro/PingPlugin/issues"
+  },
+  "pixelperfect": {
+   "issues": "https://github.com/Haplo064/PixelPerfect/issues"
+  },
+  "platepeek": {
+   "discord": {
+    "url": "https://discord.gg/YkzcRQ4Ynf",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/PlatePeek/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "playertrack": {
+   "issues": "https://github.com/Infiziert90/PlayerTrack/issues"
+  },
+  "portraitfixer": {
+   "issues": "https://github.com/Aida-Enna/XIVPlugins/issues"
+  },
+  "positionalguide": {
+   "issues": "https://github.com/VariableVixen/PositionalAssistant/issues"
+  },
+  "prefpro": {
+   "issues": "https://github.com/perchbirdd/PrefPro/issues"
+  },
+  "pricecheck": {
+   "issues": "https://github.com/caitlyn-gg/PriceCheck/issues"
+  },
+  "priceinsight": {
+   "issues": "https://github.com/kouzukii/ffxiv-priceinsight/issues"
+  },
+  "primechat": {
+   "discord": {
+    "url": "https://discord.gg/aBRtM2QcDZ",
+    "name": "H3ATS1NK FFXIV"
+   },
+   "issues": "https://github.com/H3ATS1NK/PrimeChat/issues"
+  },
+  "prioritizer": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/Prioritizer/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "NightmareXIV",
+     "url": "https://ko-fi.com/NightmareXIV"
+    }
+   ]
+  },
+  "properhousing": {
+   "issues": "https://github.com/Sevii77/properhousing/issues",
+   "donate": [
+    {
+     "site": "Buy Me a Coffee",
+     "handle": "sevii77",
+     "url": "https://buymeacoffee.com/sevii77"
+    }
+   ]
+  },
+  "provokecounter": {
+   "discord": {
+    "url": "https://discord.gg/bvsj3ZDWpF",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/ProvokeCounter/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "proximityvoicechat": {
+   "discord": {
+    "url": "https://discord.gg/rSucAJ6A7u",
+    "name": "Ricimon Hub"
+   },
+   "issues": "https://github.com/Ricimon/FFXIV-ProximityVoiceChat/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "ricimon",
+     "url": "https://ko-fi.com/ricimon"
+    }
+   ]
+  },
+  "proxyplayer": {
+   "issues": "https://github.com/Bronya-Rand/ProxyPlayer/issues"
+  },
+  "pseudonamingway": {
+   "issues": "https://github.com/sourpuh/ffxiv_pseudonamingway/issues"
+  },
+  "pulltoobs": {
+   "issues": "https://github.com/Miu-B/PullToOBS/issues"
+  },
+  "pvpannouncer": {
+   "issues": "https://github.com/spide-r/NPCAnnouncer/issues"
+  },
+  "pvpstats": {
+   "issues": "https://github.com/wrath16/PvpStats/issues"
+  },
+  "qolbar": {
+   "issues": "https://github.com/UnknownX7/QoLBar/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "unknownx7",
+     "url": "https://ko-fi.com/unknownx7"
+    }
+   ]
+  },
+  "quack": {
+   "issues": "https://github.com/anya-hichu/Quack/issues"
+  },
+  "questaway": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/QuestAWAY/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "NightmareXIV",
+     "url": "https://ko-fi.com/NightmareXIV"
+    }
+   ]
+  },
+  "questionable": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/PunishXIV/Questionable/issues",
+   "donate": [
+    {
+     "site": "GitHub Sponsors",
+     "handle": "alydevs",
+     "url": "https://github.com/sponsors/alydevs"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "alydev",
+     "url": "https://ko-fi.com/alydev"
+    }
+   ]
+  },
+  "questjournal": {
+   "discord": {
+    "url": "https://discord.gg/3NMcUV5",
+    "name": "XIVLauncher & Dalamud"
+   },
+   "issues": "https://github.com/quackiemackie/QuestJournal/issues",
+   "donate": [
+    {
+     "site": "GitHub Sponsors",
+     "handle": "QuackieMackie",
+     "url": "https://github.com/sponsors/QuackieMackie"
+    }
+   ]
+  },
+  "questmap": {
+   "issues": "https://github.com/GemPlugins/QuestMap/issues"
+  },
+  "questshare": {
+   "issues": "https://github.com/Era-FFXIV/QuestShare.Plugin/issues"
+  },
+  "questtextrecolor": {
+   "issues": "https://github.com/ScareCrowLegion/QuestTextRecolor/issues"
+  },
+  "questtracker": {
+   "issues": "https://github.com/keifufu/QuestTracker/issues"
+  },
+  "quicktransfer": {
+   "issues": "https://github.com/Kagekazu/QuickTransfer/issues"
+  },
+  "racefilter": {
+   "discord": {
+    "url": "https://discord.gg/Npjexh3ucX",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/RaceFilter/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "racingway": {
+   "issues": "https://github.com/Abyeon/Racingway/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "abyeon",
+     "url": "https://ko-fi.com/abyeon"
+    }
+   ]
+  },
+  "radarplugin": {
+   "issues": "https://github.com/KangasZ/RadarPlugin/issues"
+  },
+  "raidsrewritten": {
+   "discord": {
+    "url": "https://discord.gg/rSucAJ6A7u",
+    "name": "Ricimon Hub"
+   },
+   "issues": "https://github.com/Ricimon/FFXIV-RaidsRewritten/issues"
+  },
+  "randomclassselector": {
+   "issues": "https://github.com/Aida-Enna/RandomClassSelector/issues"
+  },
+  "razerreader": {
+   "issues": "https://github.com/mashirochan/FFXIV-BatteryBuddy/issues"
+  },
+  "reaction": {
+   "issues": "https://github.com/UnknownX7/ReAction/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "unknownx7",
+     "url": "https://ko-fi.com/unknownx7"
+    }
+   ]
+  },
+  "readycheckhelper": {
+   "issues": "https://github.com/Infiziert90/ReadyCheckHelper/issues"
+  },
+  "reborntoolbox": {
+   "discord": {
+    "url": "https://discord.gg/p54TZMPnC9",
+    "name": "Combat Reborn",
+    "from": "author"
+   },
+   "issues": "https://github.com/FFXIV-CombatReborn/RebornToolbox/issues"
+  },
+  "rec-cue": {
+   "issues": "https://github.com/Miu-B/rec-cue/issues"
+  },
+  "recruitmentrefresher": {
+   "issues": "https://github.com/anya-hichu/RecruitmentRefresher/issues"
+  },
+  "redirect": {
+   "issues": "https://github.com/cairthenn/Redirect/issues"
+  },
+  "reggiex": {
+   "issues": "https://github.com/anya-hichu/Reggiex/issues"
+  },
+  "relicroute": {
+   "discord": {
+    "url": "https://discord.gg/hugEwtvCGM",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/RelicRoute/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "relictracker": {
+   "issues": "https://github.com/Kagekazu/Reliquary/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "kagekazu",
+     "url": "https://ko-fi.com/kagekazu"
+    }
+   ]
+  },
+  "remakeplaceplugin": {
+   "discord": {
+    "url": "https://discord.gg/f2VAqXKWUw",
+    "name": "Re:MakePlace"
+   },
+   "issues": "https://github.com/ReMakePlace/plugin/issues"
+  },
+  "remotepartyfinder": {
+   "issues": "https://github.com/zeroeightysix/remote-party-finder/issues"
+  },
+  "removeduplicatepf": {
+   "issues": "https://github.com/pearstopher/FFXIV-Remove-PF-Duplicates/issues"
+  },
+  "repairme": {
+   "issues": "https://github.com/chalkos/RepairMe/issues"
+  },
+  "reporthelper": {
+   "discord": {
+    "url": "https://discord.gg/bvsj3ZDWpF",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/ReportHelper/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "resanctuary": {
+   "issues": "https://github.com/NotNite/ReSanctuary/issues"
+  },
+  "resizablehud": {
+   "issues": "https://github.com/Drahsid/ResizableHUD/issues"
+  },
+  "reslogger2-plugin": {
+   "issues": "https://github.com/perchbirdd/reslogger2/issues"
+  },
+  "resstackcounter": {
+   "issues": "https://github.com/fieldcontentenjoyer-xiv/ResStackCounter/issues"
+  },
+  "restorecamerapivotwhileautorunning": {
+   "issues": "https://github.com/ryankhart/RestoreCameraPivotWhileAutorunning/issues"
+  },
+  "retaineralerts": {
+   "issues": "https://github.com/Ibcrootbeer/RetainerAlerts/issues"
+  },
+  "retainerinventoryprice": {
+   "discord": {
+    "url": "https://discord.gg/bvsj3ZDWpF",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/RetainerInventoryPrice/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "retainerreach": {
+   "issues": "https://github.com/XivHub/RetainerReach/issues"
+  },
+  "retainersales": {
+   "issues": "https://github.com/Populo/RetainerSales/issues"
+  },
+  "rezoplugin": {
+   "issues": "https://github.com/GemPlugins/RezoPlugin/issues"
+  },
+  "rezpls": {
+   "issues": "https://github.com/Ottermandias/RezPls/issues"
+  },
+  "roleplayingvoicedalamud": {
+   "discord": {
+    "url": "https://discord.gg/rtGXwMn7pX",
+    "name": "XIV Sound And Texture Resource"
+   },
+   "issues": "https://github.com/Sebane1/RoleplayingVoiceDalamud/issues"
+  },
+  "rollcall": {
+   "discord": {
+    "url": "https://discord.gg/Kv8Z7fxRwy",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/RollCall/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "rotationsolver": {
+   "discord": {
+    "url": "https://discord.gg/p54TZMPnC9",
+    "name": "Combat Reborn"
+   },
+   "issues": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "ltscombatreborn",
+     "url": "https://ko-fi.com/ltscombatreborn"
+    }
+   ]
+  },
+  "rputils": {
+   "discord": {
+    "url": "https://discord.gg/TguVmQuQZz",
+    "name": "RpUtils"
+   },
+   "issues": "https://github.com/Nerifyra/RpUtils/issues"
+  },
+  "rtyping": {
+   "issues": "https://github.com/apetih/rtyping/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "apetih",
+     "url": "https://ko-fi.com/apetih"
+    }
+   ]
+  },
+  "sammiplugin": {
+   "issues": "https://github.com/HatTheTurtle/SAMMIWebhookPlugin/issues"
+  },
+  "saru": {
+   "issues": "https://github.com/NeoGriever/Saru/issues"
+  },
+  "saucy": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/PunishXIV/Saucy/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "taurenkey",
+     "url": "https://ko-fi.com/taurenkey"
+    }
+   ]
+  },
+  "scouthelper": {
+   "issues": "https://github.com/dit-zy/scout-helper/issues"
+  },
+  "scrollabletabs": {
+   "issues": "https://github.com/Haselnussbomber/ScrollableTabs/issues"
+  },
+  "scrooge": {
+   "issues": "https://github.com/DriftlessDigits/Scrooge/issues"
+  },
+  "seatedsidekickspectator": {
+   "issues": "https://github.com/Cytraen/SeatedSidekickSpectator/issues"
+  },
+  "selectstring": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/SelectString/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "NightmareXIV",
+     "url": "https://ko-fi.com/NightmareXIV"
+    }
+   ]
+  },
+  "selfcare": {
+   "issues": "https://github.com/chirpxiv/SelfCare/issues",
+   "donate": [
+    {
+     "site": "GitHub Sponsors",
+     "handle": "chirpxiv",
+     "url": "https://github.com/sponsors/chirpxiv"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "chirpxiv",
+     "url": "https://ko-fi.com/chirpxiv"
+    }
+   ]
+  },
+  "shanbells": {
+   "issues": "https://github.com/kliff-k/Shanbells/issues"
+  },
+  "shopitemicons": {
+   "issues": "https://github.com/Haselnussbomber/ShopItemIcons/issues"
+  },
+  "shopitemrevealer": {
+   "issues": "https://github.com/Era-FFXIV/ShopItemRevealer/issues"
+  },
+  "shoutrunner": {
+   "issues": "https://github.com/NeoGriever/Shoutrunner/issues"
+  },
+  "shrinkage": {
+   "issues": "https://github.com/mikelosx/Shrinkage/issues"
+  },
+  "shrinku": {
+   "issues": "https://github.com/SpheneDev/ShrinkU/issues"
+  },
+  "sightseeingway": {
+   "issues": "https://github.com/gposingway/Sightseeingway/issues"
+  },
+  "silencenomore": {
+   "issues": "https://github.com/Glyceri/SilenceNoMore/issues"
+  },
+  "simplecompare": {
+   "issues": "https://github.com/Cyenia/ffxiv-simplecompare/issues"
+  },
+  "simpleglamourswitcher": {
+   "discord": {
+    "url": "https://discord.gg/bnZjRFSKM8",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Caraxi/SimpleGlamourSwitcher/issues"
+  },
+  "simpleheels": {
+   "discord": {
+    "url": "https://discord.gg/bnZjRFSKM8",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Caraxi/SimpleHeels/issues"
+  },
+  "simplemaptracker": {
+   "discord": {
+    "url": "https://discord.gg/bnZjRFSKM8",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Caraxi/SimpleMapTracker/issues"
+  },
+  "simplemarketboard": {
+   "issues": "https://github.com/Elypha/SimpleMarketBoard/issues"
+  },
+  "simpletriggers": {
+   "issues": "https://github.com/Brolijah/SimpleTriggers/issues"
+  },
+  "simpletweaksplugin": {
+   "discord": {
+    "url": "https://discord.gg/bnZjRFSKM8",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Caraxi/SimpleTweaksPlugin/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "Caraxi",
+     "url": "https://ko-fi.com/Caraxi"
+    }
+   ]
+  },
+  "skillswap": {
+   "issues": "https://github.com/0ceal0t/SkillSwap/issues"
+  },
+  "skintattoo": {
+   "issues": "https://github.com/TheDeathDragon/SkinTattoo/issues"
+  },
+  "skipcutscene": {
+   "issues": "https://github.com/KangasZ/SkipCutscene/issues"
+  },
+  "skippy": {
+   "issues": "https://github.com/BoxuChan/Skippy/issues"
+  },
+  "smartexpertdelivery": {
+   "discord": {
+    "url": "https://discord.gg/qbadS6APu8",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/SmartExpertDelivery/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "smartpings": {
+   "discord": {
+    "url": "https://discord.gg/rSucAJ6A7u",
+    "name": "Ricimon Hub"
+   },
+   "issues": "https://github.com/Ricimon/FFXIV-SmartPings/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "ricimon",
+     "url": "https://ko-fi.com/ricimon"
+    }
+   ]
+  },
+  "snowcloak": {
+   "discord": {
+    "url": "https://discord.gg/QhcKWGMhXd",
+    "name": "Snowcloak Sync"
+   },
+   "issues": "https://github.com/Eauldane/SnowcloakClient/issues"
+  },
+  "somethingneeddoing": {
+   "issues": "https://github.com/Jaksuhn/SomethingNeedDoing/issues"
+  },
+  "sortakinda": {
+   "issues": "https://github.com/MidoriKami/SortaKinda/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "MidoriKami",
+     "url": "https://ko-fi.com/MidoriKami"
+    }
+   ]
+  },
+  "soundeffectmuter": {
+   "issues": "https://github.com/spide-r/SoundEffectMuter/issues"
+  },
+  "soundfilter": {
+   "issues": "https://github.com/Cytraen/SoundFilter/issues"
+  },
+  "soundsetter": {
+   "issues": "https://github.com/karashiiro/SoundSetter/issues"
+  },
+  "soundy": {
+   "issues": "https://github.com/lnjanos/yueImport/issues"
+  },
+  "sphene": {
+   "discord": {
+    "url": "https://discord.gg/GbnwsP2XsF",
+    "name": "Sphene"
+   },
+   "issues": "https://github.com/SpheneDev/SpheneClient/issues"
+  },
+  "spherebag": {
+   "issues": "https://github.com/Kichiro42/SphereBag/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "kichiro42",
+     "url": "https://ko-fi.com/kichiro42"
+    }
+   ]
+  },
+  "splatoon": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/PunishXIV/Splatoon/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "nightmarexiv",
+     "url": "https://ko-fi.com/nightmarexiv"
+    }
+   ]
+  },
+  "spotifyhonorific": {
+   "discord": {
+    "url": "https://discord.gg/wyyashUwBF",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/SpotifyHonorific/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "sproutplus": {
+   "issues": "https://github.com/H3ATS1NK/DalamudPlugins/issues"
+  },
+  "srankassistant": {
+   "issues": "https://github.com/TheRedheadedWitch/SRankAssistant/issues"
+  },
+  "stacksellprice": {
+   "issues": "https://github.com/Infiziert90/StackSellPrice/issues"
+  },
+  "standalonepluginmanager": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/StandalonePluginManager/issues"
+  },
+  "stanleyparablexiv": {
+   "issues": "https://github.com/gaypotatoemma/StanleyParableXiv/issues"
+  },
+  "statuscontrast": {
+   "issues": "https://github.com/Olaren15/ffxiv-status-contrast/issues"
+  },
+  "statustimers": {
+   "discord": {
+    "url": "https://discord.gg/delvui",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Zeffuro/StatusTimers/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "zeffuro",
+     "url": "https://ko-fi.com/zeffuro"
+    }
+   ]
+  },
+  "steamrecordingenhanced": {
+   "issues": "https://github.com/RokasKil/SteamRecordingEnhanced/issues"
+  },
+  "stickyfocustarget": {
+   "issues": "https://github.com/smileyhead/conditional-focustarget/issues"
+  },
+  "stormtalons": {
+   "issues": "https://github.com/Chickenstew/Stormtalons/issues"
+  },
+  "stylist": {
+   "discord": {
+    "url": "https://discord.gg/BeeRFKDJD3",
+    "name": "NightmareXIV - FFXIV plugins"
+   },
+   "issues": "https://github.com/NightmareXIV/Stylist/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "nightmarexiv",
+     "url": "https://ko-fi.com/nightmarexiv"
+    }
+   ]
+  },
+  "submarinetracker": {
+   "issues": "https://github.com/Infiziert90/SubmarineTracker/issues"
+  },
+  "swatch": {
+   "issues": "https://github.com/sleepybnuuy/swatch/issues"
+  },
+  "talktypewriter": {
+   "issues": "https://github.com/ViewtifulSlayer/FFXIV-TalkTypewriter/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "ViewtifulSlayer",
+     "url": "https://ko-fi.com/ViewtifulSlayer"
+    },
+    {
+     "site": "GitHub Sponsors",
+     "handle": "ViewtifulSlayer",
+     "url": "https://github.com/sponsors/ViewtifulSlayer"
+    }
+   ]
+  },
+  "tallafell": {
+   "issues": "https://github.com/paissaheavyindustries/Tallafell/issues"
+  },
+  "targetdebuffs": {
+   "issues": "https://github.com/Mistakingly/TargetDebuffs/issues"
+  },
+  "targetfurniture": {
+   "issues": "https://github.com/InitialDet/TargetFurniture/issues"
+  },
+  "targetlines": {
+   "issues": "https://github.com/Drahsid/TargetLines/issues"
+  },
+  "tatarulink": {
+   "issues": "https://github.com/DN5S/TataruLink/issues"
+  },
+  "teamcraftlistmaker": {
+   "issues": "https://github.com/Aida-Enna/TeamcraftListMaker/issues"
+  },
+  "teleporterplugin": {
+   "issues": "https://github.com/pohky/TeleporterPlugin/issues"
+  },
+  "telesto": {
+   "discord": {
+    "url": "https://discord.gg/6f9MY55",
+    "name": "Paissa Heavy Industries"
+   },
+   "issues": "https://github.com/paissaheavyindustries/Telesto/issues"
+  },
+  "termfilter2": {
+   "issues": "https://github.com/Aida-Enna/TermFilter2/issues"
+  },
+  "tether": {
+   "issues": "https://github.com/nesforia/tether/issues"
+  },
+  "textadvance": {
+   "discord": {
+    "url": "https://discord.gg/BeeRFKDJD3",
+    "name": "NightmareXIV - FFXIV plugins"
+   },
+   "issues": "https://github.com/NightmareXIV/TextAdvance/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "nightmarexiv",
+     "url": "https://ko-fi.com/nightmarexiv"
+    }
+   ]
+  },
+  "texttotalk": {
+   "issues": "https://github.com/karashiiro/TextToTalk/issues"
+  },
+  "tf2criticalhitsplugin": {
+   "issues": "https://github.com/jkchen2/ffxiv-tf2-crit-plugin/issues"
+  },
+  "tf2hud": {
+   "issues": "https://github.com/Berna-L/ffxiv-tf2-hud-plugin/issues"
+  },
+  "thingstodoineorzea": {
+   "issues": "https://github.com/Bronya-Rand/ThingsToDoInEorzea/issues"
+  },
+  "throwcrapout": {
+   "issues": "https://github.com/NeoGriever/ThrowCrapOut/issues"
+  },
+  "ticktracker": {
+   "issues": "https://github.com/Kurochi51/TickTracker/issues"
+  },
+  "tidychat": {
+   "issues": "https://github.com/NadyaNayme/TidyChat/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "kagekazu",
+     "url": "https://ko-fi.com/kagekazu"
+    }
+   ]
+  },
+  "tinycmds": {
+   "issues": "https://github.com/VariableVixen/TinyCommands/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "V7V7IK9UU",
+     "url": "https://ko-fi.com/V7V7IK9UU"
+    }
+   ]
+  },
+  "tippy": {
+   "issues": "https://github.com/Critical-Impact/tippy/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "critical_impact",
+     "url": "https://ko-fi.com/critical_impact"
+    }
+   ]
+  },
+  "titleedit": {
+   "issues": "https://github.com/RokasKil/TitleEdit/issues"
+  },
+  "titleroulette": {
+   "issues": "https://github.com/mabako/TitleRoulette/issues"
+  },
+  "toastingwayplugin": {
+   "issues": "https://github.com/powellad/Toastingway/issues"
+  },
+  "tomestoneviewer": {
+   "issues": "https://github.com/Anomek/TomestoneViewer/issues"
+  },
+  "tomfoolery": {
+   "discord": {
+    "url": "https://discord.gg/u3fNw7Mqrc",
+    "name": "Vali's Plugins"
+   },
+   "issues": "https://github.com/Valiice/TomFoolery/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "valiice",
+     "url": "https://ko-fi.com/valiice"
+    }
+   ]
+  },
+  "totalcharacterlevel": {
+   "issues": "https://github.com/Anqied/ffxiv-level-plugin/issues"
+  },
+  "toucantally": {
+   "issues": "https://github.com/astraeaffxiv/ToucanTally/issues"
+  },
+  "tourist": {
+   "issues": "https://github.com/foophoof/Tourist/issues"
+  },
+  "touristmod": {
+   "issues": "https://github.com/alydevs/TouristMod/issues"
+  },
+  "tpie": {
+   "issues": "https://github.com/Tischel/TPie/issues"
+  },
+  "trackytrack": {
+   "issues": "https://github.com/Infiziert90/TrackyTrack/issues"
+  },
+  "trainconductor": {
+   "issues": "https://github.com/TheRedheadedWitch/TrainConductor/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "theredheadedwitch",
+     "url": "https://ko-fi.com/theredheadedwitch"
+    }
+   ]
+  },
+  "truthordare": {
+   "discord": {
+    "url": "https://discord.gg/vM6ff4h5Ym",
+    "name": "OOF Games"
+   },
+   "issues": "https://github.com/OOFGamesss/TruthOrDare/issues"
+  },
+  "twitchxiv": {
+   "issues": "https://github.com/Aida-Enna/TwitchXIV/issues"
+  },
+  "uiantiafkkick": {
+   "issues": "https://github.com/KangasZ/UIAntiAfkKick/issues"
+  },
+  "umbra": {
+   "discord": {
+    "url": "https://discord.gg/xaEnsuAhmm",
+    "name": "Umbra XIV"
+   },
+   "issues": "https://github.com/una-xiv/umbra/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "una_xiv",
+     "url": "https://ko-fi.com/una_xiv"
+    }
+   ]
+  },
+  "understudy": {
+   "issues": "https://github.com/aventurescence/Understudy/issues"
+  },
+  "unloaderrorfuckoff": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/UnloadErrorFuckOff/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "NightmareXIV",
+     "url": "https://ko-fi.com/NightmareXIV"
+    }
+   ]
+  },
+  "usedname": {
+   "issues": "https://github.com/LittleNightmare/UsedName/issues"
+  },
+  "vanillahotbarextender": {
+   "issues": "https://github.com/mustafakalash/VanillaHotbarExtender/issues"
+  },
+  "vanillaplus": {
+   "issues": "https://github.com/MidoriKami/VanillaPlus/issues"
+  },
+  "venuemanager": {
+   "issues": "https://github.com/Jrogo7/VenueManager/issues"
+  },
+  "veryimportantitem": {
+   "issues": "https://github.com/Ennea/VeryImportantItem/issues"
+  },
+  "vfaux": {
+   "issues": "https://github.com/awgil/vfaux/issues"
+  },
+  "vfxeditor": {
+   "discord": {
+    "url": "https://discord.gg/TrCeuZQgbg",
+    "name": "Students of Baldesion"
+   },
+   "issues": "https://github.com/0ceal0t/Dalamud-VFXEditor/issues"
+  },
+  "visibility": {
+   "issues": "https://github.com/SheepGoMeh/VisibilityPlugin/issues"
+  },
+  "visland": {
+   "issues": "https://github.com/awgil/ffxiv_visland/issues"
+  },
+  "wachumakeymaking": {
+   "issues": "https://github.com/ArcaneAj/WachuMakeyMaking/issues"
+  },
+  "waymarkpresetplugin": {
+   "issues": "https://github.com/sourpuh/WaymarkPresetPlugin/issues"
+  },
+  "waymarkstudio": {
+   "discord": {
+    "url": "https://discord.gg/punishxiv",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/sourpuh/ffxiv_waymarkstudio/issues"
+  },
+  "weatherman": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/Weatherman/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "NightmareXIV",
+     "url": "https://ko-fi.com/NightmareXIV"
+    }
+   ]
+  },
+  "weave": {
+   "issues": "https://github.com/Eauldane/Weave/issues"
+  },
+  "wextras": {
+   "discord": {
+    "url": "https://discord.gg/m8NRt4X8Gf",
+    "name": "NightmareXIV - FFXIV plugins",
+    "from": "author"
+   },
+   "issues": "https://github.com/NightmareXIV/WExtras/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "NightmareXIV",
+     "url": "https://www.patreon.com/NightmareXIV"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "NightmareXIV",
+     "url": "https://ko-fi.com/NightmareXIV"
+    }
+   ]
+  },
+  "whatdidyousay": {
+   "issues": "https://github.com/PunishedPineapple/WhatDidYouSay/issues"
+  },
+  "whereamiagain": {
+   "issues": "https://github.com/cas-c/WhereAmIAgain/issues"
+  },
+  "whereismymouse": {
+   "issues": "https://github.com/Pythyu/WhereIsMyMouse/issues"
+  },
+  "wheresmouse": {
+   "discord": {
+    "url": "https://discord.gg/6f9MY55",
+    "name": "Paissa Heavy Industries"
+   },
+   "issues": "https://github.com/paissaheavyindustries/WheresMouse/issues"
+  },
+  "whereswoldo": {
+   "issues": "https://github.com/reiichi001/WheresWOLdo/issues"
+  },
+  "whichmount": {
+   "issues": "https://github.com/megurte/WhichMount/issues"
+  },
+  "whichpatchwasthat": {
+   "issues": "https://github.com/Kouzukii/ffxiv-whichpatchwasthat/issues"
+  },
+  "whoamiagain": {
+   "issues": "https://github.com/MKhayle/WhoAmIAgain/issues"
+  },
+  "wholist": {
+   "issues": "https://github.com/Blooym/Dalamud.Wholist/issues"
+  },
+  "whosaidwhatnow": {
+   "issues": "https://github.com/perappu/WhoSaidWhatNow/issues"
+  },
+  "wikilinx": {
+   "issues": "https://github.com/in1tiate/Wikilinx-Dalamud/issues"
+  },
+  "wintitle": {
+   "issues": "https://github.com/GemPlugins/FFXIV.WinTitle/issues"
+  },
+  "wolua": {
+   "issues": "https://github.com/VariableVixen/WoLua/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "V7V7IK9UU",
+     "url": "https://ko-fi.com/V7V7IK9UU"
+    }
+   ]
+  },
+  "wordsmith": {
+   "issues": "https://github.com/MythicPalette/Wordsmith-DalamudPlugin/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "MythicPalette",
+     "url": "https://ko-fi.com/MythicPalette"
+    }
+   ]
+  },
+  "workshopoptimizerplugin": {
+   "issues": "https://github.com/belzaru17/WorkshopOptimizerPlugin/issues"
+  },
+  "wrathcombo": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/PunishXIV/WrathCombo/issues"
+  },
+  "wtsync": {
+   "issues": "https://github.com/KhloeLeclair/WTSync/issues"
+  },
+  "wuklamark": {
+   "issues": "https://github.com/Bronya-Rand/WukLamark/issues"
+  },
+  "xivcombo": {
+   "issues": "https://github.com/MKhayle/XivComboPlugin/issues",
+   "donate": [
+    {
+     "site": "GitHub Sponsors",
+     "handle": "MKhayle",
+     "url": "https://github.com/sponsors/MKhayle"
+    },
+    {
+     "site": "Patreon",
+     "handle": "Khayle",
+     "url": "https://www.patreon.com/Khayle"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "Khayle",
+     "url": "https://ko-fi.com/Khayle"
+    }
+   ]
+  },
+  "xivcomboexpanded": {
+   "issues": "https://github.com/MKhayle/XIVComboExpanded/issues",
+   "donate": [
+    {
+     "site": "Patreon",
+     "handle": "Khayle",
+     "url": "https://www.patreon.com/Khayle"
+    },
+    {
+     "site": "Ko-fi",
+     "handle": "khayle",
+     "url": "https://ko-fi.com/khayle"
+    }
+   ]
+  },
+  "xivcombovx": {
+   "issues": "https://github.com/VariableVixen/XIVComboPlugin/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "V7V7IK9UU",
+     "url": "https://ko-fi.com/V7V7IK9UU"
+    }
+   ]
+  },
+  "xivcontrollertoggle": {
+   "issues": "https://github.com/CallumCarmicheal/XIVControllerToggle/issues"
+  },
+  "xivdeck-ffxivplugin": {
+   "discord": {
+    "url": "https://discord.gg/holdshift",
+    "name": "XIVLauncher & Dalamud"
+   },
+   "issues": "https://github.com/KazWolfe/XIVDeck/issues"
+  },
+  "xivdupefinder": {
+   "issues": "https://github.com/CallumCarmicheal/XIVDupeFinder/issues"
+  },
+  "xivesp": {
+   "issues": "https://github.com/VariableVixen/XivEsp/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "V7V7IK9UU",
+     "url": "https://ko-fi.com/V7V7IK9UU"
+    }
+   ]
+  },
+  "xivfatalframe": {
+   "issues": "https://github.com/Glyceri/XivFatalFrame/issues"
+  },
+  "xivgearexport": {
+   "issues": "https://github.com/VioletStardustXIV/XivGearExport/issues"
+  },
+  "xivlogger": {
+   "issues": "https://github.com/Infiziert90/XIVLogger/issues"
+  },
+  "xivmediaplayer": {
+   "discord": {
+    "url": "https://discord.gg/rtGXwMn7pX",
+    "name": "XIV Sound And Texture Resource"
+   },
+   "issues": "https://github.com/Sebane1/XivMediaPlayer/issues"
+  },
+  "xivr": {
+   "issues": "https://github.com/ProjectMimer/xivr/issues"
+  },
+  "xivreflex": {
+   "issues": "https://github.com/Haselnussbomber/XivReflex/issues"
+  },
+  "xivremotechat": {
+   "issues": "https://github.com/Deckerz/xiv-remote-chat/issues"
+  },
+  "xivuncombo": {
+   "issues": "https://github.com/MKhayle/XIVUncombo/issues"
+  },
+  "xivvoices": {
+   "issues": "https://github.com/keifufu/XivVoices/issues"
+  },
+  "yesalready": {
+   "discord": {
+    "url": "https://discord.gg/Zzrcc8kmvy",
+    "name": "Puni.sh - Vera's FFXIV Plugins"
+   },
+   "issues": "https://github.com/PunishXIV/YesAlready/issues"
+  },
+  "yokaicheck": {
+   "issues": "https://github.com/Haselnussbomber/YokaiCheck/issues"
+  },
+  "zds": {
+   "discord": {
+    "url": "https://discord.gg/delvui",
+    "name": "",
+    "from": "author"
+   },
+   "issues": "https://github.com/Zeffuro/ZDs/issues",
+   "donate": [
+    {
+     "site": "Ko-fi",
+     "handle": "zeffuro",
+     "url": "https://ko-fi.com/zeffuro"
+    }
+   ]
+  },
+  "zodiacbuddy": {
+   "issues": "https://github.com/foophoof/ZodiacBuddy/issues"
+  }
+ },
+ "issues": {
+  "0ceal0t/Dalamud-VFXEditor": {
+   "url": "https://github.com/0ceal0t/Dalamud-VFXEditor/issues",
+   "checked": "2026-12-31"
+  },
+  "0ceal0t/EasyEyes": {
+   "url": "https://github.com/0ceal0t/EasyEyes/issues",
+   "checked": "2026-12-31"
+  },
+  "0ceal0t/JobBars": {
+   "url": "https://github.com/0ceal0t/JobBars/issues",
+   "checked": "2026-12-31"
+  },
+  "0ceal0t/SkillSwap": {
+   "url": "https://github.com/0ceal0t/SkillSwap/issues",
+   "checked": "2026-12-31"
+  },
+  "53m1k0l0n/MouseTargetTooltip": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "53m1k0l0n/QuoteOfTheLobby": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "AEBus/FFXIV.Venues.Directory": {
+   "url": "https://github.com/AEBus/FFXIV.Venues.Directory/issues",
+   "checked": "2026-12-31"
+  },
+  "Abyeon/Buildingway": {
+   "url": "https://github.com/Abyeon/Buildingway/issues",
+   "checked": "2026-12-31"
+  },
+  "Abyeon/CustomLoadingScreens": {
+   "url": "https://github.com/Abyeon/CustomLoadingScreens/issues",
+   "checked": "2026-12-31"
+  },
+  "Abyeon/HousingCullFix": {
+   "url": "https://github.com/Abyeon/HousingCullFix/issues",
+   "checked": "2026-12-31"
+  },
+  "Abyeon/Housingway": {
+   "url": "https://github.com/Abyeon/Housingway/issues",
+   "checked": "2026-12-31"
+  },
+  "Abyeon/Racingway": {
+   "url": "https://github.com/Abyeon/Racingway/issues",
+   "checked": "2026-12-31"
+  },
+  "Aelexe/coin-pouch": {
+   "url": "https://github.com/Aelexe/coin-pouch/issues",
+   "checked": "2026-12-31"
+  },
+  "Aether-Tools/CustomizePlus": {
+   "url": "https://github.com/Aether-Tools/CustomizePlus/issues",
+   "checked": "2026-12-31"
+  },
+  "Aida-Enna/Doorbell": {
+   "url": "https://github.com/Aida-Enna/Doorbell/issues",
+   "checked": "2026-12-31"
+  },
+  "Aida-Enna/FoodCheck": {
+   "url": "https://github.com/Aida-Enna/FoodCheck/issues",
+   "checked": "2026-12-31"
+  },
+  "Aida-Enna/GraphicsConfig": {
+   "url": "https://github.com/Aida-Enna/GraphicsConfig/issues",
+   "checked": "2026-12-31"
+  },
+  "Aida-Enna/Nicknamer": {
+   "url": "https://github.com/Aida-Enna/Nicknamer/issues",
+   "checked": "2026-12-31"
+  },
+  "Aida-Enna/RandomClassSelector": {
+   "url": "https://github.com/Aida-Enna/RandomClassSelector/issues",
+   "checked": "2026-12-31"
+  },
+  "Aida-Enna/TeamcraftListMaker": {
+   "url": "https://github.com/Aida-Enna/TeamcraftListMaker/issues",
+   "checked": "2026-12-31"
+  },
+  "Aida-Enna/TermFilter2": {
+   "url": "https://github.com/Aida-Enna/TermFilter2/issues",
+   "checked": "2026-12-31"
+  },
+  "Aida-Enna/TwitchXIV": {
+   "url": "https://github.com/Aida-Enna/TwitchXIV/issues",
+   "checked": "2026-12-31"
+  },
+  "Aida-Enna/XIVPlugins": {
+   "url": "https://github.com/Aida-Enna/XIVPlugins/issues",
+   "checked": "2026-12-31"
+  },
+  "Aireil/FFLogsViewer": {
+   "url": "https://github.com/Aireil/FFLogsViewer/issues",
+   "checked": "2026-12-31"
+  },
+  "Aireil/FlyTextFilter": {
+   "url": "https://github.com/Aireil/FlyTextFilter/issues",
+   "checked": "2026-12-31"
+  },
+  "Aireil/InputFlow": {
+   "url": "https://github.com/Aireil/InputFlow/issues",
+   "checked": "2026-12-31"
+  },
+  "Akechi-kun/Chroma": {
+   "url": "https://github.com/Akechi-kun/Chroma/issues",
+   "checked": "2026-12-31"
+  },
+  "Anomek/AutoTravel": {
+   "url": "https://github.com/Anomek/AutoTravel/issues",
+   "checked": "2026-12-31"
+  },
+  "Anomek/TomestoneViewer": {
+   "url": "https://github.com/Anomek/TomestoneViewer/issues",
+   "checked": "2026-12-31"
+  },
+  "Anqied/ffxiv-level-plugin": {
+   "url": "https://github.com/Anqied/ffxiv-level-plugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Arcadia64/Ntfynder": {
+   "url": "https://github.com/Arcadia64/Ntfynder/issues",
+   "checked": "2026-12-31"
+  },
+  "ArcaneAj/WachuMakeyMaking": {
+   "url": "https://github.com/ArcaneAj/WachuMakeyMaking/issues",
+   "checked": "2026-12-31"
+  },
+  "Arrenton/AudibleCharacterStatus": {
+   "url": "https://github.com/Arrenton/AudibleCharacterStatus/issues",
+   "checked": "2026-12-31"
+  },
+  "Arrenton/KingdomHeartsPlugin": {
+   "url": "https://github.com/Arrenton/KingdomHeartsPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "AtmoOmen/CurrencyTracker": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "Azure-Agst/MapGilTracker": {
+   "url": "https://github.com/Azure-Agst/MapGilTracker/issues",
+   "checked": "2026-12-31"
+  },
+  "Beletre/JobMountRoulette": {
+   "url": "https://github.com/Beletre/JobMountRoulette/issues",
+   "checked": "2026-12-31"
+  },
+  "Berna-L/ffxiv-tf2-hud-plugin": {
+   "url": "https://github.com/Berna-L/ffxiv-tf2-hud-plugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Blackcatz1911/CurrencySpender": {
+   "url": "https://github.com/Blackcatz1911/CurrencySpender/issues",
+   "checked": "2026-12-31"
+  },
+  "Blooym/Dalamud.SettingsEnhanced": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "Blooym/Dalamud.Wholist": {
+   "url": "https://github.com/Blooym/Dalamud.Wholist/issues",
+   "checked": "2026-12-31"
+  },
+  "Bluefissure/Dalamud-OBS": {
+   "url": "https://github.com/Bluefissure/Dalamud-OBS/issues",
+   "checked": "2026-12-31"
+  },
+  "Bluefissure/MapLinker": {
+   "url": "https://github.com/Bluefissure/MapLinker/issues",
+   "checked": "2026-12-31"
+  },
+  "Bluefissure/NoKillPlugin": {
+   "url": "https://github.com/Bluefissure/NoKillPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "BoxuChan/CatTweaks": {
+   "url": "https://github.com/BoxuChan/CatTweaks/issues",
+   "checked": "2026-12-31"
+  },
+  "BoxuChan/Skippy": {
+   "url": "https://github.com/BoxuChan/Skippy/issues",
+   "checked": "2026-12-31"
+  },
+  "Brappp/PaissaWah": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "Brolijah/SimpleTriggers": {
+   "url": "https://github.com/Brolijah/SimpleTriggers/issues",
+   "checked": "2026-12-31"
+  },
+  "Bronya-Rand/Dalamud.RichPresence": {
+   "url": "https://github.com/Bronya-Rand/Dalamud.RichPresence/issues",
+   "checked": "2026-12-31"
+  },
+  "Bronya-Rand/KeybindsPlus": {
+   "url": "https://github.com/Bronya-Rand/KeybindsPlus/issues",
+   "checked": "2026-12-31"
+  },
+  "Bronya-Rand/ProxyPlayer": {
+   "url": "https://github.com/Bronya-Rand/ProxyPlayer/issues",
+   "checked": "2026-12-31"
+  },
+  "Bronya-Rand/ThingsToDoInEorzea": {
+   "url": "https://github.com/Bronya-Rand/ThingsToDoInEorzea/issues",
+   "checked": "2026-12-31"
+  },
+  "Bronya-Rand/WukLamark": {
+   "url": "https://github.com/Bronya-Rand/WukLamark/issues",
+   "checked": "2026-12-31"
+  },
+  "CMDRNuffin/BetterMountRoulette": {
+   "url": "https://github.com/CMDRNuffin/BetterMountRoulette/issues",
+   "checked": "2026-12-31"
+  },
+  "CallumCarmicheal/XIVControllerToggle": {
+   "url": "https://github.com/CallumCarmicheal/XIVControllerToggle/issues",
+   "checked": "2026-12-31"
+  },
+  "CallumCarmicheal/XIVDupeFinder": {
+   "url": "https://github.com/CallumCarmicheal/XIVDupeFinder/issues",
+   "checked": "2026-12-31"
+  },
+  "Caraxi/AdventurerInNeed": {
+   "url": "https://github.com/Caraxi/AdventurerInNeed/issues",
+   "checked": "2026-12-31"
+  },
+  "Caraxi/FPSPlugin": {
+   "url": "https://github.com/Caraxi/FPSPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Caraxi/Honorific": {
+   "url": "https://github.com/Caraxi/Honorific/issues",
+   "checked": "2026-12-31"
+  },
+  "Caraxi/ItemSearchPlugin": {
+   "url": "https://github.com/Caraxi/ItemSearchPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Caraxi/MacroChain": {
+   "url": "https://github.com/Caraxi/MacroChain/issues",
+   "checked": "2026-12-31"
+  },
+  "Caraxi/PartyListLayout": {
+   "url": "https://github.com/Caraxi/PartyListLayout/issues",
+   "checked": "2026-12-31"
+  },
+  "Caraxi/PeepingTom": {
+   "url": "https://github.com/Caraxi/PeepingTom/issues",
+   "checked": "2026-12-31"
+  },
+  "Caraxi/SimpleGlamourSwitcher": {
+   "url": "https://github.com/Caraxi/SimpleGlamourSwitcher/issues",
+   "checked": "2026-12-31"
+  },
+  "Caraxi/SimpleHeels": {
+   "url": "https://github.com/Caraxi/SimpleHeels/issues",
+   "checked": "2026-12-31"
+  },
+  "Caraxi/SimpleMapTracker": {
+   "url": "https://github.com/Caraxi/SimpleMapTracker/issues",
+   "checked": "2026-12-31"
+  },
+  "Caraxi/SimpleTweaksPlugin": {
+   "url": "https://github.com/Caraxi/SimpleTweaksPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Chickenstew/Stormtalons": {
+   "url": "https://github.com/Chickenstew/Stormtalons/issues",
+   "checked": "2026-12-31"
+  },
+  "Comfefe/Gamba": {
+   "url": "https://github.com/adian-acosta/Gamba/issues",
+   "checked": "2026-12-31"
+  },
+  "Critical-Impact/AllaganItemSearch": {
+   "url": "https://github.com/Critical-Impact/AllaganItemSearch/issues",
+   "checked": "2026-12-31"
+  },
+  "Critical-Impact/AllaganMarket": {
+   "url": "https://github.com/Critical-Impact/AllaganMarket/issues",
+   "checked": "2026-12-31"
+  },
+  "Critical-Impact/FantasyPlayer": {
+   "url": "https://github.com/Critical-Impact/FantasyPlayer/issues",
+   "checked": "2026-12-31"
+  },
+  "Critical-Impact/InventoryTools": {
+   "url": "https://github.com/Critical-Impact/InventoryTools/issues",
+   "checked": "2026-12-31"
+  },
+  "Critical-Impact/tippy": {
+   "url": "https://github.com/Critical-Impact/tippy/issues",
+   "checked": "2026-12-31"
+  },
+  "Cyenia/ffxiv-simplecompare": {
+   "url": "https://github.com/Cyenia/ffxiv-simplecompare/issues",
+   "checked": "2026-12-31"
+  },
+  "Cytraen/AetherCompass": {
+   "url": "https://github.com/Cytraen/AetherCompass/issues",
+   "checked": "2026-12-31"
+  },
+  "Cytraen/CombatCursorContainment": {
+   "url": "https://github.com/Cytraen/CombatCursorContainment/issues",
+   "checked": "2026-12-31"
+  },
+  "Cytraen/HandyHotbarHelper": {
+   "url": "https://github.com/Cytraen/HandyHotbarHelper/issues",
+   "checked": "2026-12-31"
+  },
+  "Cytraen/MinimapMarkerMagnitude": {
+   "url": "https://github.com/Cytraen/MinimapMarkerMagnitude/issues",
+   "checked": "2026-12-31"
+  },
+  "Cytraen/SeatedSidekickSpectator": {
+   "url": "https://github.com/Cytraen/SeatedSidekickSpectator/issues",
+   "checked": "2026-12-31"
+  },
+  "Cytraen/SoundFilter": {
+   "url": "https://github.com/Cytraen/SoundFilter/issues",
+   "checked": "2026-12-31"
+  },
+  "DN5S/TataruLink": {
+   "url": "https://github.com/DN5S/TataruLink/issues",
+   "checked": "2026-12-31"
+  },
+  "Deckerz/xiv-remote-chat": {
+   "url": "https://github.com/Deckerz/xiv-remote-chat/issues",
+   "checked": "2026-12-31"
+  },
+  "DelvUI/DelvCD": {
+   "url": "https://github.com/DelvUI/DelvCD/issues",
+   "checked": "2026-12-31"
+  },
+  "Drahsid/BetterShadows": {
+   "url": "https://github.com/Drahsid/BetterShadows/issues",
+   "checked": "2026-12-31"
+  },
+  "Drahsid/HybridCamera": {
+   "url": "https://github.com/Drahsid/HybridCamera/issues",
+   "checked": "2026-12-31"
+  },
+  "Drahsid/ResizableHUD": {
+   "url": "https://github.com/Drahsid/ResizableHUD/issues",
+   "checked": "2026-12-31"
+  },
+  "Drahsid/TargetLines": {
+   "url": "https://github.com/Drahsid/TargetLines/issues",
+   "checked": "2026-12-31"
+  },
+  "Drakansoul/DisPlace": {
+   "url": "https://github.com/Drakansoul/DisPlace/issues",
+   "checked": "2026-12-31"
+  },
+  "DriftlessDigits/BalambGarden": {
+   "url": "https://github.com/DriftlessDigits/BalambGarden/issues",
+   "checked": "2026-12-31"
+  },
+  "DriftlessDigits/Scrooge": {
+   "url": "https://github.com/DriftlessDigits/Scrooge/issues",
+   "checked": "2026-12-31"
+  },
+  "DueDine/ContactsTracker": {
+   "url": "https://github.com/DueDine/ContactsTracker/issues",
+   "checked": "2026-12-31"
+  },
+  "DutyPusher/FFXIVDutyPusher": {
+   "url": "https://github.com/DutyPusher/FFXIVDutyPusher/issues",
+   "checked": "2026-12-31"
+  },
+  "Eauldane/BigMac": {
+   "url": "https://github.com/Eauldane/BigMac/issues",
+   "checked": "2026-12-31"
+  },
+  "Eauldane/Ledger": {
+   "url": "https://github.com/Eauldane/Ledger/issues",
+   "checked": "2026-12-31"
+  },
+  "Eauldane/SnowcloakClient": {
+   "url": "https://github.com/Eauldane/SnowcloakClient/issues",
+   "checked": "2026-12-31"
+  },
+  "Eauldane/Weave": {
+   "url": "https://github.com/Eauldane/Weave/issues",
+   "checked": "2026-12-31"
+  },
+  "ElyFura/easy-chatlog": {
+   "url": "https://github.com/ElyFura/easy-chatlog/issues",
+   "checked": "2026-12-31"
+  },
+  "Elypha/BilingualTooltips": {
+   "url": "https://github.com/Elypha/BilingualTooltips/issues",
+   "checked": "2026-12-31"
+  },
+  "Elypha/SimpleMarketBoard": {
+   "url": "https://github.com/Elypha/SimpleMarketBoard/issues",
+   "checked": "2026-12-31"
+  },
+  "Ennea/VeryImportantItem": {
+   "url": "https://github.com/Ennea/VeryImportantItem/issues",
+   "checked": "2026-12-31"
+  },
+  "Era-FFXIV/QuestShare.Plugin": {
+   "url": "https://github.com/Era-FFXIV/QuestShare.Plugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Era-FFXIV/ShopItemRevealer": {
+   "url": "https://github.com/Era-FFXIV/ShopItemRevealer/issues",
+   "checked": "2026-12-31"
+  },
+  "Etheirys/Brio": {
+   "url": "https://github.com/Etheirys/Brio/issues",
+   "checked": "2026-12-31"
+  },
+  "Etheirys/EzMiniCactpot": {
+   "url": "https://github.com/Etheirys/EzMiniCactpot/issues",
+   "checked": "2026-12-31"
+  },
+  "EuphoricCrashOut/DutySpeed": {
+   "url": "https://github.com/EuphoricCrashOut/DutySpeed/issues",
+   "checked": "2026-12-31"
+  },
+  "FFXIV-Aetherlove/Aetherlove": {
+   "url": "https://github.com/FFXIV-Aetherlove/Aetherlove/issues",
+   "checked": "2026-12-31"
+  },
+  "FFXIV-CombatReborn/ActionTimelineReborn": {
+   "url": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/issues",
+   "checked": "2026-12-31"
+  },
+  "FFXIV-CombatReborn/BossmodReborn": {
+   "url": "https://github.com/FFXIV-CombatReborn/BossmodReborn/issues",
+   "checked": "2026-12-31"
+  },
+  "FFXIV-CombatReborn/EasyZoomReborn": {
+   "url": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn/issues",
+   "checked": "2026-12-31"
+  },
+  "FFXIV-CombatReborn/GatherBuddyReborn": {
+   "url": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/issues",
+   "checked": "2026-12-31"
+  },
+  "FFXIV-CombatReborn/HuntBuddyReborn": {
+   "url": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/issues",
+   "checked": "2026-12-31"
+  },
+  "FFXIV-CombatReborn/NavReborn": {
+   "url": "https://github.com/FFXIV-CombatReborn/NavReborn/issues",
+   "checked": "2026-12-31"
+  },
+  "FFXIV-CombatReborn/NoSillyReborn": {
+   "url": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/issues",
+   "checked": "2026-12-31"
+  },
+  "FFXIV-CombatReborn/PassportCheckerReborn": {
+   "url": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/issues",
+   "checked": "2026-12-31"
+  },
+  "FFXIV-CombatReborn/RebornToolbox": {
+   "url": "https://github.com/FFXIV-CombatReborn/RebornToolbox/issues",
+   "checked": "2026-12-31"
+  },
+  "FFXIV-CombatReborn/RotationSolverReborn": {
+   "url": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/issues",
+   "checked": "2026-12-31"
+  },
+  "Felscream/DragoonMayCry": {
+   "url": "https://github.com/Felscream/DragoonMayCry/issues",
+   "checked": "2026-12-31"
+  },
+  "Frogworks-Interactive/OOF": {
+   "url": "https://github.com/Frogworks-Interactive/OOF/issues",
+   "checked": "2026-12-31"
+  },
+  "GayPotatoEmma/Ascian-Music-Player": {
+   "url": "https://github.com/GayPotatoEmma/Ascian-Music-Player/issues",
+   "checked": "2026-12-31"
+  },
+  "GayPotatoEmma/LooturesRewritten": {
+   "url": "https://github.com/GayPotatoEmma/LooturesRewritten/issues",
+   "checked": "2026-12-31"
+  },
+  "GemPlugins/FFXIV.WinTitle": {
+   "url": "https://github.com/GemPlugins/FFXIV.WinTitle/issues",
+   "checked": "2026-12-31"
+  },
+  "GemPlugins/IHateCapsLock": {
+   "url": "https://github.com/GemPlugins/IHateCapsLock/issues",
+   "checked": "2026-12-31"
+  },
+  "GemPlugins/MiniMappingway": {
+   "url": "https://github.com/GemPlugins/MiniMappingway/issues",
+   "checked": "2026-12-31"
+  },
+  "GemPlugins/QuestMap": {
+   "url": "https://github.com/GemPlugins/QuestMap/issues",
+   "checked": "2026-12-31"
+  },
+  "GemPlugins/RezoPlugin": {
+   "url": "https://github.com/GemPlugins/RezoPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "GitHixy/FateLimit": {
+   "url": "https://github.com/GitHixy/FateLimit/issues",
+   "checked": "2026-12-31"
+  },
+  "GitHixy/HitSpark": {
+   "url": "https://github.com/GitHixy/HitSpark/issues",
+   "checked": "2026-12-31"
+  },
+  "GitHixy/LootView": {
+   "url": "https://github.com/GitHixy/LootView/issues",
+   "checked": "2026-12-31"
+  },
+  "Glyceri/AcquisitionDate": {
+   "url": "https://github.com/Glyceri/AcquisitionDate/issues",
+   "checked": "2026-12-31"
+  },
+  "Glyceri/FFXIVPetRenamer": {
+   "url": "https://github.com/Glyceri/FFXIVPetRenamer/issues",
+   "checked": "2026-12-31"
+  },
+  "Glyceri/SilenceNoMore": {
+   "url": "https://github.com/Glyceri/SilenceNoMore/issues",
+   "checked": "2026-12-31"
+  },
+  "Glyceri/XivFatalFrame": {
+   "url": "https://github.com/Glyceri/XivFatalFrame/issues",
+   "checked": "2026-12-31"
+  },
+  "GrimmortalDread/NoQuestIcons": {
+   "url": "https://github.com/GrimmortalDread/NoQuestIcons/issues",
+   "checked": "2026-12-31"
+  },
+  "H3ATS1NK/DalamudPlugins": {
+   "url": "https://github.com/H3ATS1NK/DalamudPlugins/issues",
+   "checked": "2026-12-31"
+  },
+  "H3ATS1NK/PrimeChat": {
+   "url": "https://github.com/H3ATS1NK/PrimeChat/issues",
+   "checked": "2026-12-31"
+  },
+  "Haplo064/ChatBubbles": {
+   "url": "https://github.com/Haplo064/ChatBubbles/issues",
+   "checked": "2026-12-31"
+  },
+  "Haplo064/PixelPerfect": {
+   "url": "https://github.com/Haplo064/PixelPerfect/issues",
+   "checked": "2026-12-31"
+  },
+  "Haselnussbomber/HaselDebug": {
+   "url": "https://github.com/Haselnussbomber/HaselDebug/issues",
+   "checked": "2026-12-31"
+  },
+  "Haselnussbomber/HaselTweaks": {
+   "url": "https://github.com/Haselnussbomber/HaselTweaks/issues",
+   "checked": "2026-12-31"
+  },
+  "Haselnussbomber/LeveHelper": {
+   "url": "https://github.com/Haselnussbomber/LeveHelper/issues",
+   "checked": "2026-12-31"
+  },
+  "Haselnussbomber/MogMogCheck": {
+   "url": "https://github.com/Haselnussbomber/MogMogCheck/issues",
+   "checked": "2026-12-31"
+  },
+  "Haselnussbomber/ScrollableTabs": {
+   "url": "https://github.com/Haselnussbomber/ScrollableTabs/issues",
+   "checked": "2026-12-31"
+  },
+  "Haselnussbomber/ShopItemIcons": {
+   "url": "https://github.com/Haselnussbomber/ShopItemIcons/issues",
+   "checked": "2026-12-31"
+  },
+  "Haselnussbomber/XivReflex": {
+   "url": "https://github.com/Haselnussbomber/XivReflex/issues",
+   "checked": "2026-12-31"
+  },
+  "Haselnussbomber/YokaiCheck": {
+   "url": "https://github.com/Haselnussbomber/YokaiCheck/issues",
+   "checked": "2026-12-31"
+  },
+  "HatTheTurtle/SAMMIWebhookPlugin": {
+   "url": "https://github.com/HatTheTurtle/SAMMIWebhookPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Helios747/AdaptiveHudPlugin": {
+   "url": "https://github.com/Helios747/AdaptiveHudPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Hiroa/LazyGatherer": {
+   "url": "https://github.com/Hiroa/LazyGatherer/issues",
+   "checked": "2026-12-31"
+  },
+  "Ibcrootbeer/RetainerAlerts": {
+   "url": "https://github.com/Ibcrootbeer/RetainerAlerts/issues",
+   "checked": "2026-12-31"
+  },
+  "Imaginary-Narwhal/GlamourWishlist": {
+   "url": "https://github.com/Imaginary-Narwhal/GlamourWishlist/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/BetterPartyFinder": {
+   "url": "https://github.com/Infiziert90/BetterPartyFinder/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/ChatTwo": {
+   "url": "https://github.com/Infiziert90/ChatTwo/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/DiademCalculator": {
+   "url": "https://github.com/Infiziert90/DiademCalculator/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/Directional": {
+   "url": "https://github.com/Infiziert90/Directional/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/DutyTracker": {
+   "url": "https://github.com/Infiziert90/DutyTracker/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/EurekaTrackerAutoPopper": {
+   "url": "https://github.com/Infiziert90/EurekaTrackerAutoPopper/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/Eventy": {
+   "url": "https://github.com/Infiziert90/Eventy/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/Hunty": {
+   "url": "https://github.com/Infiziert90/Hunty/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/MBHistory": {
+   "url": "https://github.com/Infiziert90/MBHistory/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/MOActionPlugin": {
+   "url": "https://github.com/Infiziert90/MOActionPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/OpenerCreator": {
+   "url": "https://github.com/Infiziert90/OpenerCreator/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/PlayerTrack": {
+   "url": "https://github.com/Infiziert90/PlayerTrack/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/ReadyCheckHelper": {
+   "url": "https://github.com/Infiziert90/ReadyCheckHelper/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/StackSellPrice": {
+   "url": "https://github.com/Infiziert90/StackSellPrice/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/SubmarineTracker": {
+   "url": "https://github.com/Infiziert90/SubmarineTracker/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/TrackyTrack": {
+   "url": "https://github.com/Infiziert90/TrackyTrack/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/XIVLogger": {
+   "url": "https://github.com/Infiziert90/XIVLogger/issues",
+   "checked": "2026-12-31"
+  },
+  "Infiziert90/xivFaderPlugin": {
+   "url": "https://github.com/Infiziert90/xivFaderPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "InitialDet/TargetFurniture": {
+   "url": "https://github.com/InitialDet/TargetFurniture/issues",
+   "checked": "2026-12-31"
+  },
+  "ItsBexy/CrossUp": {
+   "url": "https://github.com/ItsBexy/CrossUp/issues",
+   "checked": "2026-12-31"
+  },
+  "ItsLunaYup/xivlauncher_physics_plugin": {
+   "url": "https://github.com/ItsLunaYup/xivlauncher_physics_plugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Jaksuhn/Automaton": {
+   "url": "https://github.com/Jaksuhn/ffxiv-bundleoftweaks/issues",
+   "checked": "2026-12-31"
+  },
+  "Jaksuhn/SomethingNeedDoing": {
+   "url": "https://github.com/Jaksuhn/SomethingNeedDoing/issues",
+   "checked": "2026-12-31"
+  },
+  "Jaksuhn/ffxiv_glamourlog": {
+   "url": "https://github.com/Jaksuhn/ffxiv_glamourlog/issues",
+   "checked": "2026-12-31"
+  },
+  "Jrogo7/VenueManager": {
+   "url": "https://github.com/Jrogo7/VenueManager/issues",
+   "checked": "2026-12-31"
+  },
+  "Jukkales/HoardFarm": {
+   "url": "https://github.com/Jukkales/HoardFarm/issues",
+   "checked": "2026-12-31"
+  },
+  "Jukkales/NecroLens": {
+   "url": "https://github.com/Jukkales/NecroLens/issues",
+   "checked": "2026-12-31"
+  },
+  "Kagekazu/QuickTransfer": {
+   "url": "https://github.com/Kagekazu/QuickTransfer/issues",
+   "checked": "2026-12-31"
+  },
+  "Kagekazu/Reliquary": {
+   "url": "https://github.com/Kagekazu/Reliquary/issues",
+   "checked": "2026-12-31"
+  },
+  "KangasZ/BattleLog": {
+   "url": "https://github.com/KangasZ/BattleLog/issues",
+   "checked": "2026-12-31"
+  },
+  "KangasZ/EurekaHelper": {
+   "url": "https://github.com/KangasZ/EurekaHelper/issues",
+   "checked": "2026-12-31"
+  },
+  "KangasZ/KangasTweaks": {
+   "url": "https://github.com/KangasZ/KangasTweaks/issues",
+   "checked": "2026-12-31"
+  },
+  "KangasZ/RadarPlugin": {
+   "url": "https://github.com/KangasZ/RadarPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "KangasZ/SkipCutscene": {
+   "url": "https://github.com/KangasZ/SkipCutscene/issues",
+   "checked": "2026-12-31"
+  },
+  "KangasZ/UIAntiAfkKick": {
+   "url": "https://github.com/KangasZ/UIAntiAfkKick/issues",
+   "checked": "2026-12-31"
+  },
+  "KazWolfe/XIVBatteryGauge": {
+   "url": "https://github.com/KazWolfe/XIVBatteryGauge/issues",
+   "checked": "2026-12-31"
+  },
+  "KazWolfe/XIVDeck": {
+   "url": "https://github.com/KazWolfe/XIVDeck/issues",
+   "checked": "2026-12-31"
+  },
+  "KhloeLeclair/GearsetHelperPlugin": {
+   "url": "https://github.com/KhloeLeclair/GearsetHelperPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "KhloeLeclair/WTSync": {
+   "url": "https://github.com/KhloeLeclair/WTSync/issues",
+   "checked": "2026-12-31"
+  },
+  "Kichiro42/SphereBag": {
+   "url": "https://github.com/Kichiro42/SphereBag/issues",
+   "checked": "2026-12-31"
+  },
+  "Knightmore/Henchman": {
+   "url": "https://github.com/Knightmore/Henchman/issues",
+   "checked": "2026-12-31"
+  },
+  "Knightmore/Knightshopper": {
+   "url": "https://github.com/Knightmore/Knightshopper/issues",
+   "checked": "2026-12-31"
+  },
+  "Knightmore/MogVault": {
+   "url": "https://github.com/Knightmore/MogVault/issues",
+   "checked": "2026-12-31"
+  },
+  "Koenari/HimbeertoniRaidTool": {
+   "url": "https://github.com/Koenari/HimbeertoniRaidTool/issues",
+   "checked": "2026-12-31"
+  },
+  "Kouzukii/ffxiv-characterstatus-refined": {
+   "url": "https://github.com/Kouzukii/ffxiv-characterstatus-refined/issues",
+   "checked": "2026-12-31"
+  },
+  "Kouzukii/ffxiv-deathrecap": {
+   "url": "https://github.com/Kouzukii/ffxiv-deathrecap/issues",
+   "checked": "2026-12-31"
+  },
+  "Kurochi51/PetScale": {
+   "url": "https://github.com/Kurochi51/PetScale/issues",
+   "checked": "2026-12-31"
+  },
+  "Kurochi51/TickTracker": {
+   "url": "https://github.com/Kurochi51/TickTracker/issues",
+   "checked": "2026-12-31"
+  },
+  "Kyuwu/Entwine": {
+   "url": "https://github.com/Kyuwu/Entwine/issues",
+   "checked": "2026-12-31"
+  },
+  "Kyuwu/Mountify": {
+   "url": "https://github.com/Kyuwu/Mountify/issues",
+   "checked": "2026-12-31"
+  },
+  "LaciSynchroni/client": {
+   "url": "https://github.com/LaciSynchroni/client/issues",
+   "checked": "2026-12-31"
+  },
+  "LeonBlade/BDTHPlugin": {
+   "url": "https://github.com/LeonBlade/BDTHPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "LeontopodiumNivale14/Explorers-Icebox": {
+   "url": "https://github.com/LeontopodiumNivale14/Explorers-Icebox/issues",
+   "checked": "2026-12-31"
+  },
+  "LeontopodiumNivale14/Gather-Chill": {
+   "url": "https://github.com/LeontopodiumNivale14/Gather-Chill/issues",
+   "checked": "2026-12-31"
+  },
+  "LeontopodiumNivale14/Ices-Cosmic-Exploration": {
+   "url": "https://github.com/LeontopodiumNivale14/Ices-Cosmic-Exploration/issues",
+   "checked": "2026-12-31"
+  },
+  "LeontopodiumNivale14/LeveItAlone": {
+   "url": "https://github.com/LeontopodiumNivale14/ChilledLeves/issues",
+   "checked": "2026-12-31"
+  },
+  "Limiana/DynamicBridgeStandalone": {
+   "url": "https://github.com/Limiana/DynamicBridgeStandalone/issues",
+   "checked": "2026-12-31"
+  },
+  "Limiana/EnemyListDebuffs": {
+   "url": "https://github.com/Limiana/EnemyListDebuffs/issues",
+   "checked": "2026-12-31"
+  },
+  "LittleNightmare/UsedName": {
+   "url": "https://github.com/LittleNightmare/UsedName/issues",
+   "checked": "2026-12-31"
+  },
+  "Lovasz-Akos/DispellerPlugin": {
+   "url": "https://github.com/Lovasz-Akos/DispellerPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Lynesth/BetterTargetingSystem": {
+   "url": "https://github.com/MKhayle/BetterTargetingSystem/issues",
+   "checked": "2026-12-31"
+  },
+  "MKhayle/DeviceChangeFix": {
+   "url": "https://github.com/MKhayle/DeviceChangeFix/issues",
+   "checked": "2026-12-31"
+  },
+  "MKhayle/NamingWay": {
+   "url": "https://github.com/MKhayle/NamingWay/issues",
+   "checked": "2026-12-31"
+  },
+  "MKhayle/XIVUncombo": {
+   "url": "https://github.com/MKhayle/XIVUncombo/issues",
+   "checked": "2026-12-31"
+  },
+  "MKhayle/XivComboPlugin": {
+   "url": "https://github.com/MKhayle/XivComboPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "MapleHinata/Dalamud.FullscreenCutscenes": {
+   "url": "https://github.com/MapleHinata/Dalamud.FullscreenCutscenes/issues",
+   "checked": "2026-12-31"
+  },
+  "MapleHinata/Dalamud.LoadingImage": {
+   "url": "https://github.com/MapleHinata/Dalamud.LoadingImage/issues",
+   "checked": "2026-12-31"
+  },
+  "MapleRecall/AcrylicXIV": {
+   "url": "https://github.com/MapleRecall/AcrylicXIV/issues",
+   "checked": "2026-12-31"
+  },
+  "Mary-Usagi/FFXIV-HUDLayoutHelper": {
+   "url": "https://github.com/Mary-Usagi/FFXIV-HUDLayoutHelper/issues",
+   "checked": "2026-12-31"
+  },
+  "MeiHasCrashed/OhHey": {
+   "url": "https://github.com/MeiHasCrashed/OhHey/issues",
+   "checked": "2026-12-31"
+  },
+  "Meisterlala/NekoFans": {
+   "url": "https://github.com/Meisterlala/NekoFans/issues",
+   "checked": "2026-12-31"
+  },
+  "MidoriKami/ChillFrames": {
+   "url": "https://github.com/MidoriKami/ChillFrames/issues",
+   "checked": "2026-12-31"
+  },
+  "MidoriKami/CurrencyAlert": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "MidoriKami/DailyDuty": {
+   "url": "https://github.com/MidoriKami/DailyDuty/issues",
+   "checked": "2026-12-31"
+  },
+  "MidoriKami/ExpandedHotbars": {
+   "url": "https://github.com/MidoriKami/ExpandedHotbars/issues",
+   "checked": "2026-12-31"
+  },
+  "MidoriKami/FauxHollowsSolver": {
+   "url": "https://github.com/Glorou/EzFauxHollows/issues",
+   "checked": "2026-12-31"
+  },
+  "MidoriKami/HUDUnlimited": {
+   "url": "https://github.com/MidoriKami/HUDUnlimited/issues",
+   "checked": "2026-12-31"
+  },
+  "MidoriKami/HotbarUnlimited": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "MidoriKami/NoTankYou": {
+   "url": "https://github.com/MidoriKami/NoTankYou/issues",
+   "checked": "2026-12-31"
+  },
+  "MidoriKami/SortaKinda": {
+   "url": "https://github.com/MidoriKami/SortaKinda/issues",
+   "checked": "2026-12-31"
+  },
+  "MidoriKami/VanillaPlus": {
+   "url": "https://github.com/MidoriKami/VanillaPlus/issues",
+   "checked": "2026-12-31"
+  },
+  "MidoriKami/WhoAmIAgain": {
+   "url": "https://github.com/MKhayle/WhoAmIAgain/issues",
+   "checked": "2026-12-31"
+  },
+  "MidoriKami/WondrousTailsSolver": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "Mistakingly/TargetDebuffs": {
+   "url": "https://github.com/Mistakingly/TargetDebuffs/issues",
+   "checked": "2026-12-31"
+  },
+  "Miu-B/PullToOBS": {
+   "url": "https://github.com/Miu-B/PullToOBS/issues",
+   "checked": "2026-12-31"
+  },
+  "Miu-B/rec-cue": {
+   "url": "https://github.com/Miu-B/rec-cue/issues",
+   "checked": "2026-12-31"
+  },
+  "MythicPalette/Wordsmith-DalamudPlugin": {
+   "url": "https://github.com/MythicPalette/Wordsmith-DalamudPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "NadyaNayme/TidyChat": {
+   "url": "https://github.com/NadyaNayme/TidyChat/issues",
+   "checked": "2026-12-31"
+  },
+  "Nainaiowo/better-deaths": {
+   "url": "https://github.com/Nainaiowo/better-deaths/issues",
+   "checked": "2026-12-31"
+  },
+  "Nainaiowo/chibi-chaos": {
+   "url": "https://github.com/Nainaiowo/chibi-chaos/issues",
+   "checked": "2026-12-31"
+  },
+  "Nainaiowo/dmu-mits": {
+   "url": "https://github.com/Nainaiowo/dmu-mits/issues",
+   "checked": "2026-12-31"
+  },
+  "Nainaiowo/dmu-p4-debuff-helper": {
+   "url": "https://github.com/Nainaiowo/dmu-p4-debuff-helper/issues",
+   "checked": "2026-12-31"
+  },
+  "NeNeppie/AvantGarde": {
+   "url": "https://github.com/NeNeppie/AvantGarde/issues",
+   "checked": "2026-12-31"
+  },
+  "NeNeppie/LightsCameraAction": {
+   "url": "https://github.com/NeNeppie/LightsCameraAction/issues",
+   "checked": "2026-12-31"
+  },
+  "NeoGriever/ActiveVenueFinder": {
+   "url": "https://github.com/NeoGriever/ActiveVenueFinder/issues",
+   "checked": "2026-12-31"
+  },
+  "NeoGriever/AetherGotchi": {
+   "url": "https://github.com/NeoGriever/AetherGotchi/issues",
+   "checked": "2026-12-31"
+  },
+  "NeoGriever/BlackJackButtler": {
+   "url": "https://github.com/NeoGriever/BlackJackButtler/issues",
+   "checked": "2026-12-31"
+  },
+  "NeoGriever/Burnout": {
+   "url": "https://github.com/NeoGriever/Burnout/issues",
+   "checked": "2026-12-31"
+  },
+  "NeoGriever/GreetyGreeter": {
+   "url": "https://github.com/NeoGriever/GreetyGreeter/issues",
+   "checked": "2026-12-31"
+  },
+  "NeoGriever/IAmReady": {
+   "url": "https://github.com/NeoGriever/IAmReady/issues",
+   "checked": "2026-12-31"
+  },
+  "NeoGriever/Saru": {
+   "url": "https://github.com/NeoGriever/Saru/issues",
+   "checked": "2026-12-31"
+  },
+  "NeoGriever/Shoutrunner": {
+   "url": "https://github.com/NeoGriever/Shoutrunner/issues",
+   "checked": "2026-12-31"
+  },
+  "NeoGriever/ThrowCrapOut": {
+   "url": "https://github.com/NeoGriever/ThrowCrapOut/issues",
+   "checked": "2026-12-31"
+  },
+  "Nepharyas/a_realm_reorganized": {
+   "url": "https://github.com/Nepharyas/a_realm_reorganized/issues",
+   "checked": "2026-12-31"
+  },
+  "Nerifyra/RpUtils": {
+   "url": "https://github.com/Nerifyra/RpUtils/issues",
+   "checked": "2026-12-31"
+  },
+  "NetStyx/ARealmRepopulated": {
+   "url": "https://github.com/NetStyx/ARealmRepopulated/issues",
+   "checked": "2026-12-31"
+  },
+  "Nexaii/FCCH": {
+   "url": "https://github.com/Nexaii/FCCH/issues",
+   "checked": "2026-12-31"
+  },
+  "Nexaii/Mogmail": {
+   "url": "https://github.com/Nexaii/Mogmail/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/AntiAfkKick": {
+   "url": "https://github.com/NightmareXIV/AntiAfkKick/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/Battlevest": {
+   "url": "https://github.com/NightmareXIV/Battlevest/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/CashFlow": {
+   "url": "https://github.com/NightmareXIV/CashFlow/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/EnmityHp": {
+   "url": "https://github.com/NightmareXIV/EnmityHp/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/HuntTrainAssistant": {
+   "url": "https://github.com/NightmareXIV/HuntTrainAssistant/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/JustBackup": {
+   "url": "https://github.com/NightmareXIV/JustBackup/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/Lifestream": {
+   "url": "https://github.com/NightmareXIV/Lifestream/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/MaskedCarnivale": {
+   "url": "https://github.com/NightmareXIV/MaskedCarnivale/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/Mini": {
+   "url": "https://github.com/NightmareXIV/Mini/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/NotificationMaster": {
+   "url": "https://github.com/NightmareXIV/NotificationMaster/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/Prioritizer": {
+   "url": "https://github.com/NightmareXIV/Prioritizer/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/QuestAWAY": {
+   "url": "https://github.com/NightmareXIV/QuestAWAY/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/SelectString": {
+   "url": "https://github.com/NightmareXIV/SelectString/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/StandalonePluginManager": {
+   "url": "https://github.com/NightmareXIV/StandalonePluginManager/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/Stylist": {
+   "url": "https://github.com/NightmareXIV/Stylist/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/TextAdvance": {
+   "url": "https://github.com/NightmareXIV/TextAdvance/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/UnloadErrorFuckOff": {
+   "url": "https://github.com/NightmareXIV/UnloadErrorFuckOff/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/WExtras": {
+   "url": "https://github.com/NightmareXIV/WExtras/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/Weatherman": {
+   "url": "https://github.com/NightmareXIV/Weatherman/issues",
+   "checked": "2026-12-31"
+  },
+  "NightmareXIV/XIVInstantMessenger": {
+   "url": "https://github.com/NightmareXIV/XIVInstantMessenger/issues",
+   "checked": "2026-12-31"
+  },
+  "Noctrepo/NoPolice": {
+   "url": "https://github.com/Noctrepo/NoPolice/issues",
+   "checked": "2026-12-31"
+  },
+  "Noevain/NoSoliciting": {
+   "url": "https://github.com/Noevain/NoSoliciting/issues",
+   "checked": "2026-12-31"
+  },
+  "NotNite/DistantSeas": {
+   "url": "https://github.com/NotNite/DistantSeas/issues",
+   "checked": "2026-12-31"
+  },
+  "NotNite/Linkpearl": {
+   "url": "https://github.com/NotNite/Linkpearl/issues",
+   "checked": "2026-12-31"
+  },
+  "NotNite/MoonbaseOmega": {
+   "url": "https://github.com/NotNite/MoonbaseOmega/issues",
+   "checked": "2026-12-31"
+  },
+  "NotNite/OfDungeonsDeep": {
+   "url": "https://github.com/NotNite/OfDungeonsDeep/issues",
+   "checked": "2026-12-31"
+  },
+  "NotNite/ReSanctuary": {
+   "url": "https://github.com/NotNite/ReSanctuary/issues",
+   "checked": "2026-12-31"
+  },
+  "NotNite/cl_showpos": {
+   "url": "https://github.com/NotNite/cl_showpos/issues",
+   "checked": "2026-12-31"
+  },
+  "OOFGamesss/AethericFlow": {
+   "url": "https://github.com/OOFGamesss/AethericFlow/issues",
+   "checked": "2026-12-31"
+  },
+  "OOFGamesss/BardicMemory": {
+   "url": "https://github.com/OOFGamesss/BardicMemory/issues",
+   "checked": "2026-12-31"
+  },
+  "OOFGamesss/ChocoboRacing": {
+   "url": "https://github.com/OOFGamesss/ChocoboRacing/issues",
+   "checked": "2026-12-31"
+  },
+  "OOFGamesss/GambaWhere": {
+   "url": "https://github.com/OOFGamesss/GambaWhere/issues",
+   "checked": "2026-12-31"
+  },
+  "OOFGamesss/MiniGamesEmporium": {
+   "url": "https://github.com/OOFGamesss/MiniGamesEmporium/issues",
+   "checked": "2026-12-31"
+  },
+  "OOFGamesss/TruthOrDare": {
+   "url": "https://github.com/OOFGamesss/TruthOrDare/issues",
+   "checked": "2026-12-31"
+  },
+  "OhKannaDuh/BOCCHI": {
+   "url": "https://github.com/OhKannaDuh/BOCCHI/issues",
+   "checked": "2026-12-31"
+  },
+  "Olaren15/ffxiv-easy-translate": {
+   "url": "https://github.com/Olaren15/ffxiv-easy-translate/issues",
+   "checked": "2026-12-31"
+  },
+  "Olaren15/ffxiv-status-contrast": {
+   "url": "https://github.com/Olaren15/ffxiv-status-contrast/issues",
+   "checked": "2026-12-31"
+  },
+  "Ottermandias/Accountant": {
+   "url": "https://github.com/Ottermandias/Accountant/issues",
+   "checked": "2026-12-31"
+  },
+  "Ottermandias/ChatAlerts": {
+   "url": "https://github.com/Ottermandias/ChatAlerts/issues",
+   "checked": "2026-12-31"
+  },
+  "Ottermandias/GatherBuddy": {
+   "url": "https://github.com/Ottermandias/GatherBuddy/issues",
+   "checked": "2026-12-31"
+  },
+  "Ottermandias/Glamourer": {
+   "url": "https://github.com/Ottermandias/Glamourer/issues",
+   "checked": "2026-12-31"
+  },
+  "Ottermandias/RezPls": {
+   "url": "https://github.com/Ottermandias/RezPls/issues",
+   "checked": "2026-12-31"
+  },
+  "PYRiTEmonark/PartyListExtras": {
+   "url": "https://github.com/PYRiTEmonark/PartyListExtras/issues",
+   "checked": "2026-12-31"
+  },
+  "PassiveModding/Meddle": {
+   "url": "https://github.com/PassiveModding/Meddle/issues",
+   "checked": "2026-12-31"
+  },
+  "PinkKittyCatte/LapCatCounter": {
+   "url": "https://github.com/PinkKittyCatte/LapCatCounter/issues",
+   "checked": "2026-12-31"
+  },
+  "Populo/RetainerSales": {
+   "url": "https://github.com/Populo/RetainerSales/issues",
+   "checked": "2026-12-31"
+  },
+  "ProjectChronofoil/Chronofoil.Plugin": {
+   "url": "https://github.com/ProjectChronofoil/Chronofoil.Plugin/issues",
+   "checked": "2026-12-31"
+  },
+  "ProjectMimer/xivr": {
+   "url": "https://github.com/ProjectMimer/xivr/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/Artisan": {
+   "url": "https://github.com/PunishXIV/Artisan/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/AutoHook": {
+   "url": "https://github.com/PunishXIV/AutoHook/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/AutoRetainer": {
+   "url": "https://github.com/PunishXIV/AutoRetainer/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/Avarice": {
+   "url": "https://github.com/PunishXIV/Avarice/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/LazyLoot": {
+   "url": "https://github.com/PunishXIV/LazyLoot/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/MappingTheRealm": {
+   "url": "https://github.com/PunishXIV/MappingTheRealm/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/MeowNET": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/Orbwalker": {
+   "url": "https://github.com/PunishXIV/Orbwalker/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/Palantir": {
+   "url": "https://github.com/PunishXIV/Palantir/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/PandorasBox": {
+   "url": "https://github.com/PunishXIV/PandorasBox/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/Questionable": {
+   "url": "https://github.com/PunishXIV/Questionable/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/Saucy": {
+   "url": "https://github.com/PunishXIV/Saucy/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/Splatoon": {
+   "url": "https://github.com/PunishXIV/Splatoon/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/WrathCombo": {
+   "url": "https://github.com/PunishXIV/WrathCombo/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishXIV/YesAlready": {
+   "url": "https://github.com/PunishXIV/YesAlready/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishedPineapple/Distance": {
+   "url": "https://github.com/PunishedPineapple/Distance/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishedPineapple/ItemUse": {
+   "url": "https://github.com/PunishedPineapple/ItemUse/issues",
+   "checked": "2026-12-31"
+  },
+  "PunishedPineapple/WhatDidYouSay": {
+   "url": "https://github.com/PunishedPineapple/WhatDidYouSay/issues",
+   "checked": "2026-12-31"
+  },
+  "Pythyu/WhereIsMyMouse": {
+   "url": "https://github.com/Pythyu/WhereIsMyMouse/issues",
+   "checked": "2026-12-31"
+  },
+  "RajahOmen/BisBuddy": {
+   "url": "https://github.com/RajahOmen/BisBuddy/issues",
+   "checked": "2026-12-31"
+  },
+  "RajahOmen/Karaoke": {
+   "url": "https://github.com/RajahOmen/Karaoke/issues",
+   "checked": "2026-12-31"
+  },
+  "RayaSerahill/BetterDiscordRichpresence": {
+   "url": "https://github.com/RayaSerahill/BetterDiscordRichpresence/issues",
+   "checked": "2026-12-31"
+  },
+  "ReMakePlace/plugin": {
+   "url": "https://github.com/ReMakePlace/plugin/issues",
+   "checked": "2026-12-31"
+  },
+  "RedMage1993/MimicryHelper": {
+   "url": "https://github.com/RedMage1993/MimicryHelper/issues",
+   "checked": "2026-12-31"
+  },
+  "RenNagasaki/Echokraut": {
+   "url": "https://github.com/RenNagasaki/Echokraut/issues",
+   "checked": "2026-12-31"
+  },
+  "RenNagasaki/Echorama": {
+   "url": "https://github.com/RenNagasaki/Echorama/issues",
+   "checked": "2026-12-31"
+  },
+  "RenNagasaki/Echosync": {
+   "url": "https://github.com/RenNagasaki/Echosync/issues",
+   "checked": "2026-12-31"
+  },
+  "RenNagasaki/FFXIVActionEffectRange": {
+   "url": "https://github.com/RenNagasaki/FFXIVActionEffectRange/issues",
+   "checked": "2026-12-31"
+  },
+  "Ricimon/FFXIV-ProximityVoiceChat": {
+   "url": "https://github.com/Ricimon/FFXIV-ProximityVoiceChat/issues",
+   "checked": "2026-12-31"
+  },
+  "Ricimon/FFXIV-RaidsRewritten": {
+   "url": "https://github.com/Ricimon/FFXIV-RaidsRewritten/issues",
+   "checked": "2026-12-31"
+  },
+  "Ricimon/FFXIV-SmartPings": {
+   "url": "https://github.com/Ricimon/FFXIV-SmartPings/issues",
+   "checked": "2026-12-31"
+  },
+  "RokasKil/EmoteLog": {
+   "url": "https://github.com/RokasKil/EmoteLog/issues",
+   "checked": "2026-12-31"
+  },
+  "RokasKil/MountTilt": {
+   "url": "https://github.com/RokasKil/MountTilt/issues",
+   "checked": "2026-12-31"
+  },
+  "RokasKil/SteamRecordingEnhanced": {
+   "url": "https://github.com/RokasKil/SteamRecordingEnhanced/issues",
+   "checked": "2026-12-31"
+  },
+  "RokasKil/TitleEdit": {
+   "url": "https://github.com/RokasKil/TitleEdit/issues",
+   "checked": "2026-12-31"
+  },
+  "RulHolos/Bartender": {
+   "url": "https://github.com/Muniilu/Bartender/issues",
+   "checked": "2026-12-31"
+  },
+  "RulHolos/Mount-Binder": {
+   "url": "https://github.com/Muniilu/Mount-Binder/issues",
+   "checked": "2026-12-31"
+  },
+  "Ryan-RH/GearsetSort": {
+   "url": "https://github.com/Ryan-RH/GearsetSort/issues",
+   "checked": "2026-12-31"
+  },
+  "Saevath/CrystalRadio": {
+   "url": "https://github.com/Saevath/CrystalRadio/issues",
+   "checked": "2026-12-31"
+  },
+  "SalvatoreDevelopment/AetherFM": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "SamuelSapp/FastWaymarksPlugin": {
+   "url": "https://github.com/SamuelSapp/FastWaymarksPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Samuelkaa/MountCollectioner": {
+   "url": "https://github.com/Samuelkaa/MountCollectioner/issues",
+   "checked": "2026-12-31"
+  },
+  "ScareCrowLegion/ChatterShade": {
+   "url": "https://github.com/ScareCrowLegion/ChatterShade/issues",
+   "checked": "2026-12-31"
+  },
+  "ScareCrowLegion/QuestTextRecolor": {
+   "url": "https://github.com/ScareCrowLegion/QuestTextRecolor/issues",
+   "checked": "2026-12-31"
+  },
+  "Sebane1/AQuestReborn": {
+   "url": "https://github.com/Sebane1/AQuestReborn/issues",
+   "checked": "2026-12-31"
+  },
+  "Sebane1/DragAndDropTexturing": {
+   "url": "https://github.com/Sebane1/DragAndDropTexturing/issues",
+   "checked": "2026-12-31"
+  },
+  "Sebane1/RoleplayingVoiceDalamud": {
+   "url": "https://github.com/Sebane1/RoleplayingVoiceDalamud/issues",
+   "checked": "2026-12-31"
+  },
+  "Sebane1/XivMediaPlayer": {
+   "url": "https://github.com/Sebane1/XivMediaPlayer/issues",
+   "checked": "2026-12-31"
+  },
+  "Seventhxiv/Collections": {
+   "url": "https://github.com/Seventhxiv/Collections/issues",
+   "checked": "2026-12-31"
+  },
+  "Sevii77/aetherment": {
+   "url": "https://github.com/Sevii77/aetherment/issues",
+   "checked": "2026-12-31"
+  },
+  "Sevii77/properhousing": {
+   "url": "https://github.com/Sevii77/properhousing/issues",
+   "checked": "2026-12-31"
+  },
+  "SheepGoMeh/CrowdFix": {
+   "url": "https://github.com/SheepGoMeh/CrowdFix/issues",
+   "checked": "2026-12-31"
+  },
+  "SheepGoMeh/HuntBuddy": {
+   "url": "https://github.com/SheepGoMeh/HuntBuddy/issues",
+   "checked": "2026-12-31"
+  },
+  "SheepGoMeh/VisibilityPlugin": {
+   "url": "https://github.com/SheepGoMeh/VisibilityPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Sidiousious/musical-guide": {
+   "url": "https://github.com/yfthbr/musical-guide/issues",
+   "checked": "2026-12-31"
+  },
+  "Skyde789/GlamSwapCommandPlugin": {
+   "url": "https://github.com/Skyde789/GlamSwapCommandPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Sohtoren/Altoholic": {
+   "url": "https://github.com/Sohtoren/Altoholic/issues",
+   "checked": "2026-12-31"
+  },
+  "Soreepeong/FFXIV-FontChanger": {
+   "url": "https://github.com/Soreepeong/FFXIV-FontChanger/issues",
+   "checked": "2026-12-31"
+  },
+  "SpheneDev/ShrinkU": {
+   "url": "https://github.com/SpheneDev/ShrinkU/issues",
+   "checked": "2026-12-31"
+  },
+  "SpheneDev/SpheneClient": {
+   "url": "https://github.com/SpheneDev/SpheneClient/issues",
+   "checked": "2026-12-31"
+  },
+  "Styr1x/Browsingway": {
+   "url": "https://github.com/Styr1x/Browsingway/issues",
+   "checked": "2026-12-31"
+  },
+  "TheDeathDragon/SkinTattoo": {
+   "url": "https://github.com/TheDeathDragon/SkinTattoo/issues",
+   "checked": "2026-12-31"
+  },
+  "TheRedheadedWitch/FashionReport": {
+   "url": "https://github.com/TheRedheadedWitch/FashionReport/issues",
+   "checked": "2026-12-31"
+  },
+  "TheRedheadedWitch/SRankAssistant": {
+   "url": "https://github.com/TheRedheadedWitch/SRankAssistant/issues",
+   "checked": "2026-12-31"
+  },
+  "TheRedheadedWitch/TrainConductor": {
+   "url": "https://github.com/TheRedheadedWitch/TrainConductor/issues",
+   "checked": "2026-12-31"
+  },
+  "Tischel/ActionTimeline": {
+   "url": "https://github.com/Tischel/ActionTimeline/issues",
+   "checked": "2026-12-31"
+  },
+  "Tischel/NOTED": {
+   "url": "https://github.com/Tischel/NOTED/issues",
+   "checked": "2026-12-31"
+  },
+  "Tischel/TPie": {
+   "url": "https://github.com/Tischel/TPie/issues",
+   "checked": "2026-12-31"
+  },
+  "TomestoneGG/Dalamud.Tomestone": {
+   "url": "https://github.com/TomestoneGG/Dalamud.Tomestone/issues",
+   "checked": "2026-12-31"
+  },
+  "UnknownX7/ARealmRecorded": {
+   "url": "https://github.com/UnknownX7/ARealmRecorded/issues",
+   "checked": "2026-12-31"
+  },
+  "UnknownX7/Cammy": {
+   "url": "https://github.com/UnknownX7/Cammy/issues",
+   "checked": "2026-12-31"
+  },
+  "UnknownX7/DalamudRepoBrowser": {
+   "url": "https://github.com/UnknownX7/DalamudRepoBrowser/issues",
+   "checked": "2026-12-31"
+  },
+  "UnknownX7/Fractionality": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "UnknownX7/NoClippy": {
+   "url": "https://github.com/UnknownX7/NoClippy/issues",
+   "checked": "2026-12-31"
+  },
+  "UnknownX7/OOBlugin": {
+   "url": "https://github.com/UnknownX7/OOBlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "UnknownX7/QoLBar": {
+   "url": "https://github.com/UnknownX7/QoLBar/issues",
+   "checked": "2026-12-31"
+  },
+  "UnknownX7/ReAction": {
+   "url": "https://github.com/UnknownX7/ReAction/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/Chaperone": {
+   "url": "https://github.com/Valiice/Chaperone/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/Chatterbox": {
+   "url": "https://github.com/Valiice/Chatterbox/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/Culprit": {
+   "url": "https://github.com/Valiice/Culprit/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/DiscordChatWebhook": {
+   "url": "https://github.com/Valiice/DiscordChatWebhook/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/DupeFinder": {
+   "url": "https://github.com/Valiice/DupeFinder/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/EmoteReactor": {
+   "url": "https://github.com/Valiice/EmoteReactor/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/FoxyJumpscare": {
+   "url": "https://github.com/Valiice/FoxyJumpscare/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/JobAutoSwitcher": {
+   "url": "https://github.com/Valiice/JobAutoSwitcher/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/LootTracker": {
+   "url": "https://github.com/Valiice/LootTracker/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/MitRecap": {
+   "url": "https://github.com/Valiice/MitRecap/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/PlatePeek": {
+   "url": "https://github.com/Valiice/PlatePeek/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/ProvokeCounter": {
+   "url": "https://github.com/Valiice/ProvokeCounter/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/RaceFilter": {
+   "url": "https://github.com/Valiice/RaceFilter/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/RelicRoute": {
+   "url": "https://github.com/Valiice/RelicRoute/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/ReportHelper": {
+   "url": "https://github.com/Valiice/ReportHelper/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/RetainerInventoryPrice": {
+   "url": "https://github.com/Valiice/RetainerInventoryPrice/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/RollCall": {
+   "url": "https://github.com/Valiice/RollCall/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/SmartExpertDelivery": {
+   "url": "https://github.com/Valiice/SmartExpertDelivery/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/SpotifyHonorific": {
+   "url": "https://github.com/Valiice/SpotifyHonorific/issues",
+   "checked": "2026-12-31"
+  },
+  "Valiice/TomFoolery": {
+   "url": "https://github.com/Valiice/TomFoolery/issues",
+   "checked": "2026-12-31"
+  },
+  "VariableVixen/AutoMountBGM": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "VariableVixen/BetterFateList": {
+   "url": "https://github.com/VariableVixen/BetterFateList/issues",
+   "checked": "2026-12-31"
+  },
+  "VariableVixen/PositionalAssistant": {
+   "url": "https://github.com/VariableVixen/PositionalAssistant/issues",
+   "checked": "2026-12-31"
+  },
+  "VariableVixen/TinyCommands": {
+   "url": "https://github.com/VariableVixen/TinyCommands/issues",
+   "checked": "2026-12-31"
+  },
+  "VariableVixen/WoLua": {
+   "url": "https://github.com/VariableVixen/WoLua/issues",
+   "checked": "2026-12-31"
+  },
+  "VariableVixen/XIVComboPlugin": {
+   "url": "https://github.com/VariableVixen/XIVComboPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "VariableVixen/XivEsp": {
+   "url": "https://github.com/VariableVixen/XivEsp/issues",
+   "checked": "2026-12-31"
+  },
+  "VeraNala/ARDiscard": {
+   "url": "https://github.com/VeraNala/ARDiscard/issues",
+   "checked": "2026-12-31"
+  },
+  "VeraNala/Deliveroo": {
+   "url": "https://github.com/VeraNala/Deliveroo/issues",
+   "checked": "2026-12-31"
+  },
+  "VeraNala/FishNotify": {
+   "url": "https://github.com/VeraNala/FishNotify/issues",
+   "checked": "2026-12-31"
+  },
+  "ViewtifulSlayer/FFXIV-TalkTypewriter": {
+   "url": "https://github.com/ViewtifulSlayer/FFXIV-TalkTypewriter/issues",
+   "checked": "2026-12-31"
+  },
+  "VioletStardustXIV/XivGearExport": {
+   "url": "https://github.com/VioletStardustXIV/XivGearExport/issues",
+   "checked": "2026-12-31"
+  },
+  "WesselKuipers/FCNameColor": {
+   "url": "https://github.com/WesselKuipers/FCNameColor/issues",
+   "checked": "2026-12-31"
+  },
+  "WorkingRobot/Craftimizer": {
+   "url": "https://github.com/WorkingRobot/Craftimizer/issues",
+   "checked": "2026-12-31"
+  },
+  "WorkingRobot/ItemIcons": {
+   "url": "https://github.com/WorkingRobot/ItemIcons/issues",
+   "checked": "2026-12-31"
+  },
+  "XivHub/FeteTimer": {
+   "url": "https://github.com/XivHub/FeteTimer/issues",
+   "checked": "2026-12-31"
+  },
+  "XivHub/Gardener": {
+   "url": "https://github.com/XivHub/Gardener/issues",
+   "checked": "2026-12-31"
+  },
+  "XivHub/GlamourLink": {
+   "url": "https://github.com/XivHub/GlamourLink/issues",
+   "checked": "2026-12-31"
+  },
+  "XivHub/InventoryCleaner": {
+   "url": "https://github.com/XivHub/InventoryCleaner/issues",
+   "checked": "2026-12-31"
+  },
+  "XivHub/RetainerReach": {
+   "url": "https://github.com/XivHub/RetainerReach/issues",
+   "checked": "2026-12-31"
+  },
+  "Xpahtalo/BurntToast": {
+   "url": "https://github.com/Xpahtalo/BurntToast/issues",
+   "checked": "2026-12-31"
+  },
+  "Xpahtalo/Dalamud.CharacterSync": {
+   "url": "https://github.com/Xpahtalo/Dalamud.CharacterSync/issues",
+   "checked": "2026-12-31"
+  },
+  "Xpahtalo/Ffxiv2Mqtt": {
+   "url": "https://github.com/Xpahtalo/Ffxiv2Mqtt/issues",
+   "checked": "2026-12-31"
+  },
+  "YasWorks/GardenMinimal": {
+   "url": "https://github.com/YasWorks/GardenMinimal/issues",
+   "checked": "2026-12-31"
+  },
+  "YuuNoce/ChestDiff": {
+   "url": "https://github.com/YuuNoce/ChestDiff/issues",
+   "checked": "2026-12-31"
+  },
+  "Zeffuro/AbilityAntsPlugin": {
+   "url": "https://github.com/Zeffuro/AbilityAntsPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "Zeffuro/AetherBags": {
+   "url": "https://github.com/Zeffuro/AetherBags/issues",
+   "checked": "2026-12-31"
+  },
+  "Zeffuro/LiteShade": {
+   "url": "https://github.com/Zeffuro/LiteShade/issues",
+   "checked": "2026-12-31"
+  },
+  "Zeffuro/MouseLock": {
+   "url": "https://github.com/Zeffuro/MouseLock/issues",
+   "checked": "2026-12-31"
+  },
+  "Zeffuro/StatusTimers": {
+   "url": "https://github.com/Zeffuro/StatusTimers/issues",
+   "checked": "2026-12-31"
+  },
+  "Zeffuro/ZDs": {
+   "url": "https://github.com/Zeffuro/ZDs/issues",
+   "checked": "2026-12-31"
+  },
+  "ZhyraPlugins/MarketUploader": {
+   "url": "https://github.com/XivHub/MarketUploader/issues",
+   "checked": "2026-12-31"
+  },
+  "ZhyraPlugins/PartyPlanner": {
+   "url": "https://github.com/XivHub/PartyPlanner/issues",
+   "checked": "2026-12-31"
+  },
+  "alydevs/Tourist": {
+   "url": "https://github.com/alydevs/TouristMod/issues",
+   "checked": "2026-12-31"
+  },
+  "anomek/AnoMech": {
+   "url": "https://github.com/anomek/AnoMech/issues",
+   "checked": "2026-12-31"
+  },
+  "anya-hichu/ChatContext": {
+   "url": "https://github.com/anya-hichu/ChatContext/issues",
+   "checked": "2026-12-31"
+  },
+  "anya-hichu/ChatDeathRoll": {
+   "url": "https://github.com/anya-hichu/ChatDeathRoll/issues",
+   "checked": "2026-12-31"
+  },
+  "anya-hichu/DeterministicPose": {
+   "url": "https://github.com/anya-hichu/DeterministicPose/issues",
+   "checked": "2026-12-31"
+  },
+  "anya-hichu/DiscordActivityHonorific": {
+   "url": "https://github.com/anya-hichu/DiscordActivityHonorific/issues",
+   "checked": "2026-12-31"
+  },
+  "anya-hichu/ModSettingCommands": {
+   "url": "https://github.com/anya-hichu/ModSettingCommands/issues",
+   "checked": "2026-12-31"
+  },
+  "anya-hichu/PatMeHonorific": {
+   "url": "https://github.com/anya-hichu/PatMeHonorific/issues",
+   "checked": "2026-12-31"
+  },
+  "anya-hichu/Quack": {
+   "url": "https://github.com/anya-hichu/Quack/issues",
+   "checked": "2026-12-31"
+  },
+  "anya-hichu/RecruitmentRefresher": {
+   "url": "https://github.com/anya-hichu/RecruitmentRefresher/issues",
+   "checked": "2026-12-31"
+  },
+  "anya-hichu/Reggiex": {
+   "url": "https://github.com/anya-hichu/Reggiex/issues",
+   "checked": "2026-12-31"
+  },
+  "apetih/LogogramHelper": {
+   "url": "https://github.com/apetih/LogogramHelper/issues",
+   "checked": "2026-12-31"
+  },
+  "apetih/rtyping": {
+   "url": "https://github.com/apetih/rtyping/issues",
+   "checked": "2026-12-31"
+  },
+  "astraeaffxiv/ToucanTally": {
+   "url": "https://github.com/astraeaffxiv/ToucanTally/issues",
+   "checked": "2026-12-31"
+  },
+  "aventurescence/Understudy": {
+   "url": "https://github.com/aventurescence/Understudy/issues",
+   "checked": "2026-12-31"
+  },
+  "awgil/ffxiv_bossmod": {
+   "url": "https://github.com/awgil/ffxiv_bossmod/issues",
+   "checked": "2026-12-31"
+  },
+  "awgil/ffxiv_visland": {
+   "url": "https://github.com/awgil/ffxiv_visland/issues",
+   "checked": "2026-12-31"
+  },
+  "awgil/vfaux": {
+   "url": "https://github.com/awgil/vfaux/issues",
+   "checked": "2026-12-31"
+  },
+  "beer-psi/NoMouseMoveForward": {
+   "url": "https://github.com/beer-psi/NoMouseMoveForward/issues",
+   "checked": "2026-12-31"
+  },
+  "belzaru17/WorkshopOptimizerPlugin": {
+   "url": "https://github.com/belzaru17/WorkshopOptimizerPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "cairthenn/Redirect": {
+   "url": "https://github.com/cairthenn/Redirect/issues",
+   "checked": "2026-12-31"
+  },
+  "caitlyn-gg/BetterPlaytime": {
+   "url": "https://github.com/caitlyn-gg/BetterPlaytime/issues",
+   "checked": "2026-12-31"
+  },
+  "caitlyn-gg/DeathRoll": {
+   "url": "https://github.com/caitlyn-gg/DeathRoll/issues",
+   "checked": "2026-12-31"
+  },
+  "caitlyn-gg/ExpandedSearchInfo": {
+   "url": "https://github.com/caitlyn-gg/ExpandedSearchInfo/issues",
+   "checked": "2026-12-31"
+  },
+  "caitlyn-gg/Glamaholic": {
+   "url": "https://github.com/caitlyn-gg/Glamaholic/issues",
+   "checked": "2026-12-31"
+  },
+  "caitlyn-gg/InventorySearchBar": {
+   "url": "https://github.com/caitlyn-gg/InventorySearchBar/issues",
+   "checked": "2026-12-31"
+  },
+  "caitlyn-gg/PriceCheck": {
+   "url": "https://github.com/caitlyn-gg/PriceCheck/issues",
+   "checked": "2026-12-31"
+  },
+  "cas-c/WhereAmIAgain": {
+   "url": "https://github.com/cas-c/WhereAmIAgain/issues",
+   "checked": "2026-12-31"
+  },
+  "chalkos/RepairMe": {
+   "url": "https://github.com/chalkos/RepairMe/issues",
+   "checked": "2026-12-31"
+  },
+  "chirpxiv/Globetrotter": {
+   "url": "https://github.com/chirpxiv/Globetrotter/issues",
+   "checked": "2026-12-31"
+  },
+  "chirpxiv/SelfCare": {
+   "url": "https://github.com/chirpxiv/SelfCare/issues",
+   "checked": "2026-12-31"
+  },
+  "chrisk699/ffxiv-chatemotecolor-plugin": {
+   "url": "https://github.com/chrisk699/ffxiv-chatemotecolor-plugin/issues",
+   "checked": "2026-12-31"
+  },
+  "clepix21/BlackjackPlugin": {
+   "url": "https://github.com/clepix21/BlackjackPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "daemitus/XIVComboPlugin": {
+   "url": "https://github.com/MKhayle/XIVComboExpanded/issues",
+   "checked": "2026-12-31"
+  },
+  "danielbrenom/MacroRecorded": {
+   "url": "https://github.com/danielbrenom/MacroRecorded/issues",
+   "checked": "2026-12-31"
+  },
+  "danielbrenom/MonsterLootHunter": {
+   "url": "https://github.com/danielbrenom/MonsterLootHunter/issues",
+   "checked": "2026-12-31"
+  },
+  "danil-mokoena/GardenPilot": {
+   "url": "https://github.com/danil-mokoena/GardenPilot/issues",
+   "checked": "2026-12-31"
+  },
+  "dechamps-chen/DotPosition": {
+   "url": "https://github.com/dechamps-chen/DotPosition/issues",
+   "checked": "2026-12-31"
+  },
+  "delvui/delvui": {
+   "url": "https://github.com/delvui/delvui/issues",
+   "checked": "2026-12-31"
+  },
+  "devckuw/BetterFriendList": {
+   "url": "https://github.com/devckuw/BetterFriendList/issues",
+   "checked": "2026-12-31"
+  },
+  "devckuw/DiscordBotFFXIV": {
+   "url": "https://github.com/devckuw/DiscordBotFFXIV/issues",
+   "checked": "2026-12-31"
+  },
+  "dit-zy/scout-helper": {
+   "url": "https://github.com/dit-zy/scout-helper/issues",
+   "checked": "2026-12-31"
+  },
+  "electr0sheep/ItemVendorLocation": {
+   "url": "https://github.com/electr0sheep/ItemVendorLocation/issues",
+   "checked": "2026-12-31"
+  },
+  "erdelf/AutoDuty": {
+   "url": "https://github.com/erdelf/AutoDuty/issues",
+   "checked": "2026-12-31"
+  },
+  "erdelf/ffxiv_FCTracker": {
+   "url": "https://github.com/erdelf/ffxiv_FCTracker/issues",
+   "checked": "2026-12-31"
+  },
+  "erroch/FFXIVRPEventCalendarPlugin": {
+   "url": "https://github.com/erroch/FFXIVRPEventCalendarPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "ffxivcode/MBT": {
+   "url": "https://github.com/ffxivcode/MBT/issues",
+   "checked": "2026-12-31"
+  },
+  "fieldcontentenjoyer-xiv/ResStackCounter": {
+   "url": "https://github.com/fieldcontentenjoyer-xiv/ResStackCounter/issues",
+   "checked": "2026-12-31"
+  },
+  "fitzchivalrik/compass": {
+   "url": "https://github.com/fitzchivalrik/compass/issues",
+   "checked": "2026-12-31"
+  },
+  "fitzchivalrik/gentletouch": {
+   "url": "https://github.com/fitzchivalrik/gentletouch/issues",
+   "checked": "2026-12-31"
+  },
+  "fmauNeko/MarketBoardPlugin": {
+   "url": "https://github.com/fmauNeko/MarketBoardPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "foophoof/CollectorsAnxiety": {
+   "url": "https://github.com/foophoof/CollectorsAnxiety/issues",
+   "checked": "2026-12-31"
+  },
+  "foophoof/Tourist": {
+   "url": "https://github.com/foophoof/Tourist/issues",
+   "checked": "2026-12-31"
+  },
+  "foophoof/ZodiacBuddy": {
+   "url": "https://github.com/foophoof/ZodiacBuddy/issues",
+   "checked": "2026-12-31"
+  },
+  "gaypotatoemma/StanleyParableXiv": {
+   "url": "https://github.com/gaypotatoemma/StanleyParableXiv/issues",
+   "checked": "2026-12-31"
+  },
+  "ghosy27/Mingi-Synchronos-client": {
+   "url": "https://github.com/ghosy27/Mingi-Synchronos-client/issues",
+   "checked": "2026-12-31"
+  },
+  "gnargle/LPHotbars": {
+   "url": "https://github.com/gnargle/LPHotbars/issues",
+   "checked": "2026-12-31"
+  },
+  "gnargle/NICEDamage": {
+   "url": "https://github.com/gnargle/NICEDamage/issues",
+   "checked": "2026-12-31"
+  },
+  "goaaats/Dalamud.FindAnything": {
+   "url": "https://github.com/goaaats/Dalamud.FindAnything/issues",
+   "checked": "2026-12-31"
+  },
+  "gposingway/Sightseeingway": {
+   "url": "https://github.com/gposingway/Sightseeingway/issues",
+   "checked": "2026-12-31"
+  },
+  "grittyfrog/DutyLootPreview": {
+   "url": "https://github.com/grittyfrog/DutyLootPreview/issues",
+   "checked": "2026-12-31"
+  },
+  "grittyfrog/MacroMate": {
+   "url": "https://github.com/grittyfrog/MacroMate/issues",
+   "checked": "2026-12-31"
+  },
+  "harbingerftw/BetterInBlue": {
+   "url": "https://github.com/harbingerftw/BetterInBlue/issues",
+   "checked": "2026-12-31"
+  },
+  "harbingerftw/BlueMageHelper": {
+   "url": "https://github.com/harbingerftw/BlueMageHelper/issues",
+   "checked": "2026-12-31"
+  },
+  "harbingerftw/Mappy": {
+   "url": "https://github.com/harbingerftw/Mappy/issues",
+   "checked": "2026-12-31"
+  },
+  "hbyunjoe/FFXIV-Lightwarden": {
+   "url": "https://github.com/hbyunjoe/FFXIV-Lightwarden/issues",
+   "checked": "2026-12-31"
+  },
+  "hunter2actual/BigNaelQuotes": {
+   "url": "https://github.com/hunter2actual/BigNaelQuotes/issues",
+   "checked": "2026-12-31"
+  },
+  "img02/HuntHelper": {
+   "url": "https://github.com/img02/HuntHelper/issues",
+   "checked": "2026-12-31"
+  },
+  "in1tiate/Wikilinx-Dalamud": {
+   "url": "https://github.com/in1tiate/Wikilinx-Dalamud/issues",
+   "checked": "2026-12-31"
+  },
+  "iri-impulse/PhotoboothPlugin": {
+   "url": "https://github.com/iri-impulse/PhotoboothPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "iv230/chat-proximity": {
+   "url": "https://github.com/iv230/chat-proximity/issues",
+   "checked": "2026-12-31"
+  },
+  "j0giwa/ComfyLoot": {
+   "url": "https://github.com/j0giwa/ComfyLoot/issues",
+   "checked": "2026-12-31"
+  },
+  "jfraygit/EchoXIV": {
+   "url": "https://github.com/jfraygit/EchoXIV/issues",
+   "checked": "2026-12-31"
+  },
+  "jkchen2/ffxiv-tf2-crit-plugin": {
+   "url": "https://github.com/jkchen2/ffxiv-tf2-crit-plugin/issues",
+   "checked": "2026-12-31"
+  },
+  "jlkeesey/Chatter": {
+   "url": "https://github.com/jlkeesey/Chatter/issues",
+   "checked": "2026-12-31"
+  },
+  "juan-medina/Gubal": {
+   "url": "https://github.com/juan-medina/Gubal/issues",
+   "checked": "2026-12-31"
+  },
+  "juan-medina/ItsUp": {
+   "url": "https://github.com/juan-medina/ItsUp/issues",
+   "checked": "2026-12-31"
+  },
+  "justscribe/g4e_ukrchatsupport": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "kalilistic/Dalamud.Kapture": {
+   "url": "https://github.com/MKhayle/Kapture/issues",
+   "checked": "2026-12-31"
+  },
+  "kalilistic/SillyChat": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "karashiiro/PingPlugin": {
+   "url": "https://github.com/karashiiro/PingPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "karashiiro/SoundSetter": {
+   "url": "https://github.com/karashiiro/SoundSetter/issues",
+   "checked": "2026-12-31"
+  },
+  "karashiiro/TextToTalk": {
+   "url": "https://github.com/karashiiro/TextToTalk/issues",
+   "checked": "2026-12-31"
+  },
+  "kawaii/Chocoholic": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "kawaii/Dropbox": {
+   "url": "https://github.com/kawaii/Dropbox/issues",
+   "checked": "2026-12-31"
+  },
+  "kawaii/Hyperborea": {
+   "url": "https://github.com/kawaii/Hyperborea/issues",
+   "checked": "2026-12-31"
+  },
+  "kawaii/Moodles": {
+   "url": "https://github.com/kawaii/Moodles/issues",
+   "checked": "2026-12-31"
+  },
+  "keifufu/Facade": {
+   "url": "https://github.com/keifufu/Facade/issues",
+   "checked": "2026-12-31"
+  },
+  "keifufu/JobTitles": {
+   "url": "https://github.com/keifufu/JobTitles/issues",
+   "checked": "2026-12-31"
+  },
+  "keifufu/QuestTracker": {
+   "url": "https://github.com/keifufu/QuestTracker/issues",
+   "checked": "2026-12-31"
+  },
+  "keifufu/XivVoices": {
+   "url": "https://github.com/keifufu/XivVoices/issues",
+   "checked": "2026-12-31"
+  },
+  "kelvin124124/ChatTranslated": {
+   "url": "https://github.com/kelvin124124/ChatTranslated/issues",
+   "checked": "2026-12-31"
+  },
+  "keysmashes/MemoryMarker": {
+   "url": "https://github.com/keysmashes/MemoryMarker/issues",
+   "checked": "2026-12-31"
+  },
+  "khamass/Glance": {
+   "url": "https://github.com/khamass/Glance/issues",
+   "checked": "2026-12-31"
+  },
+  "kliff-k/ShanbellsPlugin": {
+   "url": "https://github.com/kliff-k/Shanbells/issues",
+   "checked": "2026-12-31"
+  },
+  "kouzukii/ffxiv-itempatch": {
+   "url": "https://github.com/Kouzukii/ffxiv-whichpatchwasthat/issues",
+   "checked": "2026-12-31"
+  },
+  "kouzukii/ffxiv-priceinsight": {
+   "url": "https://github.com/kouzukii/ffxiv-priceinsight/issues",
+   "checked": "2026-12-31"
+  },
+  "ktisis-tools/Ktisis": {
+   "url": "https://github.com/ktisis-tools/Ktisis/issues",
+   "checked": "2026-12-31"
+  },
+  "ktisis-tools/ffxiv-pathfinder": {
+   "url": "https://github.com/ktisis-tools/ffxiv-pathfinder/issues",
+   "checked": "2026-12-31"
+  },
+  "lackyas/TTD-s-Conditional-Tweaks": {
+   "url": "https://github.com/lackyas/TTD-s-Conditional-Tweaks/issues",
+   "checked": "2026-12-31"
+  },
+  "lichie567/LMeter": {
+   "url": "https://github.com/lichie567/LMeter/issues",
+   "checked": "2026-12-31"
+  },
+  "lnjanos/Dancy": {
+   "url": "https://github.com/lnjanos/Dancy/issues",
+   "checked": "2026-12-31"
+  },
+  "lnjanos/peepingtim": {
+   "url": "https://github.com/lnjanos/peepingtim/issues",
+   "checked": "2026-12-31"
+  },
+  "lnjanos/yueImport": {
+   "url": "https://github.com/lnjanos/yueImport/issues",
+   "checked": "2026-12-31"
+  },
+  "lokinmodar/Echoglossian": {
+   "url": "https://github.com/lokinmodar/Echoglossian/issues",
+   "checked": "2026-12-31"
+  },
+  "loporrit/MareClient": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "mabako/CollectableCalculator": {
+   "url": "https://github.com/mabako/CollectableCalculator/issues",
+   "checked": "2026-12-31"
+  },
+  "mabako/TitleRoulette": {
+   "url": "https://github.com/mabako/TitleRoulette/issues",
+   "checked": "2026-12-31"
+  },
+  "malobear/Barkeep": {
+   "url": "https://github.com/malobear/Barkeep/issues",
+   "checked": "2026-12-31"
+  },
+  "marconsou/deep-dungeon-tracker": {
+   "url": "https://github.com/marconsou/deep-dungeon-tracker/issues",
+   "checked": "2026-12-31"
+  },
+  "marconsou/mp-tick-bar": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "markjsosnowski/OceanFishin": {
+   "url": "https://github.com/markjsosnowski/OceanFishin/issues",
+   "checked": "2026-12-31"
+  },
+  "marzent/IINACT": {
+   "url": "https://github.com/marzent/IINACT/issues",
+   "checked": "2026-12-31"
+  },
+  "mashirochan/FFXIV-BatteryBuddy": {
+   "url": "https://github.com/mashirochan/FFXIV-BatteryBuddy/issues",
+   "checked": "2026-12-31"
+  },
+  "mashirochan/FFXIV-GraceGawker": {
+   "url": "https://github.com/mashirochan/FFXIV-GraceGawker/issues",
+   "checked": "2026-12-31"
+  },
+  "megurte/NiceTitle": {
+   "url": "https://github.com/megurte/NiceTitle/issues",
+   "checked": "2026-12-31"
+  },
+  "megurte/WhichMount": {
+   "url": "https://github.com/megurte/WhichMount/issues",
+   "checked": "2026-12-31"
+  },
+  "meoiswa/MagitekStratagem": {
+   "url": "https://github.com/meoiswa/MagitekStratagem/issues",
+   "checked": "2026-12-31"
+  },
+  "mikelosx/Shrinkage": {
+   "url": "https://github.com/mikelosx/Shrinkage/issues",
+   "checked": "2026-12-31"
+  },
+  "mokocup/OccultCrescentHelper": {
+   "url": "https://github.com/mokocup/OccultCrescentHelper/issues",
+   "checked": "2026-12-31"
+  },
+  "mustafakalash/VanillaHotbarExtender": {
+   "url": "https://github.com/mustafakalash/VanillaHotbarExtender/issues",
+   "checked": "2026-12-31"
+  },
+  "nebel/CurrencyWatchdog": {
+   "url": "https://github.com/nebel/CurrencyWatchdog/issues",
+   "checked": "2026-12-31"
+  },
+  "nebel/xivPartyIcons": {
+   "url": "https://github.com/nebel/xivPartyIcons/issues",
+   "checked": "2026-12-31"
+  },
+  "nesforia/tether": {
+   "url": "https://github.com/nesforia/tether/issues",
+   "checked": "2026-12-31"
+  },
+  "nvrnight/ffxiv-partyfinder-plugin": {
+   "url": "https://github.com/nvrnight/ffxiv-partyfinder-plugin/issues",
+   "checked": "2026-12-31"
+  },
+  "paissaheavyindustries/Chibi-Omega": {
+   "url": "https://github.com/paissaheavyindustries/Chibi-Omega/issues",
+   "checked": "2026-12-31"
+  },
+  "paissaheavyindustries/Lemegeton": {
+   "url": "https://github.com/paissaheavyindustries/Lemegeton/issues",
+   "checked": "2026-12-31"
+  },
+  "paissaheavyindustries/Tallafell": {
+   "url": "https://github.com/paissaheavyindustries/Tallafell/issues",
+   "checked": "2026-12-31"
+  },
+  "paissaheavyindustries/Telesto": {
+   "url": "https://github.com/paissaheavyindustries/Telesto/issues",
+   "checked": "2026-12-31"
+  },
+  "paissaheavyindustries/WheresMouse": {
+   "url": "https://github.com/paissaheavyindustries/WheresMouse/issues",
+   "checked": "2026-12-31"
+  },
+  "pearstopher/FFXIV-Remove-PF-Duplicates": {
+   "url": "https://github.com/pearstopher/FFXIV-Remove-PF-Duplicates/issues",
+   "checked": "2026-12-31"
+  },
+  "perappu/WhoSaidWhatNow": {
+   "url": "https://github.com/perappu/WhoSaidWhatNow/issues",
+   "checked": "2026-12-31"
+  },
+  "perchbirdd/DamageInfoPlugin": {
+   "url": "https://github.com/perchbirdd/DamageInfoPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "perchbirdd/Housemate": {
+   "url": "https://github.com/perchbirdd/Housemate/issues",
+   "checked": "2026-12-31"
+  },
+  "perchbirdd/OrchestrionPlugin": {
+   "url": "https://github.com/perchbirdd/OrchestrionPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "perchbirdd/PrefPro": {
+   "url": "https://github.com/perchbirdd/PrefPro/issues",
+   "checked": "2026-12-31"
+  },
+  "perchbirdd/reslogger2": {
+   "url": "https://github.com/perchbirdd/reslogger2/issues",
+   "checked": "2026-12-31"
+  },
+  "pinapelz/ffxiv-malmstone": {
+   "url": "https://github.com/pinapelz/ffxiv-malmstone/issues",
+   "checked": "2026-12-31"
+  },
+  "pohky/TeleporterPlugin": {
+   "url": "https://github.com/pohky/TeleporterPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "powellad/Toastingway": {
+   "url": "https://github.com/powellad/Toastingway/issues",
+   "checked": "2026-12-31"
+  },
+  "quackiemackie/QuestJournal": {
+   "url": "https://github.com/quackiemackie/QuestJournal/issues",
+   "checked": "2026-12-31"
+  },
+  "radax864/CWLSLastSeenTool": {
+   "url": "https://github.com/radax864/CWLSLastSeenTool/issues",
+   "checked": "2026-12-31"
+  },
+  "rail2025/Aether48": {
+   "url": "https://github.com/rail2025/Aether48/issues",
+   "checked": "2026-12-31"
+  },
+  "rail2025/AetherBlackbox": {
+   "url": "https://github.com/rail2025/AetherBlackbox/issues",
+   "checked": "2026-12-31"
+  },
+  "rail2025/AetherBomber": {
+   "url": "https://github.com/rail2025/AetherBomber/issues",
+   "checked": "2026-12-31"
+  },
+  "rail2025/AetherBreaker": {
+   "url": "https://github.com/rail2025/AetherBreaker/issues",
+   "checked": "2026-12-31"
+  },
+  "rail2025/AetherDraw": {
+   "url": "https://github.com/rail2025/AetherDraw/issues",
+   "checked": "2026-12-31"
+  },
+  "rail2025/AetherGon": {
+   "url": "https://github.com/rail2025/AetherGon/issues",
+   "checked": "2026-12-31"
+  },
+  "rail2025/AetherialArena": {
+   "url": "https://github.com/rail2025/AetherialArena/issues",
+   "checked": "2026-12-31"
+  },
+  "rail2025/BeastieBuddy": {
+   "url": "https://github.com/rail2025/BeastieBuddy/issues",
+   "checked": "2026-12-31"
+  },
+  "redstrate/Auracite": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "redstrate/Rebound": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "reiichi001/Dalamud-FlashOnTellPlugin": {
+   "url": "https://github.com/reiichi001/Dalamud-FlashOnTellPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "reiichi001/Dalamud.DiscordBridge": {
+   "url": "https://github.com/reiichi001/Dalamud.DiscordBridge/issues",
+   "checked": "2026-12-31"
+  },
+  "reiichi001/EldenRingDalamud": {
+   "url": "https://github.com/reiichi001/EldenRingDalamud/issues",
+   "checked": "2026-12-31"
+  },
+  "reiichi001/WheresWOLdo": {
+   "url": "https://github.com/reiichi001/WheresWOLdo/issues",
+   "checked": "2026-12-31"
+  },
+  "reiichi001/dalamud-chattyper": {
+   "url": "https://github.com/reiichi001/dalamud-chattyper/issues",
+   "checked": "2026-12-31"
+  },
+  "rgd87/BigPlayerDebuffs": {
+   "url": "https://github.com/rgd87/BigPlayerDebuffs/issues",
+   "checked": "2026-12-31"
+  },
+  "ryankhart/RestoreCameraPivotWhileAutorunning": {
+   "url": "https://github.com/ryankhart/RestoreCameraPivotWhileAutorunning/issues",
+   "checked": "2026-12-31"
+  },
+  "shadowkras/NeatNoter": {
+   "url": "https://github.com/shadowkras/NeatNoter/issues",
+   "checked": "2026-12-31"
+  },
+  "silasary/apxiv": {
+   "url": "https://github.com/silasary/apxiv/issues",
+   "checked": "2026-12-31"
+  },
+  "sleeds2/glamourroulette": {
+   "url": "https://github.com/sleeds2/glamourroulette/issues",
+   "checked": "2026-12-31"
+  },
+  "sleeds2/jobroulette": {
+   "url": "https://github.com/sleeds2/jobroulette/issues",
+   "checked": "2026-12-31"
+  },
+  "sleepybnuuy/dummy": {
+   "url": "https://github.com/sleepybnuuy/dummy/issues",
+   "checked": "2026-12-31"
+  },
+  "sleepybnuuy/swatch": {
+   "url": "https://github.com/sleepybnuuy/swatch/issues",
+   "checked": "2026-12-31"
+  },
+  "smileyhead/conditional-focustarget": {
+   "url": "https://github.com/smileyhead/conditional-focustarget/issues",
+   "checked": "2026-12-31"
+  },
+  "sourpuh/NamePlateDebuffs": {
+   "url": "https://github.com/sourpuh/NamePlateDebuffs/issues",
+   "checked": "2026-12-31"
+  },
+  "sourpuh/WaymarkPresetPlugin": {
+   "url": "https://github.com/sourpuh/WaymarkPresetPlugin/issues",
+   "checked": "2026-12-31"
+  },
+  "sourpuh/ffxiv_fidgetspinner": {
+   "url": "https://github.com/sourpuh/ffxiv_fidgetspinner/issues",
+   "checked": "2026-12-31"
+  },
+  "sourpuh/ffxiv_gaolbreak": {
+   "url": "https://github.com/sourpuh/ffxiv_gaolbreak/issues",
+   "checked": "2026-12-31"
+  },
+  "sourpuh/ffxiv_interjection": {
+   "url": "https://github.com/sourpuh/ffxiv_interjection/issues",
+   "checked": "2026-12-31"
+  },
+  "sourpuh/ffxiv_pseudonamingway": {
+   "url": "https://github.com/sourpuh/ffxiv_pseudonamingway/issues",
+   "checked": "2026-12-31"
+  },
+  "sourpuh/ffxiv_waymarkstudio": {
+   "url": "https://github.com/sourpuh/ffxiv_waymarkstudio/issues",
+   "checked": "2026-12-31"
+  },
+  "spide-r/CCAnonymizer": {
+   "url": "https://github.com/spide-r/CCAnonymizer/issues",
+   "checked": "2026-12-31"
+  },
+  "spide-r/PvPAnnouncer": {
+   "url": "https://github.com/spide-r/NPCAnnouncer/issues",
+   "checked": "2026-12-31"
+  },
+  "spide-r/SoundEffectMuter": {
+   "url": "https://github.com/spide-r/SoundEffectMuter/issues",
+   "checked": "2026-12-31"
+  },
+  "ssalazar217/EchoXIV": {
+   "url": "https://github.com/ssalazar217/EchoXIV/issues",
+   "checked": "2026-12-31"
+  },
+  "sub07/FlashOnCutSceneDone": {
+   "url": "https://github.com/sub07/FlashOnCutSceneDone/issues",
+   "checked": "2026-12-31"
+  },
+  "t3sco/Gratis": {
+   "url": "https://github.com/t3sco/Gratis/issues",
+   "checked": "2026-12-31"
+  },
+  "teechep/FATEhelper": {
+   "url": "https://github.com/teechep/FATEhelper/issues",
+   "checked": "2026-12-31"
+  },
+  "tenyu27/PartySortPlus": {
+   "url": "https://github.com/tenyu27/PartySortPlus/issues",
+   "checked": "2026-12-31"
+  },
+  "thatismunn/xiv-coblyn": {
+   "url": "https://github.com/ikr4-m/xiv-coblyn/issues",
+   "checked": "2026-12-31"
+  },
+  "twelvehouse/ChatAnywhere": {
+   "url": "https://github.com/twelvehouse/ChatAnywhere/issues",
+   "checked": "2026-12-31"
+  },
+  "una-xiv/umbra": {
+   "url": "https://github.com/una-xiv/umbra/issues",
+   "checked": "2026-12-31"
+  },
+  "wahtf/wahbuttons": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "wolfcomp/MonsterDex": {
+   "url": "https://github.com/wolfcomp/MonsterDex/issues",
+   "checked": "2026-12-31"
+  },
+  "wompscode/NowPlaying": {
+   "url": "https://github.com/wompscode/NowPlaying/issues",
+   "checked": "2026-12-31"
+  },
+  "wrath16/MapPartyAssist": {
+   "url": "https://github.com/wrath16/MapPartyAssist/issues",
+   "checked": "2026-12-31"
+  },
+  "wrath16/PvpStats": {
+   "url": "https://github.com/wrath16/PvpStats/issues",
+   "checked": "2026-12-31"
+  },
+  "xanunderscore/CopeSeetheMeld": {
+   "url": "https://github.com/xanunderscore/CopeSeetheMeld/issues",
+   "checked": "2026-12-31"
+  },
+  "xivdev/Penumbra": {
+   "url": "https://github.com/xivdev/Penumbra/issues",
+   "checked": "2026-12-31"
+  },
+  "xorus/EngageTimer": {
+   "url": "https://github.com/xorus/EngageTimer/issues",
+   "checked": "2026-12-31"
+  },
+  "yourusername/Squadronista": {
+   "url": null,
+   "checked": "2026-12-31"
+  },
+  "zacharied/FFXIV-Plugin-HudManager": {
+   "url": "https://github.com/zacharied/FFXIV-Plugin-HudManager/issues",
+   "checked": "2026-12-31"
+  },
+  "zbee/ARC": {
+   "url": "https://github.com/zbee/ARC/issues",
+   "checked": "2026-12-31"
+  },
+  "zeroeightysix/remote-party-finder": {
+   "url": "https://github.com/zeroeightysix/remote-party-finder/issues",
+   "checked": "2026-12-31"
+  },
+  "zhudotexe/FFXIV_PaissaHouse": {
+   "url": "https://github.com/zhudotexe/FFXIV_PaissaHouse/issues",
+   "checked": "2026-12-31"
+  }
+ },
+ "invites": {
+  "3NMcUV5": {
+   "name": "XIVLauncher & Dalamud",
+   "checked": "2026-12-30"
+  },
+  "5gesjDfDBr": {
+   "name": "Echotools your home for immersive FFXIV gameplay",
+   "checked": "2026-12-30"
+  },
+  "6f9MY55": {
+   "name": "Paissa Heavy Industries",
+   "checked": "2026-12-30"
+  },
+  "9YjuHqVG": {
+   "name": null,
+   "checked": "2026-12-30"
+  },
+  "9kjUjWDBkJ": {
+   "name": "GitHixy",
+   "checked": "2026-12-30"
+  },
+  "9rduk8aDek": {
+   "name": "zhu.server",
+   "checked": "2026-12-30"
+  },
+  "B3qnvuhN9G": {
+   "name": "EchoXIV",
+   "checked": "2026-12-30"
+  },
+  "BFNKgfMNM": {
+   "name": "FFXIV Lightwarden",
+   "checked": "2026-12-30"
+  },
+  "BeeRFKDJD3": {
+   "name": "NightmareXIV - FFXIV plugins",
+   "checked": "2026-12-30"
+  },
+  "CREQbkXYUv": {
+   "name": "Scar Bot",
+   "checked": "2026-12-30"
+  },
+  "FPY94anSRN": {
+   "name": null,
+   "checked": "2026-12-30"
+  },
+  "GCb4srgEaH": {
+   "name": "World of Etheirys",
+   "checked": "2026-12-30"
+  },
+  "GZK9aME8wN": {
+   "name": null,
+   "checked": "2026-12-30"
+  },
+  "GbnwsP2XsF": {
+   "name": "Sphene",
+   "checked": "2026-12-30"
+  },
+  "H4sSAyb25r": {
+   "name": "The Crystalline Means",
+   "checked": "2026-12-30"
+  },
+  "HBh4nSbuJp": {
+   "name": "BlackJack Buttler DEV",
+   "checked": "2026-12-30"
+  },
+  "Kv8Z7fxRwy": {
+   "name": "Vali's Plugins",
+   "checked": "2026-12-30"
+  },
+  "KvGJCCnG8t": {
+   "name": "Aetherworks",
+   "checked": "2026-12-30"
+  },
+  "Npjexh3ucX": {
+   "name": "Vali's Plugins",
+   "checked": "2026-12-30"
+  },
+  "QhcKWGMhXd": {
+   "name": "Snowcloak Sync",
+   "checked": "2026-12-30"
+  },
+  "TguVmQuQZz": {
+   "name": "RpUtils",
+   "checked": "2026-12-30"
+  },
+  "TrCeuZQgbg": {
+   "name": "Students of Baldesion",
+   "checked": "2026-12-30"
+  },
+  "YkzcRQ4Ynf": {
+   "name": "Vali's Plugins",
+   "checked": "2026-12-30"
+  },
+  "ZAsNMsjfpV": {
+   "name": "Vali's Plugins",
+   "checked": "2026-12-30"
+  },
+  "Zzrcc8kmvy": {
+   "name": "Puni.sh - Vera's FFXIV Plugins",
+   "checked": "2026-12-30"
+  },
+  "aBRtM2QcDZ": {
+   "name": "H3ATS1NK FFXIV",
+   "checked": "2026-12-30"
+  },
+  "aMAVmaQAzY": {
+   "name": "DisPlace",
+   "checked": "2026-12-30"
+  },
+  "aSdR25rjAg": {
+   "name": "Entwine",
+   "checked": "2026-12-30"
+  },
+  "blueacademy": {
+   "name": "Blue? Beast? Limited? Academy",
+   "checked": "2026-12-30"
+  },
+  "bvsj3ZDWpF": {
+   "name": "Vali's Plugins",
+   "checked": "2026-12-30"
+  },
+  "ew5cWjupx6": {
+   "name": "Vali's Plugins",
+   "checked": "2026-12-30"
+  },
+  "f2VAqXKWUw": {
+   "name": "Re:MakePlace",
+   "checked": "2026-12-30"
+  },
+  "ffxivsolo": {
+   "name": null,
+   "checked": "2026-12-30"
+  },
+  "fishcord": {
+   "name": "Fisherman's Horizon",
+   "checked": "2026-12-30"
+  },
+  "holdshift": {
+   "name": "XIVLauncher & Dalamud",
+   "checked": "2026-12-30"
+  },
+  "hugEwtvCGM": {
+   "name": "Vali's Plugins",
+   "checked": "2026-12-30"
+  },
+  "kUG3W8B8Ny": {
+   "name": "Ktisis Tools",
+   "checked": "2026-12-30"
+  },
+  "kWYGk6ZT2t": {
+   "name": "Vali's Plugins",
+   "checked": "2026-12-30"
+  },
+  "m8NRt4X8Gf": {
+   "name": "NightmareXIV - FFXIV plugins",
+   "checked": "2026-12-30"
+  },
+  "nDX3Rnx": {
+   "name": null,
+   "checked": "2026-12-30"
+  },
+  "p54TZMPnC9": {
+   "name": "Combat Reborn",
+   "checked": "2026-12-30"
+  },
+  "pcexJC8YPG": {
+   "name": "IINACT",
+   "checked": "2026-12-30"
+  },
+  "punishxiv": {
+   "name": "Puni.sh - Vera's FFXIV Plugins",
+   "checked": "2026-12-30"
+  },
+  "qQQSz3jZnK": {
+   "name": "Laci Synchroni",
+   "checked": "2026-12-30"
+  },
+  "qbadS6APu8": {
+   "name": "Vali's Plugins",
+   "checked": "2026-12-30"
+  },
+  "rSucAJ6A7u": {
+   "name": "Ricimon Hub",
+   "checked": "2026-12-30"
+  },
+  "rtGXwMn7pX": {
+   "name": "XIV Sound And Texture Resource",
+   "checked": "2026-12-30"
+  },
+  "u3fNw7Mqrc": {
+   "name": "Vali's Plugins",
+   "checked": "2026-12-30"
+  },
+  "ukdpD58a7H": {
+   "name": "Vali's Plugins",
+   "checked": "2026-12-30"
+  },
+  "vM6ff4h5Ym": {
+   "name": "OOF Games",
+   "checked": "2026-12-30"
+  },
+  "wyyashUwBF": {
+   "name": "Vali's Plugins",
+   "checked": "2026-12-30"
+  },
+  "xaEnsuAhmm": {
+   "name": "Umbra XIV",
+   "checked": "2026-12-30"
+  },
+  "xzde5qQayh": {
+   "name": "DelvUI",
+   "checked": "2026-12-30"
+  }
+ }
+}

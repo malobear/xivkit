@@ -1,0 +1,20 @@
+{
+  "_about": "Hand corrections for scripts/plugins-links.mjs. 'hideOwners': GitHub accounts that asked for no links at all. 'confirmed': donation accounts checked to belong to the plugin's author when the names don't match, by GitHub repo owner, as '<site>/<account>' (ko-fi, patreon, github, buymeacoffee, liberapay). 'ownerDiscords': an author's own Discord found by hand (a Ko-fi bio, for example), by GitHub repo owner; used when their README and GitHub profile have none. 'plugins': by slug, false for no links, or { 'discord': '<invite address>' or false, 'issues': false, 'donate': false }.",
+  "hideOwners": [],
+  "confirmed": {
+    "FFXIV-CombatReborn": ["ko-fi/ltscombatreborn"],
+    "PassiveModding": ["ko-fi/ramen_au"],
+    "VariableVixen": ["ko-fi/V7V7IK9UU"],
+    "ktisis-tools": ["ko-fi/chirpxiv", "github/chirpxiv"],
+    "ZhyraPlugins": ["github/edg-l", "liberapay/edgl"],
+    "OhKannaDuh": ["ko-fi/kagekazu"],
+    "PunishXIV": ["ko-fi/initialdet", "ko-fi/alydev", "github/alydevs"]
+  },
+  "ownerDiscords": {
+    "Caraxi": "https://discord.gg/bnZjRFSKM8",
+    "Zeffuro": "https://discord.gg/delvui"
+  },
+  "plugins": {
+    "mptickbar": { "donate": false }
+  }
+}
