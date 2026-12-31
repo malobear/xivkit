@@ -3,7 +3,7 @@
     "slug": "housing",
     "name": "Housing",
     "blurb": "Plugins for decorating, placing and managing houses, apartments and your Free Company estate.",
-    "count": 17
+    "count": 18
   },
   {
     "slug": "roleplay",
@@ -27,7 +27,7 @@
     "slug": "market",
     "name": "Market and economy",
     "blurb": "Market board price checks, retainer helpers, and tools for selling and crafting for profit.",
-    "count": 33
+    "count": 34
   },
   {
     "slug": "crafting-gathering",

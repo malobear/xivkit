@@ -739,6 +739,16 @@
    }
   ]
  },
+ "balambgarden": {
+  "version": "0.5.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/garden",
+    "help": "Open the Balamb Garden window"
+   }
+  ]
+ },
  "bardicmemory": {
   "version": "0.0.1.0",
   "scan": 6,
@@ -6318,6 +6328,20 @@
    }
   ]
  },
+ "scrooge": {
+  "version": "3.1.0.0",
+  "scan": 6,
+  "commands": [
+   {
+    "cmd": "/scrooge",
+    "help": "Opens the Scrooge gil dashboard (/scrooge round = the Round, ledger/pulse = Pulse tab, log = the run transcript, config = settings, sitrep = diagnostics to clipboard)"
+   },
+   {
+    "cmd": "/giltrack",
+    "help": "Opens the Scrooge gil dashboard"
+   }
+  ]
+ },
  "seatedsidekickspectator": {
   "version": "1.0.3",
   "scan": 6,
@@ -7951,7 +7975,7 @@
   ]
  },
  "wahtools": {
-  "version": "20.0.0.131",
+  "version": "20.0.0.132",
   "scan": 6,
   "commands": [
    {

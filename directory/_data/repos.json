@@ -619,5 +619,12 @@
     "site": "https://github.com/danil-mokoena/GardenPilot",
     "url": "https://raw.githubusercontent.com/danil-mokoena/GardenPilot/main/pluginmaster.json",
     "count": 1
+  },
+  {
+    "id": "driftlessdigits",
+    "name": "DriftlessDigits",
+    "site": "https://github.com/DriftlessDigits/DalamudPluginRepo",
+    "url": "https://raw.githubusercontent.com/DriftlessDigits/DalamudPluginRepo/main/pluginmaster.json",
+    "count": 2
   }
 ]

@@ -87,6 +87,7 @@
     { "id": "kangasz", "name": "KangasZ", "site": "https://github.com/KangasZ/DalamudPluginRepository", "url": "https://raw.githubusercontent.com/KangasZ/DalamudPluginRepository/main/plugin_repository.json" },
     { "id": "xivhub", "name": "XivHub", "site": "https://plugins.xivhub.net/", "url": "https://plugins.xivhub.net/pluginmaster.json", "exclude": ["SealHunter", "Artisan", "ICE"] },
     { "id": "yasworks", "name": "YasWorks (GardenMinimal)", "site": "https://github.com/YasWorks/GardenMinimal", "url": "https://raw.githubusercontent.com/YasWorks/GardenMinimal/main/repo.json" },
-    { "id": "mokoena", "name": "Mokoena (GardenPilot)", "site": "https://github.com/danil-mokoena/GardenPilot", "url": "https://raw.githubusercontent.com/danil-mokoena/GardenPilot/main/pluginmaster.json" }
+    { "id": "mokoena", "name": "Mokoena (GardenPilot)", "site": "https://github.com/danil-mokoena/GardenPilot", "url": "https://raw.githubusercontent.com/danil-mokoena/GardenPilot/main/pluginmaster.json" },
+    { "id": "driftlessdigits", "name": "DriftlessDigits", "site": "https://github.com/DriftlessDigits/DalamudPluginRepo", "url": "https://raw.githubusercontent.com/DriftlessDigits/DalamudPluginRepo/main/pluginmaster.json" }
   ]
 }
